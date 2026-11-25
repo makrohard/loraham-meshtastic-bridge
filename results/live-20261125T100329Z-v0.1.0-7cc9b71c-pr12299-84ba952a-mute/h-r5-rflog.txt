@@ -1,0 +1,45 @@
+2026-11-25T10:08:27.581Z TX rssi=- snr=- len=104 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x62efe87a flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:08:32.343Z RX rssi=-46.00 snr=6.00 len=104 band=868 to=0xffffffff from=0xa70ee390 id=0x62efe87a flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:08:41.714Z TX rssi=- snr=- len=36 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x22d13452 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:08:44.965Z RX rssi=-46.00 snr=6.00 len=36 band=868 to=0xffffffff from=0xa70ee390 id=0x22d13452 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:08:47.020Z TX rssi=- snr=- len=36 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x50e36053 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:08:51.076Z RX rssi=-47.00 snr=6.25 len=36 band=868 to=0xffffffff from=0xa70ee390 id=0x50e36053 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:09:46.385Z RX rssi=-46.00 snr=6.75 len=43 band=868 to=0xffffffff from=G2_NODE id=0x843299e7 flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:10:04.444Z RX rssi=-47.00 snr=6.25 len=70 band=868 to=0xffffffff from=G2_NODE id=0x402dd4bb flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:10:24.776Z RX rssi=-46.00 snr=6.25 len=70 band=868 to=0xffffffff from=G2_NODE id=0x7e0ff3c2 flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:10:44.344Z RX rssi=-46.00 snr=6.25 len=70 band=868 to=0xffffffff from=G2_NODE id=0x19072154 flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:11:04.848Z RX rssi=-46.00 snr=6.25 len=70 band=868 to=0xffffffff from=G2_NODE id=0x92ae5dca flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:11:25.451Z RX rssi=-46.00 snr=6.25 len=70 band=868 to=0xffffffff from=G2_NODE id=0xe851839f flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:11:46.046Z RX rssi=-46.00 snr=6.50 len=70 band=868 to=0xffffffff from=G2_NODE id=0xa9687cc7 flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:12:06.117Z RX rssi=-46.00 snr=6.25 len=70 band=868 to=0xffffffff from=G2_NODE id=0xe943403e flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:12:28.864Z RX rssi=-46.00 snr=6.25 len=70 band=868 to=0xffffffff from=G2_NODE id=0x2ef490a6 flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:12:49.297Z RX rssi=-47.00 snr=6.25 len=70 band=868 to=0xffffffff from=G2_NODE id=0x6552693a flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:13:09.942Z RX rssi=-46.00 snr=6.00 len=71 band=868 to=0xffffffff from=G2_NODE id=0xd011d0d3 flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:17:05.380Z RX rssi=-46.00 snr=6.00 len=88 band=868 to=0xa70ee390 from=G2_NODE id=0x0c8008a9 flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:17:54.666Z TX rssi=- snr=- len=50 outcome=ok band=868 to=G2_NODE from=0xa70ee390 id=0xb5549c8d flags=0x6b ch=0x00 next=0x00 relay=0x90
+2026-11-25T10:17:55.744Z RX rssi=-46.00 snr=6.00 len=29 band=868 to=0xa70ee390 from=G2_NODE id=0x067d6e17 flags=0x4a ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:17:57.180Z TX rssi=- snr=- len=39 outcome=ok band=868 to=G2_NODE from=0xa70ee390 id=0x0a347c85 flags=0x00 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:20:10.923Z RX rssi=-46.00 snr=6.25 len=49 band=868 to=0xa70ee390 from=G2_NODE id=0x29174ca3 flags=0x6b ch=0x00 next=0x00 relay=0xd8
+2026-11-25T10:20:12.650Z TX rssi=- snr=- len=39 outcome=ok band=868 to=G2_NODE from=0xa70ee390 id=0xcc4e1488 flags=0x4a ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:20:13.494Z RX rssi=-47.00 snr=6.25 len=29 band=868 to=0xa70ee390 from=G2_NODE id=0xd3d28e1b flags=0x00 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:22:14.623Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x9343b99f flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:22:15.741Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x9056ada0 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:22:16.757Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0xfea375a1 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:22:17.875Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x224a41a2 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:22:18.992Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0xbce0ada3 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:22:20.108Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x821915a4 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:22:21.226Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x09c569a5 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:22:22.242Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x8d1cd1a6 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:22:23.924Z RX rssi=-46.00 snr=6.00 len=33 band=868 to=0xffffffff from=0xa70ee390 id=0x9343b99f flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:24:09.070Z TX rssi=- snr=- len=43 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0xc77a1d20 flags=0x63 ch=0x08 next=0x00 relay=0x90
+2026-11-25T10:24:10.782Z RX rssi=-46.00 snr=6.25 len=43 band=868 to=0xffffffff from=0xa70ee390 id=0xc77a1d20 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:24:12.960Z RX rssi=-46.00 snr=6.00 len=33 band=868 to=0xffffffff from=0xa70ee390 id=0xfea375a1 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:24:14.806Z RX rssi=-47.00 snr=6.50 len=33 band=868 to=0xffffffff from=0xa70ee390 id=0x224a41a2 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:24:15.807Z RX rssi=-46.00 snr=6.00 len=33 band=868 to=0xffffffff from=0xa70ee390 id=0xbce0ada3 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:24:17.712Z RX rssi=-46.00 snr=6.25 len=33 band=868 to=0xffffffff from=0xa70ee390 id=0x821915a4 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:24:19.054Z RX rssi=-46.00 snr=6.00 len=33 band=868 to=0xffffffff from=0xa70ee390 id=0x09c569a5 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:24:22.407Z RX rssi=-46.00 snr=6.25 len=33 band=868 to=0xffffffff from=0xa70ee390 id=0x8d1cd1a6 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T10:26:39.378Z RX rssi=-47.00 snr=10.50 len=98 band=868 to=0xffffffff from=G2_NODE id=0xdf97daad flags=0x63 ch=0x1f next=0x00 relay=0xd8
+2026-11-25T10:26:41.912Z TX rssi=- snr=- len=40 outcome=ok band=868 to=0xffffffff from=0xa70ee390 id=0x80672f31 flags=0x63 ch=0x1f next=0x00 relay=0x90
+2026-11-25T10:26:42.990Z RX rssi=-46.00 snr=10.50 len=40 band=868 to=0xffffffff from=0xa70ee390 id=0x80672f31 flags=0x62 ch=0x1f next=0x00 relay=0xd8
+2026-11-25T10:27:30.219Z RX rssi=-46.00 snr=10.75 len=40 band=868 to=0xffffffff from=G2_NODE id=0x64b5b55a flags=0x63 ch=0x1f next=0x00 relay=0xd8

@@ -1,0 +1,5 @@
+{"ev": "me", "num": 3165480085, "id": "!bcad6495", "t": 1795580958.372}
+{"ev": "sent", "k": 0, "id": 2544599231, "text": "w3 tx 00", "t": 1795580958.373}
+{"ev": "sent", "k": 1, "id": 3761448128, "text": "w3 tx 01", "t": 1795580961.373}
+{"ev": "sent", "k": 2, "id": 3267519681, "text": "w3 tx 02", "t": 1795580964.374}
+{"ev": "rx", "fr": 168496141, "to": 4294967295, "id": 1463001089, "port": "TEXT_MESSAGE_APP", "text": "w3 rx 00", "snr": 7.5, "rssi": -80, "hop_limit": 2, "hop_start": 3, "relay": 13, "routing": null, "request_id": null, "t": 1795580968.996}

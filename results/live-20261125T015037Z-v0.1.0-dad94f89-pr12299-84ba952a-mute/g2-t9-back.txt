@@ -1,0 +1,4 @@
+Connected to radio
+Set lora.modem_preset to LONG_FAST
+Writing modified preferences to device
+Writing lora configuration to device

@@ -1,0 +1,4 @@
+{"ev": "me", "num": 3165480085, "id": "!bcad6495", "t": 1795581034.282}
+{"ev": "sent", "k": 0, "id": 2690228405, "port": "PRIVATE_APP", "t": 1795581034.282}
+{"ev": "rx", "fr": 3165480085, "to": 4294967295, "id": 3034701727, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": null, "request_id": null, "t": 1795581035.779}
+{"ev": "rx", "fr": 3165480085, "to": 4294967295, "id": 2110515104, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": null, "request_id": null, "t": 1795581035.78}

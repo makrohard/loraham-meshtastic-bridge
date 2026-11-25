@@ -1,0 +1,3 @@
+{"ev": "me", "num": 3165480085, "id": "!bcad6495", "t": 1795581110.487}
+{"ev": "set", "key": "preset", "value": "LONG_FAST", "t": 1795581110.487}
+{"ev": "rx", "fr": 3165480085, "to": 3165480085, "id": 1639997351, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": "NONE", "request_id": 3742517217, "t": 1795581110.624}

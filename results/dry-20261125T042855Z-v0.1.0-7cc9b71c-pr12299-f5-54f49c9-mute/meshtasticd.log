@@ -1,0 +1,1601 @@
+Portduino is starting, VFS root at /root/.portduino/default
+Using /cfg/config.yaml as config file
+MAC ADDRESS: 02:57:33:00:00:01
+ERROR | ??:??:?? 0.001 No radio instance available to provide entropy
+Initializing extra pins
+DEBUG | ??:??:?? 0.004 Upgrade time to quality Device
+WARN  | 04:28:57 0.004 RTC set: not found (addr 0x00)
+WARN  | 04:28:57 0.004 RTC read: not found (addr 0x00)
+INFO  | 04:28:57 0.004 
+
+//\ E S H T /\ S T / C
+
+INFO  | 04:28:57 0.004 No I2C device configured, Skip
+INFO  | 04:28:57 0.004 No I2C devices found
+DEBUG | 04:28:57 0.004 acc_info = 0
+DEBUG | 04:28:57 0.004 mag_info = 0
+INFO  | 04:28:57 0.004 S:B:37,2.8.3.54f49c9,native,mt/firmware
+INFO  | 04:28:57 0.004 Build timestamp: 1795478400
+INFO  | 04:28:57 0.004 Init NodeDB
+/root/.portduino/default/prefs/nodes.proto does not exist
+ERROR | 04:28:57 0.004 Can't open/read /prefs/nodes.proto
+WARN  | 04:28:57 0.004 NodeDatabase 0 is old, discard
+DEBUG | 04:28:57 0.004 Install default NodeDatabase
+/root/.portduino/default/prefs/warm.dat does not exist
+/root/.portduino/default/prefs/device.proto does not exist
+ERROR | 04:28:57 0.004 Can't open/read /prefs/device.proto
+WARN  | 04:28:57 0.004 Devicestate 0 is old or invalid, discard
+INFO  | 04:28:57 0.004 Install default DeviceState
+DEBUG | 04:28:57 0.004 Initial packet id 49558893
+DEBUG | 04:28:57 0.004 Use nodenum 0x33000001 
+/root/.portduino/default/prefs/config.proto does not exist
+ERROR | 04:28:57 0.004 Can't open/read /prefs/config.proto
+INFO  | 04:28:57 0.004 Install default LocalConfig
+INFO  | 04:28:57 0.004 Set default channel and radio prefs
+DEBUG | 04:28:57 0.004 Expand short PSK #1
+INFO  | 04:28:57 0.004 Wanted region 0, using UNSET
+/root/.portduino/default/prefs/module.proto does not exist
+ERROR | 04:28:57 0.004 Can't open/read /prefs/module.proto
+INFO  | 04:28:57 0.004 Install default ModuleConfig
+/root/.portduino/default/prefs/channels.proto does not exist
+ERROR | 04:28:57 0.004 Can't open/read /prefs/channels.proto
+INFO  | 04:28:57 0.004 Install default ChannelFile
+/root/.portduino/default/prefs/uiconfig.proto does not exist
+ERROR | 04:28:57 0.004 Can't open/read /prefs/uiconfig.proto
+INFO  | 04:28:57 0.005 Opt-in migration: disabling position broadcast on public channels
+DEBUG | 04:28:57 0.005 Save to disk 8
+DEBUG | 04:28:57 0.005 Opening /prefs/channels.proto, fullAtomic=1
+INFO  | 04:28:57 0.005 Save /prefs/channels.proto
+INFO  | 04:28:57 0.005 Opt-in migration: forcing device telemetry broadcast to opt-in
+DEBUG | 04:28:57 0.005 Save to disk 2
+DEBUG | 04:28:57 0.005 Opening /prefs/module.proto, fullAtomic=1
+INFO  | 04:28:57 0.005 Save /prefs/module.proto
+DEBUG | 04:28:57 0.005 cleanupMeshDB purged 0 entries
+DEBUG | 04:28:57 0.005 Use nodenum 0x33000001 
+INFO  | 04:28:57 0.005 Add node to database: 1 nodes, 4294967295 bytes free
+DEBUG | 04:28:57 0.005 Skip NodeDB without key
+INFO  | 04:28:57 0.005 Set default channel and radio prefs
+DEBUG | 04:28:57 0.005 Expand short PSK #1
+INFO  | 04:28:57 0.005 Wanted region 0, using UNSET
+DEBUG | 04:28:57 0.005 Coerce telemetry to role-aware min on defaults
+INFO  | 04:28:57 0.005 Sort took 0 ms
+DEBUG | 04:28:57 0.005 Save to disk 12
+DEBUG | 04:28:57 0.005 Opening /prefs/channels.proto, fullAtomic=1
+INFO  | 04:28:57 0.005 Save /prefs/channels.proto
+DEBUG | 04:28:57 0.005 Opening /prefs/device.proto, fullAtomic=1
+INFO  | 04:28:57 0.005 Save /prefs/device.proto
+/root/.portduino/default/prefs/transmit_history.dat does not exist
+INFO  | 04:28:57 0.005 TransmitHistory: no history file found, starting fresh
+Portduino critical error: Failed to open posix file /dev/spidev0.0, errno=2
+No hardware spi chip found...
+DEBUG | 04:28:57 0.005 Use compiled/slipstreamed tzplaceholder                                         
+DEBUG | 04:28:57 0.005 Set Timezone to GMT0
+WARN  | 04:28:57 0.005 RTC read: not found (addr 0x00)
+DEBUG | 04:28:57 0.005 Start multicast thread
+INFO  | 04:28:57 0.005 [TM] Config: nodeinfo_max_hops=0 rate_window=0s rate_max=0 unknown_thresh=0 pos_interval=21600s
+INFO  | 04:28:57 0.005 [TM] Allocating unified cache: 2048 entries (20480 bytes)
+DEBUG | 04:28:57 0.005 [TM] NodeInfo cache not available on this target
+/root/.portduino/default/prefs/hopScalingState.bin does not exist
+/root/.portduino/default/prefs/cannedConf.proto does not exist
+ERROR | 04:28:57 0.005 Can't open/read /prefs/cannedConf.proto
+INFO  | 04:28:57 0.005 CannedMessageModule is enabled
+WARN  | 04:28:57 0.005 DMShell enabled on Portduino: remote shell access is dangerous and intended for trusted debugging only
+INFO  | 04:28:57 0.006 DMShell: bounding unacknowledged output to 4 frames
+INFO  | 04:28:57 0.006 Init External Notification Module
+INFO  | 04:28:57 0.006 Start meshradio init
+INFO  | 04:28:57 0.006 Radio freq=906.875, config.lora.frequency_offset=0.000
+INFO  | 04:28:57 0.006 Set radio: region=UNSET, name=LongFast, config=0, ch=19, power=30
+INFO  | 04:28:57 0.006 newRegion->freqStart -> newRegion->freqEnd: 902.000000 -> 928.000000 (26.000000 MHz)
+INFO  | 04:28:57 0.006 numFreqSlots: 104 x 250.000kHz
+INFO  | 04:28:57 0.006 channel_num: 20
+INFO  | 04:28:57 0.006 frequency: 906.875000
+INFO  | 04:28:57 0.006 Slot time: 44 msec, preamble time: 131 msec
+INFO  | 04:28:57 0.006 Transparent radio via 127.0.0.1:24403
+INFO  | 04:28:57 0.006 API server listen on TCP port 4403
+DEBUG | 04:28:57 0.006 LoRA bitrate = 118.394310 bytes / sec
+INFO  | 04:28:57 0.006 PowerFSM init, USB power=1
+INFO  | 04:28:57 0.006 MemAudit[boot]: msgstore=4400 warm=80000 nodedb=20000 satmaps=0 pkthist=10048 tmm=20480 total=134928
+DEBUG | 04:28:57 0.006 Node status update: 0 online, 1 total
+INFO  | 04:28:57 0.006 [Power] Power: battery hardware absent (USB-only)
+INFO  | 04:28:57 0.006 [ExternalNotification] Turning off external notification: 
+INFO  | 04:28:57 0.006 [ExternalNotification] Stop RTTTL playback
+INFO  | 04:28:57 0.006 [ExternalNotification] Turning off setExternalStates
+INFO  | 04:28:57 0.106 Avahi unavailable (Daemon not running); will retry
+INFO  | 04:28:57 0.106 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+INFO  | 04:28:57 0.106 [ApiServer] Incoming API connection
+INFO  | 04:28:57 0.106 [ApiServer] Incoming wifi connection
+WARN  | 04:28:57 0.206 [TransparentRadio] Transparent radio: no LoRa region set, so 127.0.0.1:24403 is left as it is
+INFO  | 04:28:57 0.507 [ApiServer] Force close previous TCP connection
+DEBUG | 04:28:57 0.507 [ApiServer] PhoneAPI::close()
+INFO  | 04:28:57 0.507 [ApiServer] Incoming API connection
+INFO  | 04:28:57 0.507 [ApiServer] Incoming wifi connection
+INFO  | 04:28:57 0.607 [ServerAPI] Client wants config, nonce=3799246689
+DEBUG | 04:28:57 0.607 [ServerAPI] Got 3 files in manifest
+INFO  | 04:28:57 0.607 [ServerAPI] Start API client config millis=607
+DEBUG | 04:28:57 0.607 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:28:57 0.607 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:28:57 0.607 [ServerAPI] Send My NodeInfo
+DEBUG | 04:28:57 0.607 [ServerAPI] Send device metadata
+DEBUG | 04:28:57 0.607 [ServerAPI] Send region preset map
+DEBUG | 04:28:57 0.607 [ServerAPI] Send channels 8
+DEBUG | 04:28:57 0.607 [ServerAPI] Send config: device
+DEBUG | 04:28:57 0.607 [ServerAPI] Send config: position
+DEBUG | 04:28:57 0.607 [ServerAPI] Send config: power
+DEBUG | 04:28:57 0.608 [ServerAPI] Send config: network
+DEBUG | 04:28:57 0.608 [ServerAPI] Send config: display
+DEBUG | 04:28:57 0.608 [ServerAPI] Send config: lora
+DEBUG | 04:28:57 0.608 [ServerAPI] Send config: bluetooth
+DEBUG | 04:28:57 0.608 [ServerAPI] Send config: security
+DEBUG | 04:28:57 0.608 [ServerAPI] Send config: sessionkey
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: mqtt
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: serial
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: ext notification
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: store forward
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: range test
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: telemetry
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: canned message
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: audio
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: status message
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: traffic management
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: tak
+DEBUG | 04:28:57 0.608 [ServerAPI] Send module config: mesh beacon
+DEBUG | 04:28:57 0.608 [ServerAPI] Done sending 1 of 1 nodeinfos millis=608
+DEBUG | 04:28:57 0.608 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:28:57 0.608 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:28:57 0.608 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:28:57 0.608 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:28:57 0.608 [ServerAPI] Config Send Complete millis=608
+INFO  | 04:28:57 0.608 [ServerAPI] Begin position replay: 0 entries millis=608
+DEBUG | 04:28:57 0.608 [ServerAPI] Replay drain: positions done (count=0) millis=608
+INFO  | 04:28:57 0.608 [ServerAPI] Begin telemetry replay: 0 entries millis=608
+DEBUG | 04:28:57 0.608 [ServerAPI] Replay drain: telemetry done (count=0) millis=608
+INFO  | 04:28:57 0.608 [ServerAPI] Begin environment replay: 0 entries millis=608
+DEBUG | 04:28:57 0.608 [ServerAPI] Replay drain: environment done (count=0) millis=608
+INFO  | 04:28:57 0.608 [ServerAPI] Begin status replay: 0 entries millis=608
+INFO  | 04:28:57 0.608 [ServerAPI] Replay drain complete (status count=0) millis=608
+INFO  | 04:28:57 0.708 Tell client new packets 2
+INFO  | 04:28:58 1.509 [ApiServer] Force close previous TCP connection
+DEBUG | 04:28:58 1.509 [ApiServer] PhoneAPI::close()
+INFO  | 04:28:58 1.509 [ApiServer] Incoming API connection
+INFO  | 04:28:58 1.509 [ApiServer] Incoming wifi connection
+INFO  | 04:28:58 1.609 [ServerAPI] Client wants config, nonce=610504001
+DEBUG | 04:28:58 1.609 [ServerAPI] Got 3 files in manifest
+INFO  | 04:28:58 1.609 [ServerAPI] Start API client config millis=1609
+DEBUG | 04:28:58 1.610 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:28:58 1.610 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:28:58 1.610 [ServerAPI] Send My NodeInfo
+DEBUG | 04:28:58 1.610 [ServerAPI] Send device metadata
+DEBUG | 04:28:58 1.610 [ServerAPI] Send region preset map
+DEBUG | 04:28:58 1.610 [ServerAPI] Send channels 8
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: device
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: position
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: power
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: network
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: display
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: lora
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: bluetooth
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: security
+DEBUG | 04:28:58 1.610 [ServerAPI] Send config: sessionkey
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: mqtt
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: serial
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: ext notification
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: store forward
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: range test
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: telemetry
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: canned message
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: audio
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: status message
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: traffic management
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: tak
+DEBUG | 04:28:58 1.610 [ServerAPI] Send module config: mesh beacon
+DEBUG | 04:28:58 1.610 [ServerAPI] Done sending 1 of 1 nodeinfos millis=1610
+DEBUG | 04:28:58 1.610 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:28:58 1.610 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:28:58 1.610 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:28:58 1.610 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:28:58 1.610 [ServerAPI] Config Send Complete millis=1610
+INFO  | 04:28:58 1.610 [ServerAPI] Begin position replay: 0 entries millis=1610
+DEBUG | 04:28:58 1.610 [ServerAPI] Replay drain: positions done (count=0) millis=1610
+INFO  | 04:28:58 1.610 [ServerAPI] Begin telemetry replay: 0 entries millis=1610
+DEBUG | 04:28:58 1.610 [ServerAPI] Replay drain: telemetry done (count=0) millis=1610
+INFO  | 04:28:58 1.610 [ServerAPI] Begin environment replay: 0 entries millis=1610
+DEBUG | 04:28:58 1.610 [ServerAPI] Replay drain: environment done (count=0) millis=1610
+INFO  | 04:28:58 1.610 [ServerAPI] Begin status replay: 0 entries millis=1610
+INFO  | 04:28:58 1.610 [ServerAPI] Replay drain complete (status count=0) millis=1610
+INFO  | 04:28:58 1.711 Tell client new packets 3
+DEBUG | 04:28:58 1.711 [ServerAPI] PACKET FROM PHONE (id=0x21196658 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:28:58 1.711 [ServerAPI] Enqueued local (id=0x21196658 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:28:58 1.711 [ServerAPI] handleReceived(USER) (id=0x21196658 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:28:58 1.711 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+INFO  | 04:28:58 1.711 [ServerAPI] Received Admin from=0x00000000, id=0x21196658, portnum=6, payloadlen=10
+INFO  | 04:28:58 1.711 [ServerAPI] Handle admin payload 34
+DEBUG | 04:28:58 1.711 [ServerAPI] Client set config
+DEBUG | 04:28:58 1.711 [ServerAPI] Non-LoRa config, applying directly
+INFO  | 04:28:58 1.711 [ServerAPI] Set config: Device
+INFO  | 04:28:58 1.711 [ServerAPI] Save changes to disk
+DEBUG | 04:28:58 1.711 [ServerAPI] Expand short PSK #1
+INFO  | 04:28:58 1.711 [ServerAPI] Wanted region 0, using UNSET
+INFO  | 04:28:58 1.711 [ServerAPI] Radio freq=906.875, config.lora.frequency_offset=0.000
+INFO  | 04:28:58 1.711 [ServerAPI] Set radio: region=UNSET, name=LongFast, config=0, ch=19, power=30
+INFO  | 04:28:58 1.711 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 902.000000 -> 928.000000 (26.000000 MHz)
+INFO  | 04:28:58 1.711 [ServerAPI] numFreqSlots: 104 x 250.000kHz
+INFO  | 04:28:58 1.711 [ServerAPI] channel_num: 20
+INFO  | 04:28:58 1.711 [ServerAPI] frequency: 906.875000
+INFO  | 04:28:58 1.711 [ServerAPI] Slot time: 44 msec, preamble time: 131 msec
+DEBUG | 04:28:58 1.711 [ServerAPI] Save to disk 21
+DEBUG | 04:28:58 1.711 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+INFO  | 04:28:58 1.711 [ServerAPI] Save /prefs/config.proto
+DEBUG | 04:28:58 1.711 [ServerAPI] Opening /prefs/device.proto, fullAtomic=1
+INFO  | 04:28:58 1.711 [ServerAPI] Save /prefs/device.proto
+DEBUG | 04:28:58 1.711 [ServerAPI] Skip NodeDB without key
+INFO  | 04:28:58 1.711 [ServerAPI] Reboot in 7 seconds
+INFO  | 04:28:58 1.711 [ServerAPI] Asked module 'Admin' to send a response
+DEBUG | 04:28:58 1.711 [ServerAPI] Routing sniffing (id=0x21196658 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:28:58 1.711 [ServerAPI] Another module replied to this message, no need for 2nd ack
+DEBUG | 04:28:58 1.711 [ServerAPI] Send response (id=0x1465596f fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x21196658 priority=120)
+DEBUG | 04:28:58 1.711 [ServerAPI] Ignore update from self
+DEBUG | 04:28:58 1.711 [ServerAPI] Enqueued local (id=0x1465596f fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x21196658 priority=120)
+DEBUG | 04:28:58 1.711 [ServerAPI] handleReceived(LOCAL) (id=0x1465596f fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x21196658 priority=120)
+DEBUG | 04:28:58 1.711 [ServerAPI] No modules interested in portnum=5, src=LOCAL
+DEBUG | 04:28:58 1.711 [ServerAPI] phone downloaded packet (id=0x1465596f fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x21196658 priority=120)
+INFO  | 04:28:58 1.811 Tell client new packets 6
+DEBUG | 04:29:00 3.714 [ServerAPI] PACKET FROM PHONE (id=0x50495659 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:29:00 3.714 [ServerAPI] Enqueued local (id=0x50495659 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:29:00 3.714 [ServerAPI] handleReceived(USER) (id=0x50495659 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:29:00 3.714 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+INFO  | 04:29:00 3.714 [ServerAPI] Received Admin from=0x00000000, id=0x50495659, portnum=6, payloadlen=18
+INFO  | 04:29:00 3.714 [ServerAPI] Handle admin payload 34
+DEBUG | 04:29:00 3.714 [ServerAPI] Client set config
+DEBUG | 04:29:00 3.714 [ServerAPI] LoRa config, region is not LORA_24, applying directly
+INFO  | 04:29:00 3.714 [ServerAPI] Set config: LoRa
+WARN  | 04:29:00 3.714 [ServerAPI] Invalid coding_rate 0, set to 5
+WARN  | 04:29:00 3.714 [ServerAPI] Invalid spread_factor 0, set to 11
+INFO  | 04:29:00 3.714 [ServerAPI] Save changes to disk
+DEBUG | 04:29:00 3.714 [ServerAPI] Expand short PSK #1
+INFO  | 04:29:00 3.714 [ServerAPI] Wanted region 0, using UNSET
+INFO  | 04:29:00 3.714 [ServerAPI] Radio freq=906.875, config.lora.frequency_offset=0.000
+INFO  | 04:29:00 3.714 [ServerAPI] Set radio: region=UNSET, name=LongFast, config=0, ch=19, power=10
+INFO  | 04:29:00 3.714 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 902.000000 -> 928.000000 (26.000000 MHz)
+INFO  | 04:29:00 3.714 [ServerAPI] numFreqSlots: 104 x 250.000kHz
+INFO  | 04:29:00 3.714 [ServerAPI] channel_num: 20
+INFO  | 04:29:00 3.714 [ServerAPI] frequency: 906.875000
+INFO  | 04:29:00 3.714 [ServerAPI] Slot time: 44 msec, preamble time: 131 msec
+DEBUG | 04:29:00 3.714 [ServerAPI] Save to disk 1
+DEBUG | 04:29:00 3.714 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+INFO  | 04:29:00 3.714 [ServerAPI] Save /prefs/config.proto
+INFO  | 04:29:00 3.714 [ServerAPI] Asked module 'Admin' to send a response
+DEBUG | 04:29:00 3.714 [ServerAPI] Routing sniffing (id=0x50495659 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:29:00 3.714 [ServerAPI] Another module replied to this message, no need for 2nd ack
+DEBUG | 04:29:00 3.714 [ServerAPI] Send response (id=0xe588e170 fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x50495659 priority=120)
+DEBUG | 04:29:00 3.714 [ServerAPI] Ignore update from self
+DEBUG | 04:29:00 3.714 [ServerAPI] Enqueued local (id=0xe588e170 fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x50495659 priority=120)
+DEBUG | 04:29:00 3.714 [ServerAPI] handleReceived(LOCAL) (id=0xe588e170 fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x50495659 priority=120)
+DEBUG | 04:29:00 3.714 [ServerAPI] No modules interested in portnum=5, src=LOCAL
+DEBUG | 04:29:00 3.714 [ServerAPI] phone downloaded packet (id=0xe588e170 fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x50495659 priority=120)
+INFO  | 04:29:00 3.814 Tell client new packets 9
+INFO  | 04:29:05 8.720 Rebooting
+DEBUG | 04:29:05 8.720 PhoneAPI::close()
+DEBUG | 04:29:05 8.720 final reboot
+Portduino is starting, VFS root at /root/.portduino/default
+Using /cfg/config.yaml as config file
+MAC ADDRESS: 02:57:33:00:00:01
+ERROR | ??:??:?? 0.000 No radio instance available to provide entropy
+Initializing extra pins
+DEBUG | ??:??:?? 0.002 Upgrade time to quality Device
+WARN  | 04:29:05 0.002 RTC set: not found (addr 0x00)
+WARN  | 04:29:05 0.002 RTC read: not found (addr 0x00)
+INFO  | 04:29:05 0.002 
+
+//\ E S H T /\ S T / C
+
+INFO  | 04:29:05 0.002 No I2C device configured, Skip
+INFO  | 04:29:05 0.002 No I2C devices found
+DEBUG | 04:29:05 0.002 acc_info = 0
+DEBUG | 04:29:05 0.002 mag_info = 0
+INFO  | 04:29:05 0.002 S:B:37,2.8.3.54f49c9,native,mt/firmware
+INFO  | 04:29:05 0.002 Build timestamp: 1795478400
+INFO  | 04:29:05 0.002 Init NodeDB
+/root/.portduino/default/prefs/nodes.proto does not exist
+ERROR | 04:29:05 0.002 Can't open/read /prefs/nodes.proto
+WARN  | 04:29:05 0.002 NodeDatabase 0 is old, discard
+DEBUG | 04:29:05 0.002 Install default NodeDatabase
+/root/.portduino/default/prefs/warm.dat does not exist
+INFO  | 04:29:05 0.002 Load /prefs/device.proto
+INFO  | 04:29:05 0.002 Loaded /prefs/device.proto
+INFO  | 04:29:05 0.002 Loaded saved devicestate v25
+INFO  | 04:29:05 0.002 Load /prefs/config.proto
+INFO  | 04:29:05 0.002 Loaded /prefs/config.proto
+INFO  | 04:29:05 0.002 Loaded saved config v25
+ERROR | 04:29:05 0.002 Invalid channel index 0 > 0, malformed packet received?
+INFO  | 04:29:05 0.002 Load /prefs/module.proto
+INFO  | 04:29:05 0.002 Loaded /prefs/module.proto
+INFO  | 04:29:05 0.002 Loaded saved moduleConfig v26
+INFO  | 04:29:05 0.002 Load /prefs/channels.proto
+INFO  | 04:29:05 0.002 Loaded /prefs/channels.proto
+INFO  | 04:29:05 0.002 Loaded saved channelFile v26
+/root/.portduino/default/prefs/uiconfig.proto does not exist
+ERROR | 04:29:05 0.002 Can't open/read /prefs/uiconfig.proto
+DEBUG | 04:29:05 0.002 cleanupMeshDB purged 0 entries
+DEBUG | 04:29:05 0.002 Use nodenum 0x33000001 
+INFO  | 04:29:05 0.002 Add node to database: 1 nodes, 4294967295 bytes free
+DEBUG | 04:29:05 0.002 Skip NodeDB without key
+DEBUG | 04:29:05 0.002 Expand short PSK #1
+INFO  | 04:29:05 0.002 Wanted region 0, using UNSET
+DEBUG | 04:29:05 0.002 Coerce telemetry to role-aware min on defaults
+INFO  | 04:29:05 0.002 Sort took 0 ms
+DEBUG | 04:29:05 0.002 Save to disk 4
+DEBUG | 04:29:05 0.002 Opening /prefs/device.proto, fullAtomic=1
+INFO  | 04:29:05 0.003 Save /prefs/device.proto
+/root/.portduino/default/prefs/transmit_history.dat does not exist
+INFO  | 04:29:05 0.003 TransmitHistory: no history file found, starting fresh
+Portduino critical error: Failed to open posix file /dev/spidev0.0, errno=2
+No hardware spi chip found...
+DEBUG | 04:29:05 0.003 Use compiled/slipstreamed tzplaceholder                                         
+DEBUG | 04:29:05 0.003 Set Timezone to GMT0
+WARN  | 04:29:05 0.003 RTC read: not found (addr 0x00)
+DEBUG | 04:29:05 0.003 Start multicast thread
+INFO  | 04:29:05 0.003 [TM] Config: nodeinfo_max_hops=0 rate_window=0s rate_max=0 unknown_thresh=0 pos_interval=21600s
+INFO  | 04:29:05 0.003 [TM] Allocating unified cache: 2048 entries (20480 bytes)
+DEBUG | 04:29:05 0.003 [TM] NodeInfo cache not available on this target
+/root/.portduino/default/prefs/hopScalingState.bin does not exist
+/root/.portduino/default/prefs/cannedConf.proto does not exist
+ERROR | 04:29:05 0.003 Can't open/read /prefs/cannedConf.proto
+INFO  | 04:29:05 0.003 CannedMessageModule is enabled
+WARN  | 04:29:05 0.003 DMShell enabled on Portduino: remote shell access is dangerous and intended for trusted debugging only
+INFO  | 04:29:05 0.003 DMShell: bounding unacknowledged output to 4 frames
+INFO  | 04:29:05 0.003 Init External Notification Module
+INFO  | 04:29:05 0.003 Start meshradio init
+INFO  | 04:29:05 0.003 Radio freq=906.875, config.lora.frequency_offset=0.000
+INFO  | 04:29:05 0.003 Set radio: region=UNSET, name=LongFast, config=0, ch=19, power=10
+INFO  | 04:29:05 0.003 newRegion->freqStart -> newRegion->freqEnd: 902.000000 -> 928.000000 (26.000000 MHz)
+INFO  | 04:29:05 0.003 numFreqSlots: 104 x 250.000kHz
+INFO  | 04:29:05 0.003 channel_num: 20
+INFO  | 04:29:05 0.003 frequency: 906.875000
+INFO  | 04:29:05 0.003 Slot time: 44 msec, preamble time: 131 msec
+INFO  | 04:29:05 0.003 Transparent radio via 127.0.0.1:24403
+INFO  | 04:29:05 0.003 API server listen on TCP port 4403
+DEBUG | 04:29:05 0.003 LoRA bitrate = 118.394310 bytes / sec
+INFO  | 04:29:05 0.003 PowerFSM init, USB power=1
+INFO  | 04:29:05 0.003 MemAudit[boot]: msgstore=4400 warm=80000 nodedb=20000 satmaps=0 pkthist=10048 tmm=20480 total=134928
+DEBUG | 04:29:05 0.003 Node status update: 0 online, 1 total
+INFO  | 04:29:05 0.003 [Power] Power: battery hardware absent (USB-only)
+INFO  | 04:29:05 0.003 [ExternalNotification] Turning off external notification: 
+INFO  | 04:29:05 0.003 [ExternalNotification] Stop RTTTL playback
+INFO  | 04:29:05 0.003 [ExternalNotification] Turning off setExternalStates
+INFO  | 04:29:05 0.103 Avahi unavailable (Daemon not running); will retry
+INFO  | 04:29:05 0.103 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+WARN  | 04:29:05 0.204 [TransparentRadio] Transparent radio: no LoRa region set, so 127.0.0.1:24403 is left as it is
+INFO  | 04:29:06 1.005 [ApiServer] Incoming API connection
+INFO  | 04:29:06 1.005 [ApiServer] Incoming wifi connection
+INFO  | 04:29:11 6.215 [ApiServer] Force close previous TCP connection
+DEBUG | 04:29:11 6.215 [ApiServer] PhoneAPI::close()
+INFO  | 04:29:11 6.215 [ApiServer] Incoming API connection
+INFO  | 04:29:11 6.215 [ApiServer] Incoming wifi connection
+INFO  | 04:29:11 6.315 [ServerAPI] Client wants config, nonce=3084200222
+DEBUG | 04:29:11 6.316 [ServerAPI] Got 4 files in manifest
+INFO  | 04:29:11 6.316 [ServerAPI] Start API client config millis=6316
+DEBUG | 04:29:11 6.316 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:29:11 6.316 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:29:11 6.316 [ServerAPI] Send My NodeInfo
+DEBUG | 04:29:11 6.316 [ServerAPI] Send device metadata
+DEBUG | 04:29:11 6.316 [ServerAPI] Send region preset map
+DEBUG | 04:29:11 6.316 [ServerAPI] Send channels 8
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: device
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: position
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: power
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: network
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: display
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: lora
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: bluetooth
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: security
+DEBUG | 04:29:11 6.316 [ServerAPI] Send config: sessionkey
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: mqtt
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: serial
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: ext notification
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: store forward
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: range test
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: telemetry
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: canned message
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: audio
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: status message
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: traffic management
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: tak
+DEBUG | 04:29:11 6.316 [ServerAPI] Send module config: mesh beacon
+DEBUG | 04:29:11 6.316 [ServerAPI] Done sending 1 of 1 nodeinfos millis=6316
+DEBUG | 04:29:11 6.316 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:11 6.317 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:11 6.317 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:11 6.317 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:11 6.317 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:29:11 6.317 [ServerAPI] Config Send Complete millis=6317
+INFO  | 04:29:11 6.317 [ServerAPI] Begin position replay: 0 entries millis=6317
+DEBUG | 04:29:11 6.317 [ServerAPI] Replay drain: positions done (count=0) millis=6317
+INFO  | 04:29:11 6.317 [ServerAPI] Begin telemetry replay: 0 entries millis=6317
+DEBUG | 04:29:11 6.317 [ServerAPI] Replay drain: telemetry done (count=0) millis=6317
+INFO  | 04:29:11 6.317 [ServerAPI] Begin environment replay: 0 entries millis=6317
+DEBUG | 04:29:11 6.317 [ServerAPI] Replay drain: environment done (count=0) millis=6317
+INFO  | 04:29:11 6.317 [ServerAPI] Begin status replay: 0 entries millis=6317
+INFO  | 04:29:11 6.317 [ServerAPI] Replay drain complete (status count=0) millis=6317
+INFO  | 04:29:11 6.417 Tell client new packets 2
+INFO  | 04:29:12 7.218 [ApiServer] Force close previous TCP connection
+DEBUG | 04:29:12 7.218 [ApiServer] PhoneAPI::close()
+INFO  | 04:29:12 7.218 [ApiServer] Incoming API connection
+INFO  | 04:29:12 7.218 [ApiServer] Incoming wifi connection
+INFO  | 04:29:12 7.419 [ServerAPI] Client wants config, nonce=3100471092
+DEBUG | 04:29:12 7.419 [ServerAPI] Got 4 files in manifest
+INFO  | 04:29:12 7.419 [ServerAPI] Start API client config millis=7419
+DEBUG | 04:29:12 7.419 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:29:12 7.419 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:29:12 7.419 [ServerAPI] Send My NodeInfo
+DEBUG | 04:29:12 7.419 [ServerAPI] Send device metadata
+DEBUG | 04:29:12 7.419 [ServerAPI] Send region preset map
+DEBUG | 04:29:12 7.419 [ServerAPI] Send channels 8
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: device
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: position
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: power
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: network
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: display
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: lora
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: bluetooth
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: security
+DEBUG | 04:29:12 7.419 [ServerAPI] Send config: sessionkey
+DEBUG | 04:29:12 7.419 [ServerAPI] Send module config: mqtt
+DEBUG | 04:29:12 7.419 [ServerAPI] Send module config: serial
+DEBUG | 04:29:12 7.419 [ServerAPI] Send module config: ext notification
+DEBUG | 04:29:12 7.419 [ServerAPI] Send module config: store forward
+DEBUG | 04:29:12 7.419 [ServerAPI] Send module config: range test
+DEBUG | 04:29:12 7.419 [ServerAPI] Send module config: telemetry
+DEBUG | 04:29:12 7.419 [ServerAPI] Send module config: canned message
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: audio
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: status message
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: traffic management
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: tak
+DEBUG | 04:29:12 7.420 [ServerAPI] Send module config: mesh beacon
+DEBUG | 04:29:12 7.420 [ServerAPI] Done sending 1 of 1 nodeinfos millis=7420
+DEBUG | 04:29:12 7.420 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:12 7.420 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:12 7.420 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:12 7.420 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:12 7.420 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:29:12 7.420 [ServerAPI] Config Send Complete millis=7420
+INFO  | 04:29:12 7.420 [ServerAPI] Begin position replay: 0 entries millis=7420
+DEBUG | 04:29:12 7.420 [ServerAPI] Replay drain: positions done (count=0) millis=7420
+INFO  | 04:29:12 7.420 [ServerAPI] Begin telemetry replay: 0 entries millis=7420
+DEBUG | 04:29:12 7.420 [ServerAPI] Replay drain: telemetry done (count=0) millis=7420
+INFO  | 04:29:12 7.420 [ServerAPI] Begin environment replay: 0 entries millis=7420
+DEBUG | 04:29:12 7.420 [ServerAPI] Replay drain: environment done (count=0) millis=7420
+INFO  | 04:29:12 7.420 [ServerAPI] Begin status replay: 0 entries millis=7420
+INFO  | 04:29:12 7.420 [ServerAPI] Replay drain complete (status count=0) millis=7420
+INFO  | 04:29:12 7.520 Tell client new packets 3
+DEBUG | 04:29:12 7.520 [ServerAPI] PACKET FROM PHONE (id=0x479272d0 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:29:12 7.520 [ServerAPI] Enqueued local (id=0x479272d0 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:29:12 7.520 [ServerAPI] handleReceived(USER) (id=0x479272d0 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:29:12 7.520 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+INFO  | 04:29:12 7.520 [ServerAPI] Received Admin from=0x00000000, id=0x479272d0, portnum=6, payloadlen=24
+INFO  | 04:29:12 7.520 [ServerAPI] Handle admin payload 34
+DEBUG | 04:29:12 7.520 [ServerAPI] Client set config
+DEBUG | 04:29:12 7.520 [ServerAPI] LoRa config, region is not LORA_24, applying directly
+INFO  | 04:29:12 7.520 [ServerAPI] Set config: LoRa
+INFO  | 04:29:12 7.520 [ServerAPI] Generate new PKI keys
+ERROR | 04:29:12 7.520 [ServerAPI] No radio instance available to provide entropy
+DEBUG | 04:29:12 7.520 [ServerAPI] Generate Curve25519 keypair
+DEBUG | 04:29:12 7.521 [ServerAPI] Old node num 0x33000001 now 0xbcad6495, remove stale identity
+DEBUG | 04:29:12 7.521 [ServerAPI] NodeDB::removeNodeByNum purged 1 entries, saving
+DEBUG | 04:29:12 7.521 [ServerAPI] Opening /prefs/nodes.proto, fullAtomic=0
+/prefs/nodes.proto does not exists or is directory
+INFO  | 04:29:12 7.522 [ServerAPI] Save /prefs/nodes.proto
+INFO  | 04:29:12 7.522 [ServerAPI] Add node to database: 1 nodes, 4294967295 bytes free
+INFO  | 04:29:12 7.522 [ServerAPI] Wanted region 3, using EU_868
+INFO  | 04:29:12 7.522 [ServerAPI] Save changes to disk
+DEBUG | 04:29:12 7.522 [ServerAPI] Expand short PSK #1
+INFO  | 04:29:12 7.522 [ServerAPI] Wanted region 3, using EU_868
+INFO  | 04:29:12 7.522 [ServerAPI] Radio freq=869.525, config.lora.frequency_offset=0.000
+INFO  | 04:29:12 7.522 [ServerAPI] Set radio: region=EU_868, name=LongFast, config=0, ch=0, power=10
+INFO  | 04:29:12 7.522 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 869.400024 -> 869.650024 (0.250000 MHz)
+INFO  | 04:29:12 7.522 [ServerAPI] numFreqSlots: 1 x 250.000kHz
+INFO  | 04:29:12 7.522 [ServerAPI] channel_num: 1
+INFO  | 04:29:12 7.522 [ServerAPI] frequency: 869.525024
+INFO  | 04:29:12 7.522 [ServerAPI] Slot time: 44 msec, preamble time: 131 msec
+DEBUG | 04:29:12 7.522 [ServerAPI] Initial packet id 1378885529
+DEBUG | 04:29:12 7.522 [ServerAPI] Save to disk 23
+DEBUG | 04:29:12 7.522 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+INFO  | 04:29:12 7.522 [ServerAPI] Save /prefs/config.proto
+DEBUG | 04:29:12 7.523 [ServerAPI] Opening /prefs/module.proto, fullAtomic=1
+INFO  | 04:29:12 7.523 [ServerAPI] Save /prefs/module.proto
+DEBUG | 04:29:12 7.523 [ServerAPI] Opening /prefs/device.proto, fullAtomic=1
+INFO  | 04:29:12 7.523 [ServerAPI] Save /prefs/device.proto
+DEBUG | 04:29:12 7.524 [ServerAPI] Opening /prefs/nodes.proto, fullAtomic=0
+INFO  | 04:29:12 7.524 [ServerAPI] Save /prefs/nodes.proto
+DEBUG | 04:29:12 7.524 [ServerAPI] Attached ACK proof for 0x479272d0 to 0xbcad6495
+DEBUG | 04:29:12 7.524 [ServerAPI] Discard an unneeded response
+DEBUG | 04:29:12 7.525 [ServerAPI] Routing sniffing (id=0x479272d0 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:29:12 7.525 [ServerAPI] No one responded, send a nak
+DEBUG | 04:29:12 7.525 [ServerAPI] Attached ACK proof for 0x479272d0 to 0xbcad6495
+WARN  | 04:29:12 7.525 [ServerAPI] Alloc an err=8,to=0xbcad6495,idFrom=0x479272d0,id=0x23b6a79d
+DEBUG | 04:29:12 7.525 [ServerAPI] Enqueued local (id=0x23b6a79d fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x479272d0 priority=120)
+DEBUG | 04:29:12 7.525 [ServerAPI] handleReceived(REMOTE) (id=0x23b6a79d fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x479272d0 priority=120)
+INFO  | 04:29:12 7.525 [ServerAPI] Received routing from=0xbcad6495, id=0x23b6a79d, portnum=5, payloadlen=12
+DEBUG | 04:29:12 7.525 [ServerAPI] Routing sniffing (id=0x23b6a79d fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x479272d0 priority=120)
+DEBUG | 04:29:12 7.525 [ServerAPI] Received a NAK for 0x00000000, stopping retransmissions
+DEBUG | 04:29:12 7.525 [ServerAPI] Delivering rx packet (id=0x23b6a79d fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x479272d0 priority=120)
+DEBUG | 04:29:12 7.525 [ServerAPI] Ignore update from self
+DEBUG | 04:29:12 7.525 [ServerAPI] Forwarding to phone (id=0x23b6a79d fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x479272d0 priority=120)
+DEBUG | 04:29:12 7.525 [ServerAPI] phone downloaded packet (id=0x23b6a79d fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x479272d0 priority=120)
+INFO  | 04:29:12 7.625 Tell client new packets 6
+INFO  | 04:29:12 7.625 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+INFO  | 04:29:12 7.625 [ServerAPI] FromRadio=STATE_RESEND_MY_INFO, node num now 0xbcad6495
+INFO  | 04:29:16 11.430 [ApiServer] Force close previous TCP connection
+DEBUG | 04:29:16 11.430 [ApiServer] PhoneAPI::close()
+INFO  | 04:29:16 11.430 [ApiServer] Incoming API connection
+INFO  | 04:29:16 11.430 [ApiServer] Incoming wifi connection
+INFO  | 04:29:16 11.531 [ServerAPI] Client wants config, nonce=3357023945
+DEBUG | 04:29:16 11.531 [ServerAPI] Got 5 files in manifest
+INFO  | 04:29:16 11.531 [ServerAPI] Start API client config millis=11531
+DEBUG | 04:29:16 11.531 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:29:16 11.531 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:29:16 11.531 [ServerAPI] Send My NodeInfo
+DEBUG | 04:29:16 11.531 [ServerAPI] Send device metadata
+DEBUG | 04:29:16 11.531 [ServerAPI] Send region preset map
+DEBUG | 04:29:16 11.531 [ServerAPI] Send channels 8
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: device
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: position
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: power
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: network
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: display
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: lora
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: bluetooth
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: security
+DEBUG | 04:29:16 11.531 [ServerAPI] Send config: sessionkey
+DEBUG | 04:29:16 11.531 [ServerAPI] Send module config: mqtt
+DEBUG | 04:29:16 11.531 [ServerAPI] Send module config: serial
+DEBUG | 04:29:16 11.531 [ServerAPI] Send module config: ext notification
+DEBUG | 04:29:16 11.531 [ServerAPI] Send module config: store forward
+DEBUG | 04:29:16 11.531 [ServerAPI] Send module config: range test
+DEBUG | 04:29:16 11.531 [ServerAPI] Send module config: telemetry
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: canned message
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: audio
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: status message
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: traffic management
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: tak
+DEBUG | 04:29:16 11.532 [ServerAPI] Send module config: mesh beacon
+DEBUG | 04:29:16 11.532 [ServerAPI] Done sending 1 of 1 nodeinfos millis=11532
+DEBUG | 04:29:16 11.532 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:16 11.532 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:16 11.532 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:16 11.532 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:16 11.532 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:16 11.532 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:29:16 11.532 [ServerAPI] Config Send Complete millis=11532
+INFO  | 04:29:16 11.532 [ServerAPI] Begin position replay: 0 entries millis=11532
+DEBUG | 04:29:16 11.532 [ServerAPI] Replay drain: positions done (count=0) millis=11532
+INFO  | 04:29:16 11.532 [ServerAPI] Begin telemetry replay: 0 entries millis=11532
+DEBUG | 04:29:16 11.532 [ServerAPI] Replay drain: telemetry done (count=0) millis=11532
+INFO  | 04:29:16 11.532 [ServerAPI] Begin environment replay: 0 entries millis=11532
+DEBUG | 04:29:16 11.532 [ServerAPI] Replay drain: environment done (count=0) millis=11532
+INFO  | 04:29:16 11.532 [ServerAPI] Begin status replay: 0 entries millis=11532
+INFO  | 04:29:16 11.532 [ServerAPI] Replay drain complete (status count=0) millis=11532
+INFO  | 04:29:16 11.632 Tell client new packets 7
+INFO  | 04:29:17 12.534 [ApiServer] Force close previous TCP connection
+DEBUG | 04:29:17 12.534 [ApiServer] PhoneAPI::close()
+INFO  | 04:29:17 12.534 [ApiServer] Incoming API connection
+INFO  | 04:29:17 12.534 [ApiServer] Incoming wifi connection
+INFO  | 04:29:17 12.634 [ServerAPI] Client wants config, nonce=1832822329
+DEBUG | 04:29:17 12.634 [ServerAPI] Got 5 files in manifest
+INFO  | 04:29:17 12.634 [ServerAPI] Start API client config millis=12634
+DEBUG | 04:29:17 12.634 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:29:17 12.634 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:29:17 12.634 [ServerAPI] Send My NodeInfo
+DEBUG | 04:29:17 12.634 [ServerAPI] Send device metadata
+DEBUG | 04:29:17 12.634 [ServerAPI] Send region preset map
+DEBUG | 04:29:17 12.635 [ServerAPI] Send channels 8
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: device
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: position
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: power
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: network
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: display
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: lora
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: bluetooth
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: security
+DEBUG | 04:29:17 12.635 [ServerAPI] Send config: sessionkey
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: mqtt
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: serial
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: ext notification
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: store forward
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: range test
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: telemetry
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: canned message
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: audio
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: status message
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: traffic management
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: tak
+DEBUG | 04:29:17 12.635 [ServerAPI] Send module config: mesh beacon
+DEBUG | 04:29:17 12.635 [ServerAPI] Done sending 1 of 1 nodeinfos millis=12635
+DEBUG | 04:29:17 12.635 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:17 12.635 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:17 12.635 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:17 12.635 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:17 12.635 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:17 12.635 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:29:17 12.635 [ServerAPI] Config Send Complete millis=12635
+INFO  | 04:29:17 12.635 [ServerAPI] Begin position replay: 0 entries millis=12635
+DEBUG | 04:29:17 12.635 [ServerAPI] Replay drain: positions done (count=0) millis=12635
+INFO  | 04:29:17 12.635 [ServerAPI] Begin telemetry replay: 0 entries millis=12635
+DEBUG | 04:29:17 12.635 [ServerAPI] Replay drain: telemetry done (count=0) millis=12635
+INFO  | 04:29:17 12.635 [ServerAPI] Begin environment replay: 0 entries millis=12635
+DEBUG | 04:29:17 12.635 [ServerAPI] Replay drain: environment done (count=0) millis=12635
+INFO  | 04:29:17 12.635 [ServerAPI] Begin status replay: 0 entries millis=12635
+INFO  | 04:29:17 12.635 [ServerAPI] Replay drain complete (status count=0) millis=12635
+INFO  | 04:29:17 12.735 Tell client new packets 8
+DEBUG | 04:29:17 12.735 [ServerAPI] PACKET FROM PHONE (id=0x97ab80bf fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:29:17 12.735 [ServerAPI] handleReceived(USER) (id=0x97ab80bf fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+INFO  | 04:29:17 12.735 [ServerAPI] Received text msg from=0x00000000, id=0x97ab80bf, msg=w3 tx 00
+DEBUG | 04:29:17 12.735 [ServerAPI] Routing sniffing (id=0x97ab80bf fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:29:17 12.736 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:17 12.736 [ServerAPI] Use AES128 key
+INFO  | 04:29:17 12.836 Tell client new packets 9
+DEBUG | 04:29:18 13.136 [TransparentRadio] Packet TX: 460ms
+DEBUG | 04:29:18 13.136 [TransparentRadio] Sent via transparent radio (id=0x97ab80bf fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=30 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:29:20 15.942 [ServerAPI] PACKET FROM PHONE (id=0xe03324c0 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:29:20 15.942 [ServerAPI] handleReceived(USER) (id=0xe03324c0 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+INFO  | 04:29:20 15.942 [ServerAPI] Received text msg from=0x00000000, id=0xe03324c0, msg=w3 tx 01
+DEBUG | 04:29:20 15.942 [ServerAPI] Routing sniffing (id=0xe03324c0 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:29:20 15.942 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:20 15.942 [ServerAPI] Use AES128 key
+INFO  | 04:29:21 16.042 Tell client new packets 10
+DEBUG | 04:29:21 16.042 [TransparentRadio] Packet TX: 460ms
+DEBUG | 04:29:21 16.042 [TransparentRadio] Sent via transparent radio (id=0xe03324c0 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=30 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:29:23 18.848 [ServerAPI] PACKET FROM PHONE (id=0xc2c264c1 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:29:23 18.848 [ServerAPI] handleReceived(USER) (id=0xc2c264c1 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+INFO  | 04:29:23 18.848 [ServerAPI] Received text msg from=0x00000000, id=0xc2c264c1, msg=w3 tx 02
+DEBUG | 04:29:23 18.848 [ServerAPI] Routing sniffing (id=0xc2c264c1 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:29:23 18.848 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:23 18.848 [ServerAPI] Use AES128 key
+INFO  | 04:29:23 18.948 Tell client new packets 11
+DEBUG | 04:29:24 19.049 [TransparentRadio] Packet TX: 460ms
+DEBUG | 04:29:24 19.049 [TransparentRadio] Sent via transparent radio (id=0xc2c264c1 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=30 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:29:27 22.956 [TransparentRadio] Packet RX: 444ms
+DEBUG | 04:29:27 22.956 [TransparentRadio] Lora RX (id=0x5733a001 fr=0x0a0b0c0d to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=28 rxSNR=7.5 rxRSSI=-80 hopStart=3 relay=0xd)
+DEBUG | 04:29:28 23.056 [Router] Use channel 0 (hash 0x8)
+DEBUG | 04:29:28 23.056 [Router] Expand short PSK #1
+DEBUG | 04:29:28 23.056 [Router] Use AES128 key
+DEBUG | 04:29:28 23.056 [Router] decoded message (id=0x5733a001 fr=0x0a0b0c0d to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-80 hopStart=3 relay=0xd)
+DEBUG | 04:29:28 23.056 [Router] handleReceived(REMOTE) (id=0x5733a001 fr=0x0a0b0c0d to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-80 hopStart=3 relay=0xd)
+INFO  | 04:29:28 23.056 [Router] Received text msg from=0x0a0b0c0d, id=0x5733a001, msg=w3 rx 00
+INFO  | 04:29:28 23.056 [Router] Toggling nagCycleCutoff to 23056
+INFO  | 04:29:28 23.056 [Router] externalNotificationModule - Generic alert
+DEBUG | 04:29:28 23.056 [Router] Routing sniffing (id=0x5733a001 fr=0x0a0b0c0d to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-80 hopStart=3 relay=0xd)
+DEBUG | 04:29:28 23.056 [Router] No rebroadcast: Role = CLIENT_MUTE or Rebroadcast Mode = NONE
+DEBUG | 04:29:28 23.056 [Router] Delivering rx packet (id=0x5733a001 fr=0x0a0b0c0d to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-80 hopStart=3 relay=0xd)
+INFO  | 04:29:28 23.056 [Router] Add node to database: 2 nodes, 4294967295 bytes free
+INFO  | 04:29:28 23.056 [Router] Sort took 0 ms
+INFO  | 04:29:28 23.056 [Router] Heard new node on ch. 0, send NodeInfo, ask response
+INFO  | 04:29:28 23.056 [Router] Send owner !bcad6495/Meshtastic 0001/0001
+DEBUG | 04:29:28 23.056 [Router] Ignore update from self
+DEBUG | 04:29:28 23.056 [Router] Expand short PSK #1
+DEBUG | 04:29:28 23.056 [Router] Use AES128 key
+DEBUG | 04:29:28 23.063 [Router] TransmitHistory: saved 1 entries to disk
+DEBUG | 04:29:28 23.063 [Router] Forwarding to phone (id=0x5733a001 fr=0x0a0b0c0d to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-80 hopStart=3 relay=0xd)
+INFO  | 04:29:28 23.063 [ExternalNotification] Turning off external notification: 
+INFO  | 04:29:28 23.063 [ExternalNotification] Stop RTTTL playback
+INFO  | 04:29:28 23.063 [ExternalNotification] Turning off setExternalStates
+INFO  | 04:29:28 23.163 Tell client new packets 13
+DEBUG | 04:29:28 23.263 [ServerAPI] phone downloaded packet (id=0x5733a001 fr=0x0a0b0c0d to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-80 hopStart=3 relay=0xd)
+DEBUG | 04:29:28 23.364 [TransparentRadio] Packet TX: 1026ms
+DEBUG | 04:29:28 23.364 [TransparentRadio] Sent via transparent radio (id=0x9ec9df9e fr=0xbcad6495 to=0x0a0b0c0d, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=106 hopStart=3 relay=0x95 priority=10)
+DEBUG | 04:29:30 25.967 [TransparentRadio] Packet RX: 452ms
+DEBUG | 04:29:30 25.967 [TransparentRadio] Lora RX (id=0xe23f5ca7 fr=0xc0de0001 to=0xc0de0002, transport = 1, WantAck=0, HopLim=3 Ch=8 encrypted len=29 rxSNR=6 rxRSSI=-41 hopStart=3 relay=0x1)
+DEBUG | 04:29:31 26.067 [Router] Use channel 0 (hash 0x8)
+DEBUG | 04:29:31 26.067 [Router] Expand short PSK #1
+DEBUG | 04:29:31 26.067 [Router] Use AES128 key
+DEBUG | 04:29:31 26.067 [Router] decoded message (id=0xe23f5ca7 fr=0xc0de0001 to=0xc0de0002, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x2f3fb8de rxSNR=6 rxRSSI=-41 hopStart=3 relay=0x1)
+DEBUG | 04:29:31 26.067 [Router] handleReceived(REMOTE) (id=0xe23f5ca7 fr=0xc0de0001 to=0xc0de0002, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x2f3fb8de rxSNR=6 rxRSSI=-41 hopStart=3 relay=0x1)
+INFO  | 04:29:31 26.067 [Router] Received routing from=0xc0de0001, id=0xe23f5ca7, portnum=5, payloadlen=2
+DEBUG | 04:29:31 26.067 [Router] Routing sniffing (id=0xe23f5ca7 fr=0xc0de0001 to=0xc0de0002, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0x2f3fb8de rxSNR=6 rxRSSI=-41 hopStart=3 relay=0x1)
+DEBUG | 04:29:31 26.067 [Router] No rebroadcast: Role = CLIENT_MUTE or Rebroadcast Mode = NONE
+INFO  | 04:29:35 30.072 [HOPSCALE] hop=7 util=0% nodes=1 samp=1/1 filt=1/1
+INFO  | 04:29:57 52.700 [ApiServer] Force close previous TCP connection
+DEBUG | 04:29:57 52.701 [ApiServer] PhoneAPI::close()
+INFO  | 04:29:57 52.701 [ApiServer] Incoming API connection
+INFO  | 04:29:57 52.701 [ApiServer] Incoming wifi connection
+INFO  | 04:29:57 52.801 [ServerAPI] Client wants config, nonce=2207165295
+DEBUG | 04:29:57 52.801 [ServerAPI] Got 6 files in manifest
+INFO  | 04:29:57 52.801 [ServerAPI] Start API client config millis=52801
+DEBUG | 04:29:57 52.801 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:29:57 52.801 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:29:57 52.801 [ServerAPI] Send My NodeInfo
+DEBUG | 04:29:57 52.801 [ServerAPI] Send device metadata
+DEBUG | 04:29:57 52.801 [ServerAPI] Send region preset map
+DEBUG | 04:29:57 52.801 [ServerAPI] Send channels 8
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: device
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: position
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: power
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: network
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: display
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: lora
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: bluetooth
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: security
+DEBUG | 04:29:57 52.801 [ServerAPI] Send config: sessionkey
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: mqtt
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: serial
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: ext notification
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: store forward
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: range test
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: telemetry
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: canned message
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: audio
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:29:57 52.801 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:29:57 52.802 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:29:57 52.802 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:29:57 52.802 [ServerAPI] Send module config: status message
+DEBUG | 04:29:57 52.802 [ServerAPI] Send module config: traffic management
+DEBUG | 04:29:57 52.802 [ServerAPI] Send module config: tak
+DEBUG | 04:29:57 52.802 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:29:57 52.802 [ServerAPI] Start sending nodeinfos millis=52802
+INFO  | 04:29:57 52.802 [ServerAPI] Start sending nodeinfos millis=52802
+DEBUG | 04:29:57 52.802 [ServerAPI] Done sending 2 of 2 nodeinfos millis=52802
+DEBUG | 04:29:57 52.802 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:57 52.802 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:57 52.802 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:57 52.802 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:57 52.802 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:57 52.802 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:29:57 52.802 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:29:57 52.802 [ServerAPI] Config Send Complete millis=52802
+INFO  | 04:29:57 52.802 [ServerAPI] Begin position replay: 0 entries millis=52802
+DEBUG | 04:29:57 52.802 [ServerAPI] Replay drain: positions done (count=0) millis=52802
+INFO  | 04:29:57 52.802 [ServerAPI] Begin telemetry replay: 0 entries millis=52802
+DEBUG | 04:29:57 52.802 [ServerAPI] Replay drain: telemetry done (count=0) millis=52802
+INFO  | 04:29:57 52.802 [ServerAPI] Begin environment replay: 0 entries millis=52802
+DEBUG | 04:29:57 52.802 [ServerAPI] Replay drain: environment done (count=0) millis=52802
+INFO  | 04:29:57 52.802 [ServerAPI] Begin status replay: 0 entries millis=52802
+INFO  | 04:29:57 52.802 [ServerAPI] Replay drain complete (status count=0) millis=52802
+INFO  | 04:29:57 52.902 Tell client new packets 14
+DEBUG | 04:29:57 52.902 [ServerAPI] PACKET FROM PHONE (id=0xb2bc40e9 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:57 52.902 [ServerAPI] handleReceived(USER) (id=0xb2bc40e9 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:57 52.902 [ServerAPI] Routing sniffing (id=0xb2bc40e9 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:57 52.902 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:57 52.902 [ServerAPI] Use AES128 key
+INFO  | 04:29:58 53.002 Tell client new packets 15
+DEBUG | 04:29:58 53.102 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:29:58 53.102 [TransparentRadio] Sent via transparent radio (id=0xb2bc40e9 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:29:58 53.102 [ServerAPI] PACKET FROM PHONE (id=0xbb5804ea fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.102 [ServerAPI] handleReceived(USER) (id=0xbb5804ea fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.102 [ServerAPI] Routing sniffing (id=0xbb5804ea fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.102 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:58 53.102 [ServerAPI] Use AES128 key
+INFO  | 04:29:58 53.202 Tell client new packets 16
+DEBUG | 04:29:58 53.302 [ServerAPI] PACKET FROM PHONE (id=0xb0933ceb fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.302 [ServerAPI] handleReceived(USER) (id=0xb0933ceb fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.302 [ServerAPI] Routing sniffing (id=0xb0933ceb fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.302 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:58 53.302 [ServerAPI] Use AES128 key
+INFO  | 04:29:58 53.403 Tell client new packets 17
+DEBUG | 04:29:58 53.503 [ServerAPI] PACKET FROM PHONE (id=0x553734ec fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.503 [ServerAPI] handleReceived(USER) (id=0x553734ec fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.503 [ServerAPI] Routing sniffing (id=0x553734ec fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.503 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:58 53.503 [ServerAPI] Use AES128 key
+INFO  | 04:29:58 53.603 Tell client new packets 18
+DEBUG | 04:29:58 53.603 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:29:58 53.603 [TransparentRadio] Sent via transparent radio (id=0xbb5804ea fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:29:58 53.703 [ServerAPI] PACKET FROM PHONE (id=0x077a30ed fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.703 [ServerAPI] handleReceived(USER) (id=0x077a30ed fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.703 [ServerAPI] Routing sniffing (id=0x077a30ed fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.703 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:58 53.703 [ServerAPI] Use AES128 key
+INFO  | 04:29:58 53.803 Tell client new packets 19
+DEBUG | 04:29:58 53.904 [ServerAPI] PACKET FROM PHONE (id=0x22b3fcee fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.904 [ServerAPI] handleReceived(USER) (id=0x22b3fcee fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.904 [ServerAPI] Routing sniffing (id=0x22b3fcee fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:58 53.904 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:58 53.904 [ServerAPI] Use AES128 key
+INFO  | 04:29:59 54.004 Tell client new packets 20
+DEBUG | 04:29:59 54.104 [ServerAPI] PACKET FROM PHONE (id=0x61f55cef fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:59 54.104 [ServerAPI] handleReceived(USER) (id=0x61f55cef fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:59 54.104 [ServerAPI] Routing sniffing (id=0x61f55cef fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:59 54.104 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:59 54.104 [ServerAPI] Use AES128 key
+INFO  | 04:29:59 54.204 Tell client new packets 21
+DEBUG | 04:29:59 54.304 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:29:59 54.304 [TransparentRadio] Sent via transparent radio (id=0xb0933ceb fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:29:59 54.304 [ServerAPI] PACKET FROM PHONE (id=0x94c104f0 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:59 54.304 [ServerAPI] handleReceived(USER) (id=0x94c104f0 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:59 54.304 [ServerAPI] Routing sniffing (id=0x94c104f0 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:29:59 54.304 [ServerAPI] Expand short PSK #1
+DEBUG | 04:29:59 54.304 [ServerAPI] Use AES128 key
+INFO  | 04:29:59 54.405 Tell client new packets 22
+DEBUG | 04:30:00 55.005 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:30:00 55.005 [TransparentRadio] Sent via transparent radio (id=0x553734ec fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:30:00 55.706 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:30:00 55.706 [TransparentRadio] Sent via transparent radio (id=0x077a30ed fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:30:03 58.108 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:30:03 58.108 [TransparentRadio] Sent via transparent radio (id=0x22b3fcee fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+INFO  | 04:30:05 60.010 [TM] Preloaded 0 next-hop hints from NodeDB
+DEBUG | 04:30:05 60.711 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:30:05 60.711 [TransparentRadio] Sent via transparent radio (id=0x61f55cef fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+DEBUG | 04:30:08 63.214 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:30:08 63.214 [TransparentRadio] Sent via transparent radio (id=0x94c104f0 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+INFO  | 04:30:27 82.335 [ApiServer] Force close previous TCP connection
+DEBUG | 04:30:27 82.335 [ApiServer] PhoneAPI::close()
+INFO  | 04:30:27 82.335 [ApiServer] Incoming API connection
+INFO  | 04:30:27 82.335 [ApiServer] Incoming wifi connection
+INFO  | 04:30:27 82.435 [ServerAPI] Client wants config, nonce=2823197669
+DEBUG | 04:30:27 82.436 [ServerAPI] Got 6 files in manifest
+INFO  | 04:30:27 82.436 [ServerAPI] Start API client config millis=82436
+DEBUG | 04:30:27 82.436 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:30:27 82.436 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:30:27 82.436 [ServerAPI] Send My NodeInfo
+DEBUG | 04:30:27 82.436 [ServerAPI] Send device metadata
+DEBUG | 04:30:27 82.436 [ServerAPI] Send region preset map
+DEBUG | 04:30:27 82.436 [ServerAPI] Send channels 8
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: device
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: position
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: power
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: network
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: display
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: lora
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: bluetooth
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: security
+DEBUG | 04:30:27 82.436 [ServerAPI] Send config: sessionkey
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: mqtt
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: serial
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: ext notification
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: store forward
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: range test
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: telemetry
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: canned message
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: audio
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: status message
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: traffic management
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: tak
+DEBUG | 04:30:27 82.436 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:30:27 82.436 [ServerAPI] Start sending nodeinfos millis=82436
+INFO  | 04:30:27 82.436 [ServerAPI] Start sending nodeinfos millis=82436
+DEBUG | 04:30:27 82.436 [ServerAPI] Done sending 2 of 2 nodeinfos millis=82436
+DEBUG | 04:30:27 82.436 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:27 82.436 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:27 82.436 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:27 82.436 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:27 82.436 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:27 82.436 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:27 82.436 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:30:27 82.436 [ServerAPI] Config Send Complete millis=82436
+INFO  | 04:30:27 82.436 [ServerAPI] Begin position replay: 0 entries millis=82436
+DEBUG | 04:30:27 82.436 [ServerAPI] Replay drain: positions done (count=0) millis=82436
+INFO  | 04:30:27 82.436 [ServerAPI] Begin telemetry replay: 0 entries millis=82436
+DEBUG | 04:30:27 82.436 [ServerAPI] Replay drain: telemetry done (count=0) millis=82436
+INFO  | 04:30:27 82.436 [ServerAPI] Begin environment replay: 0 entries millis=82436
+DEBUG | 04:30:27 82.436 [ServerAPI] Replay drain: environment done (count=0) millis=82436
+INFO  | 04:30:27 82.436 [ServerAPI] Begin status replay: 0 entries millis=82436
+INFO  | 04:30:27 82.436 [ServerAPI] Replay drain complete (status count=0) millis=82436
+INFO  | 04:30:27 82.536 Tell client new packets 23
+DEBUG | 04:30:27 82.537 [ServerAPI] PACKET FROM PHONE (id=0xae712590 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:27 82.537 [ServerAPI] handleReceived(USER) (id=0xae712590 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:27 82.537 [ServerAPI] Routing sniffing (id=0xae712590 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:27 82.537 [ServerAPI] Expand short PSK #1
+DEBUG | 04:30:27 82.537 [ServerAPI] Use AES128 key
+INFO  | 04:30:27 82.637 Tell client new packets 24
+DEBUG | 04:30:27 82.837 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:30:27 82.837 [TransparentRadio] Sent via transparent radio (id=0xae712590 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+WARN  | 04:30:27 82.937 [TransparentRadio] Transparent radio: device refused 0xae712590, result 34
+INFO  | 04:30:33 88.443 [ApiServer] Force close previous TCP connection
+DEBUG | 04:30:33 88.443 [ApiServer] PhoneAPI::close()
+INFO  | 04:30:33 88.443 [ApiServer] Incoming API connection
+INFO  | 04:30:33 88.443 [ApiServer] Incoming wifi connection
+INFO  | 04:30:33 88.544 [ServerAPI] Client wants config, nonce=3283275547
+DEBUG | 04:30:33 88.544 [ServerAPI] Got 6 files in manifest
+INFO  | 04:30:33 88.544 [ServerAPI] Start API client config millis=88544
+DEBUG | 04:30:33 88.544 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:30:33 88.544 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:30:33 88.544 [ServerAPI] Send My NodeInfo
+DEBUG | 04:30:33 88.544 [ServerAPI] Send device metadata
+DEBUG | 04:30:33 88.544 [ServerAPI] Send region preset map
+DEBUG | 04:30:33 88.544 [ServerAPI] Send channels 8
+DEBUG | 04:30:33 88.544 [ServerAPI] Send config: device
+DEBUG | 04:30:33 88.544 [ServerAPI] Send config: position
+DEBUG | 04:30:33 88.544 [ServerAPI] Send config: power
+DEBUG | 04:30:33 88.544 [ServerAPI] Send config: network
+DEBUG | 04:30:33 88.544 [ServerAPI] Send config: display
+DEBUG | 04:30:33 88.545 [ServerAPI] Send config: lora
+DEBUG | 04:30:33 88.545 [ServerAPI] Send config: bluetooth
+DEBUG | 04:30:33 88.545 [ServerAPI] Send config: security
+DEBUG | 04:30:33 88.545 [ServerAPI] Send config: sessionkey
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: mqtt
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: serial
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: ext notification
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: store forward
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: range test
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: telemetry
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: canned message
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: audio
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: status message
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: traffic management
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: tak
+DEBUG | 04:30:33 88.545 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:30:33 88.545 [ServerAPI] Start sending nodeinfos millis=88545
+INFO  | 04:30:33 88.545 [ServerAPI] Start sending nodeinfos millis=88545
+DEBUG | 04:30:33 88.545 [ServerAPI] Done sending 2 of 2 nodeinfos millis=88545
+DEBUG | 04:30:33 88.545 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:33 88.545 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:33 88.545 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:33 88.545 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:33 88.545 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:33 88.545 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:33 88.545 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:30:33 88.545 [ServerAPI] Config Send Complete millis=88545
+INFO  | 04:30:33 88.545 [ServerAPI] Begin position replay: 0 entries millis=88545
+DEBUG | 04:30:33 88.545 [ServerAPI] Replay drain: positions done (count=0) millis=88545
+INFO  | 04:30:33 88.545 [ServerAPI] Begin telemetry replay: 0 entries millis=88545
+DEBUG | 04:30:33 88.545 [ServerAPI] Replay drain: telemetry done (count=0) millis=88545
+INFO  | 04:30:33 88.545 [ServerAPI] Begin environment replay: 0 entries millis=88545
+DEBUG | 04:30:33 88.545 [ServerAPI] Replay drain: environment done (count=0) millis=88545
+INFO  | 04:30:33 88.545 [ServerAPI] Begin status replay: 0 entries millis=88545
+INFO  | 04:30:33 88.545 [ServerAPI] Replay drain complete (status count=0) millis=88545
+INFO  | 04:30:33 88.645 Tell client new packets 25
+DEBUG | 04:30:33 88.645 [ServerAPI] PACKET FROM PHONE (id=0xa059a0b5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:33 88.645 [ServerAPI] handleReceived(USER) (id=0xa059a0b5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:33 88.645 [ServerAPI] Routing sniffing (id=0xa059a0b5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:33 88.645 [ServerAPI] Expand short PSK #1
+DEBUG | 04:30:33 88.645 [ServerAPI] Use AES128 key
+INFO  | 04:30:33 88.746 Tell client new packets 26
+DEBUG | 04:30:33 88.746 [TransparentRadio] Packet TX: 477ms
+DEBUG | 04:30:33 88.746 [TransparentRadio] Sent via transparent radio (id=0xa059a0b5 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x95 priority=70)
+WARN  | 04:30:33 88.846 [TransparentRadio] Transparent radio: device refused 0xa059a0b5, result 32
+INFO  | 04:30:35 90.047 [DeviceTelemetry] Send: air_util_tx=0.199333, channel_utilization=7.950000, battery_level=101, voltage=0.000000, uptime=90
+DEBUG | 04:30:35 90.047 [DeviceTelemetry] Node status update: 0 online, 2 total
+INFO  | 04:30:35 90.047 [DeviceTelemetry] Send packet to phone
+INFO  | 04:30:35 90.047 [DeviceTelemetry] Sending local stats: uptime=90, channel_utilization=7.950000, air_util_tx=0.199333, num_online_nodes=0, num_total_nodes=2, noise_floor=0
+INFO  | 04:30:35 90.047 [DeviceTelemetry] num_packets_tx=0, num_packets_rx=0, num_packets_rx_bad=0
+DEBUG | 04:30:35 90.047 [ServerAPI] phone downloaded packet (id=0xb4e1df9f fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+DEBUG | 04:30:35 90.047 [ServerAPI] phone downloaded packet (id=0x7dcbe7a0 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+INFO  | 04:30:35 90.147 Tell client new packets 28
+WARN  | 04:30:39 94.453 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 04:30:44 99.559 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+WARN  | 04:30:44 99.659 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 04:30:45 100.560 [ApiServer] Force close previous TCP connection
+DEBUG | 04:30:45 100.560 [ApiServer] PhoneAPI::close()
+INFO  | 04:30:45 100.560 [ApiServer] Incoming API connection
+INFO  | 04:30:45 100.560 [ApiServer] Incoming wifi connection
+INFO  | 04:30:45 100.660 [ServerAPI] Client wants config, nonce=993159180
+DEBUG | 04:30:45 100.661 [ServerAPI] Got 6 files in manifest
+INFO  | 04:30:45 100.661 [ServerAPI] Start API client config millis=100661
+DEBUG | 04:30:45 100.661 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:30:45 100.661 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:30:45 100.661 [ServerAPI] Send My NodeInfo
+DEBUG | 04:30:45 100.661 [ServerAPI] Send device metadata
+DEBUG | 04:30:45 100.661 [ServerAPI] Send region preset map
+DEBUG | 04:30:45 100.661 [ServerAPI] Send channels 8
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: device
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: position
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: power
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: network
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: display
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: lora
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: bluetooth
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: security
+DEBUG | 04:30:45 100.661 [ServerAPI] Send config: sessionkey
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: mqtt
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: serial
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: ext notification
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: store forward
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: range test
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: telemetry
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: canned message
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: audio
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: status message
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: traffic management
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: tak
+DEBUG | 04:30:45 100.661 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:30:45 100.661 [ServerAPI] Start sending nodeinfos millis=100661
+INFO  | 04:30:45 100.661 [ServerAPI] Start sending nodeinfos millis=100661
+DEBUG | 04:30:45 100.661 [ServerAPI] Done sending 2 of 2 nodeinfos millis=100661
+DEBUG | 04:30:45 100.661 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:45 100.661 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:45 100.661 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:45 100.661 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:45 100.661 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:45 100.661 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:45 100.661 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:30:45 100.661 [ServerAPI] Config Send Complete millis=100661
+INFO  | 04:30:45 100.661 [ServerAPI] Begin position replay: 0 entries millis=100661
+DEBUG | 04:30:45 100.661 [ServerAPI] Replay drain: positions done (count=0) millis=100661
+INFO  | 04:30:45 100.661 [ServerAPI] Begin telemetry replay: 0 entries millis=100661
+DEBUG | 04:30:45 100.661 [ServerAPI] Replay drain: telemetry done (count=0) millis=100661
+INFO  | 04:30:45 100.661 [ServerAPI] Begin environment replay: 0 entries millis=100661
+DEBUG | 04:30:45 100.661 [ServerAPI] Replay drain: environment done (count=0) millis=100661
+INFO  | 04:30:45 100.661 [ServerAPI] Begin status replay: 0 entries millis=100661
+INFO  | 04:30:45 100.661 [ServerAPI] Replay drain complete (status count=0) millis=100661
+INFO  | 04:30:45 100.761 Tell client new packets 29
+DEBUG | 04:30:45 100.761 [ServerAPI] PACKET FROM PHONE (id=0xc797e57e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:45 100.761 [ServerAPI] handleReceived(USER) (id=0xc797e57e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:45 100.761 [ServerAPI] Routing sniffing (id=0xc797e57e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:30:45 100.761 [ServerAPI] Expand short PSK #1
+DEBUG | 04:30:45 100.761 [ServerAPI] Use AES128 key
+INFO  | 04:30:45 100.861 Tell client new packets 30
+INFO  | 04:30:49 104.767 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+WARN  | 04:30:49 104.867 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 04:30:54 109.973 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+INFO  | 04:30:55 110.073 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+INFO  | 04:30:58 113.978 [ApiServer] Force close previous TCP connection
+DEBUG | 04:30:58 113.978 [ApiServer] PhoneAPI::close()
+INFO  | 04:30:58 113.978 [ApiServer] Incoming API connection
+INFO  | 04:30:58 113.978 [ApiServer] Incoming wifi connection
+INFO  | 04:30:59 114.078 [ServerAPI] Client wants config, nonce=2853706652
+DEBUG | 04:30:59 114.078 [ServerAPI] Got 6 files in manifest
+INFO  | 04:30:59 114.078 [ServerAPI] Start API client config millis=114078
+DEBUG | 04:30:59 114.078 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:30:59 114.079 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:30:59 114.079 [ServerAPI] Send My NodeInfo
+DEBUG | 04:30:59 114.079 [ServerAPI] Send device metadata
+DEBUG | 04:30:59 114.079 [ServerAPI] Send region preset map
+DEBUG | 04:30:59 114.079 [ServerAPI] Send channels 8
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: device
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: position
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: power
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: network
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: display
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: lora
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: bluetooth
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: security
+DEBUG | 04:30:59 114.079 [ServerAPI] Send config: sessionkey
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: mqtt
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: serial
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: ext notification
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: store forward
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: range test
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: telemetry
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: canned message
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: audio
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: status message
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: traffic management
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: tak
+DEBUG | 04:30:59 114.079 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:30:59 114.079 [ServerAPI] Start sending nodeinfos millis=114079
+INFO  | 04:30:59 114.079 [ServerAPI] Start sending nodeinfos millis=114079
+DEBUG | 04:30:59 114.079 [ServerAPI] Done sending 2 of 2 nodeinfos millis=114079
+DEBUG | 04:30:59 114.079 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:59 114.079 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:59 114.079 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:59 114.079 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:59 114.079 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:59 114.079 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:30:59 114.079 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:30:59 114.079 [ServerAPI] Config Send Complete millis=114079
+INFO  | 04:30:59 114.079 [ServerAPI] Begin position replay: 0 entries millis=114079
+DEBUG | 04:30:59 114.079 [ServerAPI] Replay drain: positions done (count=0) millis=114079
+INFO  | 04:30:59 114.079 [ServerAPI] Begin telemetry replay: 0 entries millis=114079
+DEBUG | 04:30:59 114.079 [ServerAPI] Replay drain: telemetry done (count=0) millis=114079
+INFO  | 04:30:59 114.079 [ServerAPI] Begin environment replay: 0 entries millis=114079
+DEBUG | 04:30:59 114.079 [ServerAPI] Replay drain: environment done (count=0) millis=114079
+INFO  | 04:30:59 114.079 [ServerAPI] Begin status replay: 0 entries millis=114079
+INFO  | 04:30:59 114.079 [ServerAPI] Replay drain complete (status count=0) millis=114079
+INFO  | 04:30:59 114.179 Tell client new packets 31
+DEBUG | 04:30:59 114.179 [ServerAPI] PACKET FROM PHONE (id=0x0483a447 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:30:59 114.179 [ServerAPI] handleReceived(USER) (id=0x0483a447 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+INFO  | 04:30:59 114.179 [ServerAPI] Received text msg from=0x00000000, id=0x0483a447, msg=w3 up 00
+DEBUG | 04:30:59 114.179 [ServerAPI] Routing sniffing (id=0x0483a447 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:30:59 114.179 [ServerAPI] Expand short PSK #1
+DEBUG | 04:30:59 114.179 [ServerAPI] Use AES128 key
+INFO  | 04:30:59 114.279 Tell client new packets 32
+DEBUG | 04:30:59 114.279 [TransparentRadio] Packet TX: 460ms
+DEBUG | 04:30:59 114.279 [TransparentRadio] Sent via transparent radio (id=0x0483a447 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=30 hopStart=3 relay=0x95 priority=70)
+WARN  | 04:31:05 120.986 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 04:31:11 126.092 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+INFO  | 04:31:11 126.192 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+INFO  | 04:31:18 133.100 [ApiServer] Force close previous TCP connection
+DEBUG | 04:31:18 133.100 [ApiServer] PhoneAPI::close()
+INFO  | 04:31:18 133.100 [ApiServer] Incoming API connection
+INFO  | 04:31:18 133.100 [ApiServer] Incoming wifi connection
+INFO  | 04:31:18 133.200 [ServerAPI] Client wants config, nonce=274427518
+DEBUG | 04:31:18 133.201 [ServerAPI] Got 6 files in manifest
+INFO  | 04:31:18 133.201 [ServerAPI] Start API client config millis=133201
+DEBUG | 04:31:18 133.201 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:31:18 133.201 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:31:18 133.201 [ServerAPI] Send My NodeInfo
+DEBUG | 04:31:18 133.201 [ServerAPI] Send device metadata
+DEBUG | 04:31:18 133.201 [ServerAPI] Send region preset map
+DEBUG | 04:31:18 133.201 [ServerAPI] Send channels 8
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: device
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: position
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: power
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: network
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: display
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: lora
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: bluetooth
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: security
+DEBUG | 04:31:18 133.201 [ServerAPI] Send config: sessionkey
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: mqtt
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: serial
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: ext notification
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: store forward
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: range test
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: telemetry
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: canned message
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: audio
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: status message
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: traffic management
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: tak
+DEBUG | 04:31:18 133.201 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:31:18 133.201 [ServerAPI] Start sending nodeinfos millis=133201
+INFO  | 04:31:18 133.201 [ServerAPI] Start sending nodeinfos millis=133201
+DEBUG | 04:31:18 133.201 [ServerAPI] Done sending 2 of 2 nodeinfos millis=133201
+DEBUG | 04:31:18 133.201 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:18 133.201 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:18 133.201 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:18 133.201 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:18 133.201 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:18 133.201 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:18 133.201 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:31:18 133.201 [ServerAPI] Config Send Complete millis=133201
+INFO  | 04:31:18 133.201 [ServerAPI] Begin position replay: 0 entries millis=133201
+DEBUG | 04:31:18 133.201 [ServerAPI] Replay drain: positions done (count=0) millis=133201
+INFO  | 04:31:18 133.201 [ServerAPI] Begin telemetry replay: 0 entries millis=133201
+DEBUG | 04:31:18 133.201 [ServerAPI] Replay drain: telemetry done (count=0) millis=133201
+INFO  | 04:31:18 133.201 [ServerAPI] Begin environment replay: 0 entries millis=133201
+DEBUG | 04:31:18 133.201 [ServerAPI] Replay drain: environment done (count=0) millis=133201
+INFO  | 04:31:18 133.201 [ServerAPI] Begin status replay: 0 entries millis=133201
+INFO  | 04:31:18 133.201 [ServerAPI] Replay drain complete (status count=0) millis=133201
+INFO  | 04:31:18 133.301 Tell client new packets 33
+DEBUG | 04:31:18 133.301 [ServerAPI] PACKET FROM PHONE (id=0x1ee3235f fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:31:18 133.301 [ServerAPI] handleReceived(USER) (id=0x1ee3235f fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:31:18 133.301 [ServerAPI] Routing sniffing (id=0x1ee3235f fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+DEBUG | 04:31:18 133.301 [ServerAPI] Expand short PSK #1
+DEBUG | 04:31:18 133.301 [ServerAPI] Use AES128 key
+INFO  | 04:31:18 133.401 Tell client new packets 34
+WARN  | 04:31:25 140.110 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 04:31:30 145.217 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+INFO  | 04:31:30 145.318 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+INFO  | 04:31:31 146.519 [ApiServer] Force close previous TCP connection
+DEBUG | 04:31:31 146.519 [ApiServer] PhoneAPI::close()
+INFO  | 04:31:31 146.519 [ApiServer] Incoming API connection
+INFO  | 04:31:31 146.519 [ApiServer] Incoming wifi connection
+INFO  | 04:31:31 146.619 [ServerAPI] Client wants config, nonce=301982895
+DEBUG | 04:31:31 146.620 [ServerAPI] Got 6 files in manifest
+INFO  | 04:31:31 146.620 [ServerAPI] Start API client config millis=146620
+DEBUG | 04:31:31 146.620 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:31:31 146.620 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:31:31 146.620 [ServerAPI] Send My NodeInfo
+DEBUG | 04:31:31 146.620 [ServerAPI] Send device metadata
+DEBUG | 04:31:31 146.620 [ServerAPI] Send region preset map
+DEBUG | 04:31:31 146.620 [ServerAPI] Send channels 8
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: device
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: position
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: power
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: network
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: display
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: lora
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: bluetooth
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: security
+DEBUG | 04:31:31 146.620 [ServerAPI] Send config: sessionkey
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: mqtt
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: serial
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: ext notification
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: store forward
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: range test
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: telemetry
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: canned message
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: audio
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: status message
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: traffic management
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: tak
+DEBUG | 04:31:31 146.620 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:31:31 146.620 [ServerAPI] Start sending nodeinfos millis=146620
+INFO  | 04:31:31 146.620 [ServerAPI] Start sending nodeinfos millis=146620
+DEBUG | 04:31:31 146.620 [ServerAPI] Done sending 2 of 2 nodeinfos millis=146620
+DEBUG | 04:31:31 146.620 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:31 146.620 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:31 146.620 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:31 146.620 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:31 146.620 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:31 146.620 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:31 146.620 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:31:31 146.620 [ServerAPI] Config Send Complete millis=146620
+INFO  | 04:31:31 146.620 [ServerAPI] Begin position replay: 0 entries millis=146620
+DEBUG | 04:31:31 146.620 [ServerAPI] Replay drain: positions done (count=0) millis=146620
+INFO  | 04:31:31 146.620 [ServerAPI] Begin telemetry replay: 0 entries millis=146620
+DEBUG | 04:31:31 146.620 [ServerAPI] Replay drain: telemetry done (count=0) millis=146620
+INFO  | 04:31:31 146.620 [ServerAPI] Begin environment replay: 0 entries millis=146620
+DEBUG | 04:31:31 146.620 [ServerAPI] Replay drain: environment done (count=0) millis=146620
+INFO  | 04:31:31 146.620 [ServerAPI] Begin status replay: 0 entries millis=146620
+INFO  | 04:31:31 146.620 [ServerAPI] Replay drain complete (status count=0) millis=146620
+INFO  | 04:31:31 146.720 Tell client new packets 35
+DEBUG | 04:31:31 146.720 [ServerAPI] PACKET FROM PHONE (id=0x927c4cd6 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:31:31 146.720 [ServerAPI] handleReceived(USER) (id=0x927c4cd6 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+INFO  | 04:31:31 146.720 [ServerAPI] Received text msg from=0x00000000, id=0x927c4cd6, msg=w3 rec 00
+DEBUG | 04:31:31 146.720 [ServerAPI] Routing sniffing (id=0x927c4cd6 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:31:31 146.720 [ServerAPI] Expand short PSK #1
+DEBUG | 04:31:31 146.720 [ServerAPI] Use AES128 key
+INFO  | 04:31:31 146.820 Tell client new packets 36
+DEBUG | 04:31:31 146.820 [TransparentRadio] Packet TX: 468ms
+DEBUG | 04:31:31 146.820 [TransparentRadio] Sent via transparent radio (id=0x927c4cd6 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=31 hopStart=3 relay=0x95 priority=70)
+INFO  | 04:31:35 150.124 [DeviceTelemetry] Send: air_util_tx=0.225111, channel_utilization=1.546667, battery_level=101, voltage=0.000000, uptime=150
+DEBUG | 04:31:35 150.124 [DeviceTelemetry] Node status update: 0 online, 2 total
+INFO  | 04:31:35 150.124 [DeviceTelemetry] Send packet to phone
+INFO  | 04:31:35 150.224 Tell client new packets 37
+DEBUG | 04:31:35 150.224 [ServerAPI] phone downloaded packet (id=0x84450fa1 fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+INFO  | 04:31:38 153.529 [ApiServer] Force close previous TCP connection
+DEBUG | 04:31:38 153.529 [ApiServer] PhoneAPI::close()
+INFO  | 04:31:38 153.529 [ApiServer] Incoming API connection
+INFO  | 04:31:38 153.529 [ApiServer] Incoming wifi connection
+INFO  | 04:31:38 153.629 [ServerAPI] Client wants config, nonce=1269199779
+DEBUG | 04:31:38 153.630 [ServerAPI] Got 6 files in manifest
+INFO  | 04:31:38 153.630 [ServerAPI] Start API client config millis=153630
+DEBUG | 04:31:38 153.630 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:31:38 153.630 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:31:38 153.630 [ServerAPI] Send My NodeInfo
+DEBUG | 04:31:38 153.630 [ServerAPI] Send device metadata
+DEBUG | 04:31:38 153.630 [ServerAPI] Send region preset map
+DEBUG | 04:31:38 153.630 [ServerAPI] Send channels 8
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: device
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: position
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: power
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: network
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: display
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: lora
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: bluetooth
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: security
+DEBUG | 04:31:38 153.630 [ServerAPI] Send config: sessionkey
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: mqtt
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: serial
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: ext notification
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: store forward
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: range test
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: telemetry
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: canned message
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: audio
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: status message
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: traffic management
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: tak
+DEBUG | 04:31:38 153.630 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:31:38 153.630 [ServerAPI] Start sending nodeinfos millis=153630
+INFO  | 04:31:38 153.630 [ServerAPI] Start sending nodeinfos millis=153630
+DEBUG | 04:31:38 153.630 [ServerAPI] Done sending 2 of 2 nodeinfos millis=153630
+DEBUG | 04:31:38 153.630 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:38 153.630 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:38 153.630 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:38 153.630 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:38 153.630 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:38 153.630 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:38 153.630 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:31:38 153.630 [ServerAPI] Config Send Complete millis=153630
+INFO  | 04:31:38 153.630 [ServerAPI] Begin position replay: 0 entries millis=153630
+DEBUG | 04:31:38 153.630 [ServerAPI] Replay drain: positions done (count=0) millis=153630
+INFO  | 04:31:38 153.630 [ServerAPI] Begin telemetry replay: 0 entries millis=153630
+DEBUG | 04:31:38 153.630 [ServerAPI] Replay drain: telemetry done (count=0) millis=153630
+INFO  | 04:31:38 153.630 [ServerAPI] Begin environment replay: 0 entries millis=153630
+DEBUG | 04:31:38 153.630 [ServerAPI] Replay drain: environment done (count=0) millis=153630
+INFO  | 04:31:38 153.630 [ServerAPI] Begin status replay: 0 entries millis=153630
+INFO  | 04:31:38 153.630 [ServerAPI] Replay drain complete (status count=0) millis=153630
+INFO  | 04:31:38 153.730 Tell client new packets 38
+DEBUG | 04:31:38 153.730 [ServerAPI] PACKET FROM PHONE (id=0x619269fa fr=0x00000000 to=0xbcad6495, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:31:38 153.730 [ServerAPI] Enqueued local (id=0x619269fa fr=0x00000000 to=0xbcad6495, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:31:38 153.730 [ServerAPI] handleReceived(USER) (id=0x619269fa fr=0x00000000 to=0xbcad6495, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:31:38 153.730 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+INFO  | 04:31:38 153.730 [ServerAPI] Received Admin from=0x00000000, id=0x619269fa, portnum=6, payloadlen=29
+INFO  | 04:31:38 153.730 [ServerAPI] Handle admin payload 34
+DEBUG | 04:31:38 153.730 [ServerAPI] Client set config
+DEBUG | 04:31:38 153.730 [ServerAPI] LoRa config, region is not LORA_24, applying directly
+INFO  | 04:31:38 153.730 [ServerAPI] Set config: LoRa
+INFO  | 04:31:38 153.730 [ServerAPI] Save changes to disk
+DEBUG | 04:31:38 153.730 [ServerAPI] Expand short PSK #1
+INFO  | 04:31:38 153.731 [ServerAPI] Wanted region 3, using EU_868
+INFO  | 04:31:38 153.731 [ServerAPI] Radio freq=869.525, config.lora.frequency_offset=0.000
+INFO  | 04:31:38 153.731 [ServerAPI] Set radio: region=EU_868, name=MediumFast, config=4, ch=0, power=10
+INFO  | 04:31:38 153.731 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 869.400024 -> 869.650024 (0.250000 MHz)
+INFO  | 04:31:38 153.731 [ServerAPI] numFreqSlots: 1 x 250.000kHz
+INFO  | 04:31:38 153.731 [ServerAPI] channel_num: 1
+INFO  | 04:31:38 153.731 [ServerAPI] frequency: 869.525024
+INFO  | 04:31:38 153.731 [ServerAPI] Slot time: 16 msec, preamble time: 32 msec
+DEBUG | 04:31:38 153.731 [ServerAPI] Save to disk 1
+DEBUG | 04:31:38 153.731 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+INFO  | 04:31:38 153.731 [ServerAPI] Save /prefs/config.proto
+DEBUG | 04:31:38 153.731 [ServerAPI] Attached ACK proof for 0x619269fa to 0xbcad6495
+INFO  | 04:31:38 153.731 [ServerAPI] Asked module 'Admin' to send a response
+DEBUG | 04:31:38 153.731 [ServerAPI] Routing sniffing (id=0x619269fa fr=0x00000000 to=0xbcad6495, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:31:38 153.731 [ServerAPI] Another module replied to this message, no need for 2nd ack
+DEBUG | 04:31:38 153.731 [ServerAPI] Send response (id=0x29d4eba4 fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x619269fa priority=120)
+DEBUG | 04:31:38 153.731 [ServerAPI] Ignore update from self
+DEBUG | 04:31:38 153.731 [ServerAPI] Enqueued local (id=0x29d4eba4 fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x619269fa priority=120)
+DEBUG | 04:31:38 153.731 [ServerAPI] handleReceived(LOCAL) (id=0x29d4eba4 fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x619269fa priority=120)
+DEBUG | 04:31:38 153.731 [ServerAPI] No modules interested in portnum=5, src=LOCAL
+DEBUG | 04:31:38 153.731 [ServerAPI] phone downloaded packet (id=0x29d4eba4 fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x619269fa priority=120)
+INFO  | 04:31:38 153.831 Tell client new packets 41
+INFO  | 04:31:38 153.831 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+INFO  | 04:31:42 157.637 [ApiServer] Force close previous TCP connection
+DEBUG | 04:31:42 157.637 [ApiServer] PhoneAPI::close()
+INFO  | 04:31:42 157.637 [ApiServer] Incoming API connection
+INFO  | 04:31:42 157.637 [ApiServer] Incoming wifi connection
+INFO  | 04:31:42 157.738 [ServerAPI] Client wants config, nonce=2981931286
+DEBUG | 04:31:42 157.738 [ServerAPI] Got 6 files in manifest
+INFO  | 04:31:42 157.738 [ServerAPI] Start API client config millis=157738
+DEBUG | 04:31:42 157.738 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:31:42 157.738 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:31:42 157.738 [ServerAPI] Send My NodeInfo
+DEBUG | 04:31:42 157.738 [ServerAPI] Send device metadata
+DEBUG | 04:31:42 157.738 [ServerAPI] Send region preset map
+DEBUG | 04:31:42 157.738 [ServerAPI] Send channels 8
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: device
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: position
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: power
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: network
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: display
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: lora
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: bluetooth
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: security
+DEBUG | 04:31:42 157.738 [ServerAPI] Send config: sessionkey
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: mqtt
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: serial
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: ext notification
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: store forward
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: range test
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: telemetry
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: canned message
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: audio
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: status message
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: traffic management
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: tak
+DEBUG | 04:31:42 157.738 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:31:42 157.738 [ServerAPI] Start sending nodeinfos millis=157738
+INFO  | 04:31:42 157.738 [ServerAPI] Start sending nodeinfos millis=157738
+DEBUG | 04:31:42 157.738 [ServerAPI] Done sending 2 of 2 nodeinfos millis=157738
+DEBUG | 04:31:42 157.738 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:42 157.738 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:42 157.738 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:42 157.738 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:42 157.738 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:42 157.738 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:42 157.738 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:31:42 157.738 [ServerAPI] Config Send Complete millis=157738
+INFO  | 04:31:42 157.738 [ServerAPI] Begin position replay: 0 entries millis=157738
+DEBUG | 04:31:42 157.738 [ServerAPI] Replay drain: positions done (count=0) millis=157738
+INFO  | 04:31:42 157.738 [ServerAPI] Begin telemetry replay: 0 entries millis=157738
+DEBUG | 04:31:42 157.738 [ServerAPI] Replay drain: telemetry done (count=0) millis=157738
+INFO  | 04:31:42 157.738 [ServerAPI] Begin environment replay: 0 entries millis=157738
+DEBUG | 04:31:42 157.738 [ServerAPI] Replay drain: environment done (count=0) millis=157738
+INFO  | 04:31:42 157.738 [ServerAPI] Begin status replay: 0 entries millis=157738
+INFO  | 04:31:42 157.738 [ServerAPI] Replay drain complete (status count=0) millis=157738
+INFO  | 04:31:42 157.838 Tell client new packets 42
+DEBUG | 04:31:42 157.838 [ServerAPI] PACKET FROM PHONE (id=0xad41a24a fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:31:42 157.838 [ServerAPI] handleReceived(USER) (id=0xad41a24a fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+INFO  | 04:31:42 157.838 [ServerAPI] Received text msg from=0x00000000, id=0xad41a24a, msg=w3 medium_fast 00
+DEBUG | 04:31:42 157.838 [ServerAPI] Routing sniffing (id=0xad41a24a fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:31:42 157.838 [ServerAPI] Expand short PSK #1
+DEBUG | 04:31:42 157.838 [ServerAPI] Use AES128 key
+INFO  | 04:31:42 157.939 Tell client new packets 43
+DEBUG | 04:31:42 157.939 [TransparentRadio] Packet TX: 150ms
+DEBUG | 04:31:42 157.939 [TransparentRadio] Sent via transparent radio (id=0xad41a24a fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=31 encrypted len=39 hopStart=3 relay=0x95 priority=70)
+INFO  | 04:31:49 164.650 [ApiServer] Force close previous TCP connection
+DEBUG | 04:31:49 164.650 [ApiServer] PhoneAPI::close()
+INFO  | 04:31:49 164.650 [ApiServer] Incoming API connection
+INFO  | 04:31:49 164.650 [ApiServer] Incoming wifi connection
+INFO  | 04:31:49 164.750 [ServerAPI] Client wants config, nonce=1133499676
+DEBUG | 04:31:49 164.750 [ServerAPI] Got 6 files in manifest
+INFO  | 04:31:49 164.750 [ServerAPI] Start API client config millis=164750
+DEBUG | 04:31:49 164.750 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:31:49 164.750 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:31:49 164.750 [ServerAPI] Send My NodeInfo
+DEBUG | 04:31:49 164.750 [ServerAPI] Send device metadata
+DEBUG | 04:31:49 164.750 [ServerAPI] Send region preset map
+DEBUG | 04:31:49 164.750 [ServerAPI] Send channels 8
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: device
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: position
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: power
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: network
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: display
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: lora
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: bluetooth
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: security
+DEBUG | 04:31:49 164.750 [ServerAPI] Send config: sessionkey
+DEBUG | 04:31:49 164.750 [ServerAPI] Send module config: mqtt
+DEBUG | 04:31:49 164.750 [ServerAPI] Send module config: serial
+DEBUG | 04:31:49 164.750 [ServerAPI] Send module config: ext notification
+DEBUG | 04:31:49 164.750 [ServerAPI] Send module config: store forward
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: range test
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: telemetry
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: canned message
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: audio
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: status message
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: traffic management
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: tak
+DEBUG | 04:31:49 164.751 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:31:49 164.751 [ServerAPI] Start sending nodeinfos millis=164751
+INFO  | 04:31:49 164.751 [ServerAPI] Start sending nodeinfos millis=164751
+DEBUG | 04:31:49 164.751 [ServerAPI] Done sending 2 of 2 nodeinfos millis=164751
+DEBUG | 04:31:49 164.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:49 164.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:49 164.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:49 164.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:49 164.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:49 164.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:49 164.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:31:49 164.751 [ServerAPI] Config Send Complete millis=164751
+INFO  | 04:31:49 164.751 [ServerAPI] Begin position replay: 0 entries millis=164751
+DEBUG | 04:31:49 164.751 [ServerAPI] Replay drain: positions done (count=0) millis=164751
+INFO  | 04:31:49 164.751 [ServerAPI] Begin telemetry replay: 0 entries millis=164751
+DEBUG | 04:31:49 164.751 [ServerAPI] Replay drain: telemetry done (count=0) millis=164751
+INFO  | 04:31:49 164.751 [ServerAPI] Begin environment replay: 0 entries millis=164751
+DEBUG | 04:31:49 164.751 [ServerAPI] Replay drain: environment done (count=0) millis=164751
+INFO  | 04:31:49 164.751 [ServerAPI] Begin status replay: 0 entries millis=164751
+INFO  | 04:31:49 164.751 [ServerAPI] Replay drain complete (status count=0) millis=164751
+INFO  | 04:31:49 164.851 Tell client new packets 44
+DEBUG | 04:31:49 164.851 [ServerAPI] PACKET FROM PHONE (id=0xdf1247e1 fr=0x00000000 to=0xbcad6495, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:31:49 164.851 [ServerAPI] Enqueued local (id=0xdf1247e1 fr=0x00000000 to=0xbcad6495, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:31:49 164.851 [ServerAPI] handleReceived(USER) (id=0xdf1247e1 fr=0x00000000 to=0xbcad6495, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:31:49 164.851 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+INFO  | 04:31:49 164.851 [ServerAPI] Received Admin from=0x00000000, id=0xdf1247e1, portnum=6, payloadlen=27
+INFO  | 04:31:49 164.851 [ServerAPI] Handle admin payload 34
+DEBUG | 04:31:49 164.851 [ServerAPI] Client set config
+DEBUG | 04:31:49 164.851 [ServerAPI] LoRa config, region is not LORA_24, applying directly
+INFO  | 04:31:49 164.851 [ServerAPI] Set config: LoRa
+INFO  | 04:31:49 164.851 [ServerAPI] Save changes to disk
+DEBUG | 04:31:49 164.851 [ServerAPI] Expand short PSK #1
+INFO  | 04:31:49 164.851 [ServerAPI] Wanted region 3, using EU_868
+INFO  | 04:31:49 164.851 [ServerAPI] Radio freq=869.525, config.lora.frequency_offset=0.000
+INFO  | 04:31:49 164.851 [ServerAPI] Set radio: region=EU_868, name=LongFast, config=0, ch=0, power=10
+INFO  | 04:31:49 164.851 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 869.400024 -> 869.650024 (0.250000 MHz)
+INFO  | 04:31:49 164.851 [ServerAPI] numFreqSlots: 1 x 250.000kHz
+INFO  | 04:31:49 164.851 [ServerAPI] channel_num: 1
+INFO  | 04:31:49 164.851 [ServerAPI] frequency: 869.525024
+INFO  | 04:31:49 164.851 [ServerAPI] Slot time: 44 msec, preamble time: 131 msec
+DEBUG | 04:31:49 164.851 [ServerAPI] Save to disk 1
+DEBUG | 04:31:49 164.851 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+INFO  | 04:31:49 164.851 [ServerAPI] Save /prefs/config.proto
+DEBUG | 04:31:49 164.851 [ServerAPI] Attached ACK proof for 0xdf1247e1 to 0xbcad6495
+INFO  | 04:31:49 164.851 [ServerAPI] Asked module 'Admin' to send a response
+DEBUG | 04:31:49 164.851 [ServerAPI] Routing sniffing (id=0xdf1247e1 fr=0x00000000 to=0xbcad6495, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+DEBUG | 04:31:49 164.851 [ServerAPI] Another module replied to this message, no need for 2nd ack
+DEBUG | 04:31:49 164.851 [ServerAPI] Send response (id=0x61c05fa7 fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0xdf1247e1 priority=120)
+DEBUG | 04:31:49 164.851 [ServerAPI] Ignore update from self
+DEBUG | 04:31:49 164.851 [ServerAPI] Enqueued local (id=0x61c05fa7 fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0xdf1247e1 priority=120)
+DEBUG | 04:31:49 164.851 [ServerAPI] handleReceived(LOCAL) (id=0x61c05fa7 fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0xdf1247e1 priority=120)
+DEBUG | 04:31:49 164.851 [ServerAPI] No modules interested in portnum=5, src=LOCAL
+DEBUG | 04:31:49 164.851 [ServerAPI] phone downloaded packet (id=0x61c05fa7 fr=0xbcad6495 to=0xbcad6495, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0xdf1247e1 priority=120)
+INFO  | 04:31:49 164.952 Tell client new packets 47
+INFO  | 04:31:49 164.952 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+INFO  | 04:31:53 168.758 [ApiServer] Force close previous TCP connection
+DEBUG | 04:31:53 168.759 [ApiServer] PhoneAPI::close()
+INFO  | 04:31:53 168.759 [ApiServer] Incoming API connection
+INFO  | 04:31:53 168.759 [ApiServer] Incoming wifi connection
+INFO  | 04:31:53 168.859 [ServerAPI] Client wants config, nonce=3118934295
+DEBUG | 04:31:53 168.859 [ServerAPI] Got 6 files in manifest
+INFO  | 04:31:53 168.859 [ServerAPI] Start API client config millis=168859
+DEBUG | 04:31:53 168.859 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+INFO  | 04:31:53 168.859 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+DEBUG | 04:31:53 168.859 [ServerAPI] Send My NodeInfo
+DEBUG | 04:31:53 168.859 [ServerAPI] Send device metadata
+DEBUG | 04:31:53 168.859 [ServerAPI] Send region preset map
+DEBUG | 04:31:53 168.859 [ServerAPI] Send channels 8
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: device
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: position
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: power
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: network
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: display
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: lora
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: bluetooth
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: security
+DEBUG | 04:31:53 168.859 [ServerAPI] Send config: sessionkey
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: mqtt
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: serial
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: ext notification
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: store forward
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: range test
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: telemetry
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: canned message
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: audio
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: remote hardware
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: neighbor info
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: ambient lighting
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: detection sensor
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: paxcounter
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: status message
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: traffic management
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: tak
+DEBUG | 04:31:53 168.859 [ServerAPI] Send module config: mesh beacon
+INFO  | 04:31:53 168.859 [ServerAPI] Start sending nodeinfos millis=168859
+INFO  | 04:31:53 168.859 [ServerAPI] Start sending nodeinfos millis=168859
+DEBUG | 04:31:53 168.859 [ServerAPI] Done sending 2 of 2 nodeinfos millis=168859
+DEBUG | 04:31:53 168.859 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:53 168.859 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:53 168.859 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:53 168.859 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:53 168.859 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:53 168.859 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+DEBUG | 04:31:53 168.859 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+INFO  | 04:31:53 168.859 [ServerAPI] Config Send Complete millis=168859
+INFO  | 04:31:53 168.859 [ServerAPI] Begin position replay: 0 entries millis=168859
+DEBUG | 04:31:53 168.859 [ServerAPI] Replay drain: positions done (count=0) millis=168859
+INFO  | 04:31:53 168.859 [ServerAPI] Begin telemetry replay: 0 entries millis=168859
+DEBUG | 04:31:53 168.859 [ServerAPI] Replay drain: telemetry done (count=0) millis=168859
+INFO  | 04:31:53 168.859 [ServerAPI] Begin environment replay: 0 entries millis=168859
+DEBUG | 04:31:53 168.859 [ServerAPI] Replay drain: environment done (count=0) millis=168859
+INFO  | 04:31:53 168.859 [ServerAPI] Begin status replay: 0 entries millis=168859
+INFO  | 04:31:53 168.859 [ServerAPI] Replay drain complete (status count=0) millis=168859
+INFO  | 04:31:53 168.959 Tell client new packets 48
+DEBUG | 04:31:53 168.959 [ServerAPI] PACKET FROM PHONE (id=0x869bf74e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:31:53 168.960 [ServerAPI] handleReceived(USER) (id=0x869bf74e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+INFO  | 04:31:53 168.960 [ServerAPI] Received text msg from=0x00000000, id=0x869bf74e, msg=w3 long_fast 00
+DEBUG | 04:31:53 168.960 [ServerAPI] Routing sniffing (id=0x869bf74e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+DEBUG | 04:31:53 168.960 [ServerAPI] Expand short PSK #1
+DEBUG | 04:31:53 168.960 [ServerAPI] Use AES128 key
+INFO  | 04:31:54 169.060 Tell client new packets 49
+DEBUG | 04:31:54 169.160 [TransparentRadio] Packet TX: 509ms
+DEBUG | 04:31:54 169.160 [TransparentRadio] Sent via transparent radio (id=0x869bf74e fr=0xbcad6495 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=37 hopStart=3 relay=0x95 priority=70)
+sh: 1: timedatectl: not found
+sh: 1: timedatectl: not found

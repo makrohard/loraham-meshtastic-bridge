@@ -1,0 +1,4 @@
+{"ev": "me", "num": 3518428945, "id": "!d1b6f711", "t": 1795572550.449}
+{"ev": "rx", "fr": G2_NODE, "to": 4294967295, "id": 215998413, "port": "TEXT_MESSAGE_APP", "text": "t9g", "snr": 9.75, "rssi": -51, "hop_limit": 3, "hop_start": 3, "relay": 216, "routing": null, "request_id": null, "t": 1795572562.464}
+{"ev": "rx", "fr": 3518428945, "to": 4294967295, "id": 2902576733, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": null, "request_id": null, "t": 1795572563.666}
+{"ev": "rx", "fr": G2_NODE, "to": 4294967295, "id": 3608277941, "port": "TEXT_MESSAGE_APP", "text": "w3 live g2 t9 long text 0208", "snr": 7.5, "rssi": -52, "hop_limit": 3, "hop_start": 3, "relay": 216, "routing": null, "request_id": null, "t": 1795572577.489}

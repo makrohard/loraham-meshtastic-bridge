@@ -1,0 +1,3 @@
+{"ev": "me", "num": 2802770832, "id": "!a70ee390", "t": 1795602499.85}
+{"ev": "set", "key": "preset", "value": "LONG_FAST", "t": 1795602499.85}
+{"ev": "rx", "fr": 2802770832, "to": 2802770832, "id": 2979060887, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": "NONE", "request_id": 1316346161, "t": 1795602499.988}

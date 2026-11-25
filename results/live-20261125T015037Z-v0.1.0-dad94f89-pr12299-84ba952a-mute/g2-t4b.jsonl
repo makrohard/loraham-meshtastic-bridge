@@ -1,0 +1,6 @@
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "02:03:09Z"}
+{"ev": "sent", "id": 3066472308, "to": "!d1b6f711", "text": "t4b", "t": "02:03:09Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 2530163770, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "local_stats": null, "t": "02:03:27Z"}
+{"ev": "ack", "from": "!G2_NODE", "reason": "MAX_RETRANSMIT", "request_id": 3066472308, "t": "02:03:30Z"}
+{"ev": "ack-wait", "got": true, "t": "02:03:30Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "!G2_NODE", "id": 3942959163, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": null, "hop_start": null, "relay": null, "pki": null, "routing": "MAX_RETRANSMIT", "request_id": 3066472308, "local_stats": null, "t": "02:03:30Z"}

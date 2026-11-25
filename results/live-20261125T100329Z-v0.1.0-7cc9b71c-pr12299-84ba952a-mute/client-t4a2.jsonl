@@ -1,0 +1,6 @@
+{"ev": "me", "num": 2802770832, "id": "!a70ee390", "t": "10:17:53Z"}
+{"ev": "sent", "id": 3042221197, "to": "!G2_NODE", "text": "w3 final t4a dm2", "t": "10:17:53Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "!a70ee390", "id": 209717417, "port": "NODEINFO_APP", "text": null, "snr": 6.0, "rssi": -46, "hop_limit": 3, "hop_start": 3, "relay": 216, "pki": null, "routing": null, "request_id": null, "t": "10:17:53Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "!a70ee390", "id": 108883479, "port": "ROUTING_APP", "text": null, "snr": 6.0, "rssi": -46, "hop_limit": 2, "hop_start": 2, "relay": 216, "pki": null, "routing": "NONE", "request_id": 3042221197, "t": "10:17:56Z"}
+{"ev": "rx", "from": "!a70ee390", "to": "^all", "id": 1771369606, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "t": "10:18:26Z"}
+{"ev": "ack-wait", "got": false, "t": "10:19:23Z"}

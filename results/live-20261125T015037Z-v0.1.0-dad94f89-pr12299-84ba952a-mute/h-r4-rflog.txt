@@ -1,0 +1,29 @@
+2026-11-25T01:57:24.561Z TX rssi=- snr=- len=104 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0x7fc4a24c flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T01:57:54.917Z TX rssi=- snr=- len=35 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0x1220c136 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T01:57:57.092Z RX rssi=-53.00 snr=3.50 len=35 band=868 to=0xffffffff from=0xd1b6f711 id=0x1220c136 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T01:58:00.021Z TX rssi=- snr=- len=35 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0xeedf1937 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T01:58:05.918Z RX rssi=-52.00 snr=3.00 len=35 band=868 to=0xffffffff from=0xd1b6f711 id=0xeedf1937 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T02:01:19.478Z RX rssi=-54.00 snr=3.00 len=25 band=868 to=0xffffffff from=G2_NODE id=0xd84ce89c flags=0x63 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T02:04:51.765Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0xcfbdc4b4 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:04:53.168Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0x11e910b5 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:04:54.567Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0x9a50a0b6 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:04:55.518Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0xdb84b8b7 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:04:56.465Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0xac10f0b8 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:04:57.954Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0x829490b9 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:04:58.992Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0xac6c14ba flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:04:59.947Z TX rssi=- snr=- len=33 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0xa17524bb flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:05:02.557Z RX rssi=-53.00 snr=3.25 len=33 band=868 to=0xffffffff from=0xd1b6f711 id=0xcfbdc4b4 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T02:05:05.270Z RX rssi=-54.00 snr=3.75 len=33 band=868 to=0xffffffff from=0xd1b6f711 id=0x11e910b5 flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T02:05:24.261Z RX rssi=-52.00 snr=4.25 len=33 band=868 to=0xffffffff from=0xd1b6f711 id=0xac6c14ba flags=0x62 ch=0x08 next=0x00 relay=0xd8
+2026-11-25T02:06:51.376Z TX rssi=- snr=- len=37 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0xdbc0d1e5 flags=0x63 ch=0x08 next=0x00 relay=0x11
+2026-11-25T02:08:27.633Z RX rssi=-51.00 snr=9.25 len=98 band=868 to=0xffffffff from=G2_NODE id=0x22fa1595 flags=0x63 ch=0x1f next=0x00 relay=0xd8
+2026-11-25T02:08:44.846Z TX rssi=- snr=- len=30 outcome=ok band=868 to=0xffffffff from=0xd1b6f711 id=0x170d012e flags=0x63 ch=0x1f next=0x00 relay=0x11
+2026-11-25T02:08:47.086Z RX rssi=-53.00 snr=8.25 len=30 band=868 to=0xffffffff from=0xd1b6f711 id=0x170d012e flags=0x62 ch=0x1f next=0x00 relay=0xd8
+2026-11-25T02:09:22.228Z RX rssi=-51.00 snr=9.75 len=25 band=868 to=0xffffffff from=G2_NODE id=0x0cdfdfcd flags=0x63 ch=0x1f next=0x00 relay=0xd8
+2026-11-25T02:09:37.273Z RX rssi=-52.00 snr=7.50 len=50 band=868 to=0xffffffff from=G2_NODE id=0xd711f3b5 flags=0x63 ch=0x1f next=0x00 relay=0xd8
+2026-11-25T01:58:41.321Z [868] RX read error: -7, packet dropped, drops=1
+2026-11-25T01:59:39.787Z [868] RX read error: -7, packet dropped, drops=2
+2026-11-25T02:03:10.599Z [868] RX read error: -7, packet dropped, drops=3
+2026-11-25T02:03:17.306Z [868] RX read error: -7, packet dropped, drops=4
+2026-11-25T02:03:24.738Z [868] RX read error: -7, packet dropped, drops=5
+2026-11-25T02:06:55.220Z [868] RX read error: -7, packet dropped, drops=1

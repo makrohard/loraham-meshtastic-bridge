@@ -1,0 +1,23 @@
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:10:03Z"}
+{"ev": "sent", "id": 1076745403, "to": "^all", "text": "w3 final g2 l1 1 101001 padpadpadpadpadpadpadpad", "t": "10:10:03Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:10:23Z"}
+{"ev": "sent", "id": 2114974658, "to": "^all", "text": "w3 final g2 l1 2 101021 padpadpadpadpadpadpadpad", "t": "10:10:23Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:10:43Z"}
+{"ev": "sent", "id": 419897684, "to": "^all", "text": "w3 final g2 l1 3 101041 padpadpadpadpadpadpadpad", "t": "10:10:43Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 2614238735, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "t": "10:10:43Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:11:03Z"}
+{"ev": "sent", "id": 2460900810, "to": "^all", "text": "w3 final g2 l1 4 101102 padpadpadpadpadpadpadpad", "t": "10:11:03Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:11:24Z"}
+{"ev": "sent", "id": 3897656223, "to": "^all", "text": "w3 final g2 l1 5 101122 padpadpadpadpadpadpadpad", "t": "10:11:24Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:11:44Z"}
+{"ev": "sent", "id": 2842197191, "to": "^all", "text": "w3 final g2 l1 6 101143 padpadpadpadpadpadpadpad", "t": "10:11:44Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 2507487760, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "t": "10:11:44Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:12:04Z"}
+{"ev": "sent", "id": 3913498686, "to": "^all", "text": "w3 final g2 l1 7 101203 padpadpadpadpadpadpadpad", "t": "10:12:05Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:12:27Z"}
+{"ev": "sent", "id": 787779750, "to": "^all", "text": "w3 final g2 l1 8 101223 padpadpadpadpadpadpadpad", "t": "10:12:27Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 37641745, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "t": "10:12:27Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:12:48Z"}
+{"ev": "sent", "id": 1699899706, "to": "^all", "text": "w3 final g2 l1 9 101246 padpadpadpadpadpadpadpad", "t": "10:12:48Z"}
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:13:08Z"}
+{"ev": "sent", "id": 3490828499, "to": "^all", "text": "w3 final g2 l1 10 101307 padpadpadpadpadpadpadpad", "t": "10:13:08Z"}

@@ -1,0 +1,21 @@
+DEBUG | 10:22:27 871.265 [ServerAPI] phone downloaded packet (id=0x5a96c88b fr=0xa70ee390 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+WARN  | 10:23:21 925.833 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 10:23:26 930.243 [HOPSCALE] hop=7 util=1% nodes=1 samp=1/1 filt=1/1
+INFO  | 10:23:26 930.944 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+WARN  | 10:23:27 931.045 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 10:23:27 931.145 [DeviceTelemetry] Send: air_util_tx=0.207972, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=931
+DEBUG | 10:23:27 931.145 [DeviceTelemetry] Node status update: 0 online, 2 total
+INFO  | 10:23:27 931.145 [DeviceTelemetry] Send packet to phone
+INFO  | 10:23:27 931.245 Tell client new packets 57
+DEBUG | 10:23:27 931.345 [ServerAPI] phone downloaded packet (id=0xe7714c8c fr=0xa70ee390 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+INFO  | 10:23:27 931.345 [ServerAPI] Lost phone connection
+DEBUG | 10:23:27 931.345 [ServerAPI] PhoneAPI::close()
+DEBUG | 10:23:27 931.445 [ApiServer] PhoneAPI::close()
+INFO  | 10:23:32 936.153 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+WARN  | 10:23:32 936.253 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 10:23:37 941.362 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+WARN  | 10:23:37 941.462 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 10:23:42 946.571 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+WARN  | 10:23:42 946.671 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+INFO  | 10:23:47 951.779 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+INFO  | 10:23:47 951.879 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready

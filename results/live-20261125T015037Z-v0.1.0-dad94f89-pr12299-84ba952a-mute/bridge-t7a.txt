@@ -1,0 +1,13 @@
+2026-11-25 03:05:57,065 WARNING loraham_mt.daemon: daemon CONF socket closed
+2026-11-25 03:06:02,072 WARNING loraham_mt.daemon: daemon DATA socket closed
+2026-11-25 03:06:02,184 WARNING loraham_mt.node: client refused: no daemon
+2026-11-25 03:06:07,077 WARNING loraham_mt.node: daemon not reachable (no reply to 'SET TXRESULT=1'); retrying in 5 s
+2026-11-25 03:06:07,390 WARNING loraham_mt.node: client refused: no daemon
+2026-11-25 03:06:12,083 WARNING loraham_mt.daemon: daemon CONF reader ended: ConnectionResetError: [Errno 104] Connection reset by peer
+2026-11-25 03:06:12,083 WARNING loraham_mt.daemon: daemon CONF socket closed
+2026-11-25 03:06:12,596 WARNING loraham_mt.node: client refused: no daemon
+2026-11-25 03:06:17,088 WARNING loraham_mt.node: daemon not reachable (no reply to 'SET TXRESULT=1'); retrying in 5 s
+2026-11-25 03:06:17,804 WARNING loraham_mt.node: client refused: no daemon
+2026-11-25 03:06:22,094 INFO loraham_mt.daemon: daemon radio READY, chip family SX1262
+2026-11-25 03:06:22,138 INFO loraham_mt.node: applied and read back: SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10
+2026-11-25 03:06:23,011 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x00000000

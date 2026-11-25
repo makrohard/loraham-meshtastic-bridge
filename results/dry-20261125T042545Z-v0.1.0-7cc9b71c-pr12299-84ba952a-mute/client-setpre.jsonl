@@ -1,0 +1,5 @@
+{"ev": "me", "num": 855638017, "id": "!33000001", "t": 1795580748.065}
+{"ev": "set", "key": "role", "value": "CLIENT_MUTE", "t": 1795580748.065}
+{"ev": "rx", "fr": 855638017, "to": 855638017, "id": 2563556523, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": "NONE", "request_id": 277119360, "t": 1795580748.205}
+{"ev": "set", "key": "tx_power", "value": 10, "t": 1795580750.065}
+{"ev": "rx", "fr": 855638017, "to": 855638017, "id": 1515734188, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": "NONE", "request_id": 3928708481, "t": 1795580750.066}

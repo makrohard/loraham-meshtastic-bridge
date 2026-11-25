@@ -1,0 +1,5 @@
+{"ev": "me", "num": 2802770832, "id": "!a70ee390", "t": "10:14:54Z"}
+{"ev": "sent", "id": 3700649444, "to": "!G2_NODE", "text": "w3 final t4a dm", "t": "10:14:54Z"}
+{"ev": "ack", "from": "!a70ee390", "reason": "PKI_SEND_FAIL_PUBLIC_KEY", "request_id": 3700649444, "t": "10:14:54Z"}
+{"ev": "ack-wait", "got": true, "t": "10:14:54Z"}
+{"ev": "rx", "from": "!a70ee390", "to": "!a70ee390", "id": 767947906, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": null, "hop_start": null, "relay": null, "pki": null, "routing": "PKI_SEND_FAIL_PUBLIC_KEY", "request_id": 3700649444, "t": "10:14:54Z"}

@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]  # the SPDX `license` expression
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loraham-meshtastic-bridge"
+version = "0.1.0"
+description = "A transparent-mode Meshtastic node on the LoRaHAM daemon's radio, for meshtasticd's Lora Module transparent"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+# protobuf: the runtime of the code tools/gen-protos.sh generates (grpcio-tools 1.74.0 = protoc 6.31.1)
+dependencies = ["protobuf>=6.31.1,<7"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "grpcio-tools==1.74.0"]
+
+[project.scripts]
+loraham-meshtastic-bridge = "loraham_mt.__main__:main"
+
+[tool.setuptools]
+packages = ["loraham_mt", "loraham_mt.pb"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+extend-exclude = ["loraham_mt/pb/*_pb2.py", "protobufs"]
+
+[tool.ruff.lint]
+# The rule set is frozen explicitly (as in the sibling LoRaHAM repos), so a ruff release that changes its
+# default selection cannot add rules behind our back.
+select = [
+    "E4", "E7", "E9", "F", "W", "I", "UP", "B", "S", "SIM", "RUF", "PIE", "PERF", "FURB", "C4",
+    "ISC", "PYI", "EXE", "DTZ", "TRY", "BLE", "PLE", "PLW", "PLR0124",
+]
+ignore = [
+    "S101",    # `assert` in tests
+    "RUF001", "RUF002", "RUF003",  # intentional typographic non-ASCII in messages and comments
+    "TRY003",  # long messages in raise(...)
+    "TRY300",  # "move to else": the straight-line form reads better here
+    "BLE001",  # blind except: a bad frame is skipped, never propagated
+    "ISC001",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# the dry-run harness drives meshtasticd, the bridge and the fake daemon as subprocesses with fixed argv, checks each
+# result itself, and keeps the background processes' log files open for their whole life
+"tools/w3/*.py" = ["S603", "PLW1510", "SIM115"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

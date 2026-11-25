@@ -1,0 +1,27 @@
+2026-11-25 03:04:50,880 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0xcfbdc4b4
+2026-11-25 03:04:51,482 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0x11e910b5
+2026-11-25 03:04:51,827 INFO loraham_mt.node: TX 0xcfbdc4b4 from 0xd1b6f711 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 03:04:51,827 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0xcfbdc4b4
+2026-11-25 03:04:51,983 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0x9a50a0b6
+2026-11-25 03:04:52,684 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0xdb84b8b7
+2026-11-25 03:04:53,226 INFO loraham_mt.node: TX 0x11e910b5 from 0xd1b6f711 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 03:04:53,226 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0x11e910b5
+2026-11-25 03:04:53,385 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0xac10f0b8
+2026-11-25 03:04:54,187 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0x829490b9
+2026-11-25 03:04:54,625 INFO loraham_mt.node: TX 0x9a50a0b6 from 0xd1b6f711 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 03:04:54,626 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0x9a50a0b6
+2026-11-25 03:04:54,988 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0xac6c14ba
+2026-11-25 03:04:55,582 INFO loraham_mt.node: TX 0xdb84b8b7 from 0xd1b6f711 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 03:04:55,582 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0xdb84b8b7
+2026-11-25 03:04:55,790 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0xa17524bb
+2026-11-25 03:04:56,529 INFO loraham_mt.node: TX 0xac10f0b8 from 0xd1b6f711 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 03:04:56,529 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0xac10f0b8
+2026-11-25 03:04:58,018 INFO loraham_mt.node: TX 0x829490b9 from 0xd1b6f711 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 03:04:58,018 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0x829490b9
+2026-11-25 03:04:59,055 INFO loraham_mt.node: TX 0xac6c14ba from 0xd1b6f711 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 03:04:59,055 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0xac6c14ba
+2026-11-25 03:05:00,012 INFO loraham_mt.node: TX 0xa17524bb from 0xd1b6f711 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 03:05:00,012 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0xa17524bb
+2026-11-25 03:05:02,560 INFO loraham_mt.node: RX 0xcfbdc4b4 from 0xd1b6f711 to 0xffffffff 33 B rssi -53.0 snr 3.25
+2026-11-25 03:05:05,274 INFO loraham_mt.node: RX 0x11e910b5 from 0xd1b6f711 to 0xffffffff 33 B rssi -54.0 snr 3.75
+2026-11-25 03:05:24,265 INFO loraham_mt.node: RX 0xac6c14ba from 0xd1b6f711 to 0xffffffff 33 B rssi -52.0 snr 4.25

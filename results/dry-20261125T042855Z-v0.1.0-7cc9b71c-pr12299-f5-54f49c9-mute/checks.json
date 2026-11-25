@@ -1,0 +1,626 @@
+[
+ {
+  "id": "S2",
+  "what": "bridge up on loopback, daemon opened (SET TXRESULT=1, GET STATUS)",
+  "result": "PASS",
+  "evidence": [
+   "2026-11-25 05:28:56,642 INFO __main__: 0.1.0 listening on 127.0.0.1:24403",
+   "2026-11-25 05:28:56,643 INFO loraham_mt.daemon: daemon radio READY, chip family SX1262"
+  ]
+ },
+ {
+  "id": "S3",
+  "what": "meshtasticd container start",
+  "result": "INFO",
+  "evidence": [
+   0,
+   "3a70ce91cfe0",
+   ""
+  ]
+ },
+ {
+  "id": "S3",
+  "what": "meshtasticd API up and its transparent link reaches the bridge through pasta -T",
+  "result": "PASS",
+  "evidence": [
+   "INFO  | 04:28:57 0.106 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403"
+  ]
+ },
+ {
+  "id": "S4a",
+  "what": "handshake done: want_config dump answered, region UNSET leaves the node as it is",
+  "result": "PASS",
+  "evidence": [
+   "WARN  | 04:28:57 0.206 [TransparentRadio] Transparent radio: no LoRa region set, so 127.0.0.1:24403 is left as it is"
+  ]
+ },
+ {
+  "id": "S4b",
+  "what": "no SET to the daemon and no positive free before a push",
+  "result": "PASS",
+  "evidence": [
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ {
+  "id": "S4d",
+  "what": "every FromRadio of the handshake decodes at meshtasticd (no 'undecodable FromRadio')",
+  "result": "PASS",
+  "evidence": []
+ },
+ {
+  "id": "S4c",
+  "what": "meshtasticd node + LoRa config before setradio",
+  "result": "INFO",
+  "evidence": [
+   {
+    "ev": "me",
+    "num": 855638017,
+    "id": "!33000001",
+    "t": 1795580937.608
+   },
+   {
+    "ev": "lora",
+    "region": 0,
+    "preset": 0,
+    "tx_power": 30,
+    "channel_num": 0,
+    "transparent_mode": null,
+    "role": "CLIENT",
+    "t": 1795580937.609
+   }
+  ]
+ },
+ {
+  "id": "S5",
+  "what": "setpre role CLIENT_MUTE + tx_power 10 (region UNSET)",
+  "result": "INFO",
+  "evidence": [
+   0,
+   [
+    {
+     "ev": "me",
+     "num": 855638017,
+     "id": "!33000001",
+     "t": 1795580938.612
+    },
+    {
+     "ev": "set",
+     "key": "role",
+     "value": "CLIENT_MUTE",
+     "t": 1795580938.613
+    },
+    {
+     "ev": "rx",
+     "fr": 855638017,
+     "to": 855638017,
+     "id": 342186351,
+     "port": "ROUTING_APP",
+     "text": null,
+     "snr": null,
+     "rssi": null,
+     "hop_limit": 3,
+     "hop_start": null,
+     "relay": null,
+     "routing": "NONE",
+     "request_id": 555312728,
+     "t": 1795580938.751
+    },
+    {
+     "ev": "set",
+     "key": "tx_power",
+     "value": 10,
+     "t": 1795580940.613
+    },
+    {
+     "ev": "rx",
+     "fr": 855638017,
+     "to": 855638017,
+     "id": 3850953072,
+     "port": "ROUTING_APP",
+     "text": null,
+     "snr": null,
+     "rssi": null,
+     "hop_limit": 3,
+     "hop_start": null,
+     "relay": null,
+     "routing": "NONE",
+     "request_id": 1346983513,
+     "t": 1795580940.713
+    }
+   ]
+  ]
+ },
+ {
+  "id": "S5b0",
+  "what": "the role write's self-reboot re-execs meshtasticd in the container (absolute argv[0]) and it is back",
+  "result": "PASS",
+  "evidence": [
+   [
+    "INFO  | 04:29:05 8.720 Rebooting"
+   ],
+   [
+    "Portduino is starting, VFS root at /root/.portduino/default"
+   ],
+   []
+  ]
+ },
+ {
+  "id": "S5p",
+  "what": "read back before region: role CLIENT_MUTE, tx_power 10, region UNSET",
+  "result": "PASS",
+  "evidence": {
+   "ev": "lora",
+   "region": 0,
+   "preset": 0,
+   "tx_power": 10,
+   "channel_num": 0,
+   "transparent_mode": null,
+   "role": "CLIENT_MUTE",
+   "t": 1795580952.051
+  }
+ },
+ {
+  "id": "S5q",
+  "what": "nothing at the daemon before region (no SET, no frame)",
+  "result": "PASS",
+  "evidence": 0
+ },
+ {
+  "id": "S5r0",
+  "what": "setregion EU_868 LONG_FAST",
+  "result": "INFO",
+  "evidence": [
+   0,
+   [
+    {
+     "ev": "me",
+     "num": 855638017,
+     "id": "!33000001",
+     "t": 1795580953.157
+    },
+    {
+     "ev": "set",
+     "key": "region",
+     "value": "EU_868",
+     "t": 1795580953.158
+    },
+    {
+     "ev": "rx",
+     "fr": 3165480085,
+     "to": 3165480085,
+     "id": 599173021,
+     "port": "ROUTING_APP",
+     "text": null,
+     "snr": null,
+     "rssi": null,
+     "hop_limit": 3,
+     "hop_start": null,
+     "relay": null,
+     "routing": "NO_RESPONSE",
+     "request_id": 1200779984,
+     "t": 1795580953.298
+    }
+   ]
+  ]
+ },
+ {
+  "id": "S5a",
+  "what": "meshtasticd reports the transparent radio ready",
+  "result": "PASS",
+  "evidence": [
+   "INFO  | 04:29:12 7.625 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready"
+  ]
+ },
+ {
+  "id": "S5b",
+  "what": "daemon got the table SET (EU_868 LONG_FAST slot 1 = 869.525 MHz SF11 BW250 CR5 SYNC 0x2B PRE 16, POWER 10) and a GET RADIO read-back after it",
+  "result": "PASS",
+  "evidence": [
+   "SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10 -> OK",
+   "GET RADIO -> RADIO RADIO=READY MODE=LORA FREQ=869.525 SF=11 BW=250.0 CR=5 PREAMBLE=16 SYNC=0x2B CRC=1 LDRO=AUTO POWER=10"
+  ]
+ },
+ {
+  "id": "S5c",
+  "what": "QueueStatus free>0 only after 'applied and read back' (log order)",
+  "result": "PASS",
+  "evidence": [
+   "2026-11-25 05:29:05,835 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0x00000000",
+   "2026-11-25 05:29:13,255 INFO loraham_mt.node: applied and read back: SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10",
+   "2026-11-25 05:29:13,255 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x00000000"
+  ]
+ },
+ {
+  "id": "S5d",
+  "what": "meshtasticd node + LoRa config after setradio (tx_power read back as applied)",
+  "result": "INFO",
+  "evidence": [
+   {
+    "ev": "me",
+    "num": 3165480085,
+    "id": "!bcad6495",
+    "t": 1795580957.27
+   },
+   {
+    "ev": "lora",
+    "region": 3,
+    "preset": 0,
+    "tx_power": 10,
+    "channel_num": 0,
+    "transparent_mode": null,
+    "role": "CLIENT_MUTE",
+    "t": 1795580957.27
+   }
+  ]
+ },
+ {
+  "id": "S6a",
+  "what": "every text reached the daemon exactly once, decrypted with the channel key to the same text",
+  "result": "PASS",
+  "evidence": {
+   "sent": [
+    "w3 tx 00",
+    "w3 tx 01",
+    "w3 tx 02"
+   ],
+   "decrypted": [
+    "w3 tx 00",
+    "w3 tx 01",
+    "w3 tx 02"
+   ]
+  }
+ },
+ {
+  "id": "S6b",
+  "what": "16-byte header: to broadcast, from = meshtasticd's node, channel hash 0x08",
+  "result": "PASS",
+  "evidence": [
+   {
+    "id": "0x97ab80bf",
+    "fr": "0xbcad6495",
+    "to": "0xffffffff",
+    "hop_limit": 3,
+    "hop_start": 3,
+    "channel": 8,
+    "relay": 149,
+    "len": 30
+   },
+   {
+    "id": "0xe03324c0",
+    "fr": "0xbcad6495",
+    "to": "0xffffffff",
+    "hop_limit": 3,
+    "hop_start": 3,
+    "channel": 8,
+    "relay": 149,
+    "len": 30
+   },
+   {
+    "id": "0xc2c264c1",
+    "fr": "0xbcad6495",
+    "to": "0xffffffff",
+    "hop_limit": 3,
+    "hop_start": 3,
+    "channel": 8,
+    "relay": 149,
+    "len": 30
+   }
+  ]
+ },
+ {
+  "id": "S6c",
+  "what": "each frame went out on the read-back settings (fake state at TX = the SET)",
+  "result": "PASS",
+  "evidence": 3
+ },
+ {
+  "id": "S6d",
+  "what": "TX_RESULT OK -> bridge 'TX ... TX_RESULT OK' + QueueStatus res=0 per frame",
+  "result": "PASS",
+  "evidence": [
+   "2026-11-25 05:29:18,876 INFO loraham_mt.node: TX 0x97ab80bf from 0xbcad6495 to 0xffffffff 30 B: TX_RESULT OK",
+   "2026-11-25 05:29:21,776 INFO loraham_mt.node: TX 0xe03324c0 from 0xbcad6495 to 0xffffffff 30 B: TX_RESULT OK",
+   "2026-11-25 05:29:24,782 INFO loraham_mt.node: TX 0xc2c264c1 from 0xbcad6495 to 0xffffffff 30 B: TX_RESULT OK"
+  ]
+ },
+ {
+  "id": "S7a",
+  "what": "bridge passed the RX frames on with RSSI/SNR (and dropped the short one)",
+  "result": "PASS",
+  "evidence": [
+   "2026-11-25 05:29:28,637 INFO loraham_mt.node: RX 0x5733a001 from 0x0a0b0c0d to 0xffffffff 28 B rssi -80.0 snr 7.5",
+   "2026-11-25 05:29:31,637 INFO loraham_mt.node: RX 0xe23f5ca7 from 0xc0de0001 to 0xc0de0002 29 B rssi -41.0 snr 6.0",
+   "2026-11-25 05:29:34,637 INFO loraham_mt.node: RX 10 B dropped: no sender or shorter than the header"
+  ]
+ },
+ {
+  "id": "S7b",
+  "what": "meshtasticd logged Lora RX for both with rxRSSI/rxSNR from the daemon",
+  "result": "PASS",
+  "evidence": [
+   "DEBUG | 04:29:27 22.956 [TransparentRadio] Lora RX (id=0x5733a001 fr=0x0a0b0c0d to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=28 rxSNR=7.5 rxRSSI=-80 hopStart=3 relay=0xd)",
+   "DEBUG | 04:29:30 25.967 [TransparentRadio] Lora RX (id=0xe23f5ca7 fr=0xc0de0001 to=0xc0de0002, transport = 1, WantAck=0, HopLim=3 Ch=8 encrypted len=29 rxSNR=6 rxRSSI=-41 hopStart=3 relay=0x1)"
+  ]
+ },
+ {
+  "id": "S7c",
+  "what": "meshtasticd's API client got the crafted text from !0a0b0c0d with rssi -80 / snr 7.5",
+  "result": "PASS",
+  "evidence": [
+   {
+    "ev": "rx",
+    "fr": 168496141,
+    "to": 4294967295,
+    "id": 1463001089,
+    "port": "TEXT_MESSAGE_APP",
+    "text": "w3 rx 00",
+    "snr": 7.5,
+    "rssi": -80,
+    "hop_limit": 2,
+    "hop_start": 3,
+    "relay": 13,
+    "routing": null,
+    "request_id": null,
+    "t": 1795580968.996
+   }
+  ]
+ },
+ {
+  "id": "S7d",
+  "what": "API client events (rx)",
+  "result": "INFO",
+  "evidence": [
+   {
+    "ev": "rx",
+    "fr": 168496141,
+    "to": 4294967295,
+    "id": 1463001089,
+    "port": "TEXT_MESSAGE_APP",
+    "text": "w3 rx 00",
+    "snr": 7.5,
+    "rssi": -80,
+    "hop_limit": 2,
+    "hop_start": 3,
+    "relay": 13,
+    "routing": null,
+    "request_id": null,
+    "t": 1795580968.996
+   }
+  ]
+ },
+ {
+  "id": "S7e",
+  "what": "CLIENT_MUTE: meshtasticd relayed none of the received frames (no third-party TX)",
+  "result": "PASS",
+  "evidence": []
+ },
+ {
+  "id": "S7g",
+  "what": "own non-probe frames (NodeInfo etc.: count them in the live TX budget)",
+  "result": "INFO",
+  "evidence": [
+   {
+    "id": "0x9ec9df9e",
+    "to": "0x0a0b0c0d",
+    "port": 4,
+    "len": 106
+   }
+  ]
+ },
+ {
+  "id": "S7f",
+  "what": "API client force-closes (meshtasticd serves one API client; 0 expected per client run)",
+  "result": "INFO",
+  "evidence": 6
+ },
+ {
+  "id": "S8a",
+  "what": "free fell to 0 under the burst and came back to 4 (bridge logs every QueueStatus)",
+  "result": "PASS",
+  "evidence": [
+   3,
+   2,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "S8b",
+  "what": "no frame lost or doubled: each of the 8 burst packets reached the daemon once (by packet id)",
+  "result": "PASS",
+  "evidence": {
+   "sent": [
+    "0xb2bc40e9",
+    "0xbb5804ea",
+    "0xb0933ceb",
+    "0x553734ec",
+    "0x077a30ed",
+    "0x22b3fcee",
+    "0x61f55cef",
+    "0x94c104f0"
+   ],
+   "tx": [
+    "0xb2bc40e9",
+    "0xbb5804ea",
+    "0xb0933ceb",
+    "0x553734ec",
+    "0x077a30ed",
+    "0x22b3fcee",
+    "0x61f55cef",
+    "0x94c104f0"
+   ]
+  }
+ },
+ {
+  "id": "S9-3",
+  "what": "TX_RESULT RADIO_NOT_READY -> QueueStatus res=34, status named in the log",
+  "result": "PASS",
+  "evidence": [
+   "2026-11-25 05:30:28,568 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0xae712590",
+   "2026-11-25 05:30:28,569 WARNING loraham_mt.node: TX 0xae712590 from 0xbcad6495 to 0xffffffff 33 B: TX_RESULT RADIO_NOT_READY",
+   "2026-11-25 05:30:28,569 INFO loraham_mt.node: QueueStatus res=34 free=4/4 id=0xae712590"
+  ]
+ },
+ {
+  "id": "S9-4",
+  "what": "TX_RESULT RADIO_ERROR -> QueueStatus res=32, status named in the log",
+  "result": "PASS",
+  "evidence": [
+   "2026-11-25 05:30:34,477 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0xa059a0b5",
+   "2026-11-25 05:30:34,478 WARNING loraham_mt.node: TX 0xa059a0b5 from 0xbcad6495 to 0xffffffff 33 B: TX_RESULT RADIO_ERROR",
+   "2026-11-25 05:30:34,478 INFO loraham_mt.node: QueueStatus res=32 free=4/4 id=0xa059a0b5"
+  ]
+ },
+ {
+  "id": "S9m",
+  "what": "meshtasticd side of the refusals",
+  "result": "INFO",
+  "evidence": [
+   "WARN  | 04:30:27 82.937 [TransparentRadio] Transparent radio: device refused 0xae712590, result 34",
+   "WARN  | 04:30:33 88.846 [TransparentRadio] Transparent radio: device refused 0xa059a0b5, result 32"
+  ]
+ },
+ {
+  "id": "S10a",
+  "what": "RADIO=UNPLUGGED: bridge closed the client link, meshtasticd saw it lost",
+  "result": "PASS",
+  "evidence": [
+   "2026-11-25 05:30:40,158 INFO loraham_mt.node: daemon radio UNPLUGGED",
+   "2026-11-25 05:30:40,158 WARNING loraham_mt.node: radio UNPLUGGED: closing the client link",
+   "2026-11-25 05:30:45,290 WARNING loraham_mt.node: client refused: radio not ready"
+  ]
+ },
+ {
+  "id": "S10b",
+  "what": "no TX_PACKET while the radio was not READY",
+  "result": "PASS",
+  "evidence": 0
+ },
+ {
+  "id": "S10c",
+  "what": "on READY: SET + read-back again, meshtasticd ready again",
+  "result": "PASS",
+  "evidence": [
+   [
+    "SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10"
+   ],
+   [
+    "INFO  | 04:30:55 110.073 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready"
+   ]
+  ]
+ },
+ {
+  "id": "S10d",
+  "what": "TX works again after the return",
+  "result": "PASS",
+  "evidence": 1
+ },
+ {
+  "id": "S11a",
+  "what": "read-back POWER 9 != 10: bridge logs the difference and keeps free 0",
+  "result": "PASS",
+  "evidence": [
+   "2026-11-25 05:31:10,630 ERROR loraham_mt.node: daemon read-back 'RADIO RADIO=READY MODE=LORA FREQ=869.525 SF=11 BW=250.0 CR=5 PREAMBLE=16 SYNC=0x2B CRC=1 LDRO=AUTO POWER=9' differs in POWER from 'SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10': nothing is sent",
+   "2026-11-25 05:31:11,824 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0x00000000"
+  ]
+ },
+ {
+  "id": "S11b",
+  "what": "no TX_PACKET while the read-back differs",
+  "result": "PASS",
+  "evidence": 0
+ },
+ {
+  "id": "S11c",
+  "what": "meshtasticd side while the gate is shut",
+  "result": "INFO",
+  "evidence": [
+   "WARN  | 04:31:05 120.986 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403",
+   "INFO  | 04:31:11 126.092 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403",
+   "INFO  | 04:31:11 126.192 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready"
+  ]
+ },
+ {
+  "id": "S11d",
+  "what": "read-back equal again: gate open, TX works",
+  "result": "PASS",
+  "evidence": [
+   "INFO  | 04:31:30 145.318 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready"
+  ]
+ },
+ {
+  "id": "S13-MEDIUM_FAST",
+  "what": "preset MEDIUM_FAST: SET SF=9 + read-back, ready, a text goes out on SF9",
+  "result": "PASS",
+  "evidence": [
+   [
+    "SET MODE=LORA FREQ=869.525 SF=9 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10"
+   ],
+   [
+    "9"
+   ],
+   [
+    31
+   ]
+  ]
+ },
+ {
+  "id": "S13-LONG_FAST",
+  "what": "preset LONG_FAST: SET SF=11 + read-back, ready, a text goes out on SF11",
+  "result": "PASS",
+  "evidence": [
+   [
+    "SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10"
+   ],
+   [
+    "11"
+   ],
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "id": "S12",
+  "what": "fake daemon counters",
+  "result": "INFO",
+  "evidence": {
+   "ok": true,
+   "tx": 18,
+   "rx": 3,
+   "set": 6,
+   "get_radio": 6,
+   "conf_clients": 1,
+   "data_clients": 1,
+   "radio": "READY",
+   "state": {
+    "MODE": "LORA",
+    "FREQ": "869.525",
+    "SF": "11",
+    "BW": "250.0",
+    "CR": "5",
+    "PREAMBLE": "16",
+    "SYNC": "0x2B",
+    "CRC": "1",
+    "LDRO": "AUTO",
+    "POWER": "10"
+   }
+  }
+ }
+]

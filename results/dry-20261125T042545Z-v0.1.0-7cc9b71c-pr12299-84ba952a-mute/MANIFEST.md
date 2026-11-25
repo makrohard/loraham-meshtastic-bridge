@@ -1,0 +1,12 @@
+# W3 dry run 20261125T042545Z
+- host: Linux 7.3.3-100.fc43.x86_64; podman 5.8.9
+- bridge: v0.1.0, loraham_mt tree 7cc9b71c5336e0e8c24a6b5277c208940eb3d7b8 (git rev-parse HEAD:loraham_mt) dirty-files=0 protobufs b7fde64b5db7f94cfef61e5e05b30b8bbecc6b24; python Python 3.14.10
+- meshtasticd image: localhost/meshtasticd-pr12299:84ba952a id 69dc9bf409c7 (from mtd-pr12299-84ba952a.oci.tar sha256 43cbec3dd31977ab8140928b071d1dba25c3ffee5f6c745d35cba072bedec303)
+- meshtasticd --version: 2.8.3.84ba952
+- meshtastic python: 2.7.11
+- tools (sha256/16): w3run.py 75f5830a8e5dcada, fake_daemon.py 384d4f24f5ea7903, mtclient.py 3d4e77ec7a418c35, run-w3.sh 9feec58daa2016c4; python Python 3.14.10
+- ports: bridge 127.0.0.1:24403 (the container reaches it via pasta -T), meshtasticd API 127.0.0.1:24404
+- bridge cmd: python -m loraham_mt --listen 127.0.0.1:24403 --conf-socket <scratch>/fd/conf.sock --data-socket <scratch>/fd/data.sock --max-power 10
+- start 2026-11-25T04:25:45Z
+- end 2026-11-25T04:28:55Z rc=0
+- scrubbed for publishing: local paths, host name and e-mail addresses replaced (tools/w3/scrub.py)

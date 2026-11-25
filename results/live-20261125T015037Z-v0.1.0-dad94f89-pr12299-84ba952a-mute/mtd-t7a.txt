@@ -1,0 +1,18 @@
+2026-11-25T03:05:57.079174000+01:00 WARN  | 02:05:56 543.987 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:02.184152000+01:00 INFO  | 02:06:02 549.094 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:02.284327000+01:00 WARN  | 02:06:02 549.194 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:07.390289000+01:00 INFO  | 02:06:07 554.300 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:07.490297000+01:00 WARN  | 02:06:07 554.400 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:12.596274000+01:00 INFO  | 02:06:12 559.505 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:12.696172000+01:00 WARN  | 02:06:12 559.606 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:17.803915000+01:00 INFO  | 02:06:17 564.713 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:17.904079000+01:00 WARN  | 02:06:17 564.813 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:23.010806000+01:00 INFO  | 02:06:22 569.920 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:23.110925000+01:00 INFO  | 02:06:23 570.020 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+2026-11-25T03:06:23.411442000+01:00 INFO  | 02:06:23 570.321 [DeviceTelemetry] Send: air_util_tx=0.161417, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=570
+2026-11-25T03:06:23.411676000+01:00 DEBUG | 02:06:23 570.321 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:06:23.411768000+01:00 INFO  | 02:06:23 570.321 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:06:23.411863000+01:00 DEBUG | 02:06:23 570.321 [ServerAPI] phone downloaded packet (id=0xbc84ca57 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:06:23.411946000+01:00 INFO  | 02:06:23 570.321 [ServerAPI] Lost phone connection
+2026-11-25T03:06:23.412013000+01:00 DEBUG | 02:06:23 570.321 [ServerAPI] PhoneAPI::close()
+2026-11-25T03:06:23.511455000+01:00 DEBUG | 02:06:23 570.421 [ApiServer] PhoneAPI::close()

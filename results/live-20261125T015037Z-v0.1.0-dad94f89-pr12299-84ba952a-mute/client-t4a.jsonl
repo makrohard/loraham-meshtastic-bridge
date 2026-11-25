@@ -1,0 +1,6 @@
+{"ev": "me", "num": 3518428945, "id": "!d1b6f711", "t": "02:02:15Z"}
+{"ev": "sent", "id": 3458123482, "to": "!G2_NODE", "text": "t4a", "t": "02:02:15Z"}
+{"ev": "ack", "from": "!d1b6f711", "reason": "PKI_SEND_FAIL_PUBLIC_KEY", "request_id": 3458123482, "t": "02:02:15Z"}
+{"ev": "ack-wait", "got": true, "t": "02:02:15Z"}
+{"ev": "rx", "from": "!d1b6f711", "to": "!d1b6f711", "id": 1379566162, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": null, "hop_start": null, "relay": null, "pki": null, "routing": "PKI_SEND_FAIL_PUBLIC_KEY", "request_id": 3458123482, "local_stats": null, "t": "02:02:15Z"}
+{"ev": "rx", "from": "!d1b6f711", "to": "^all", "id": 3134870099, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "local_stats": null, "t": "02:02:23Z"}

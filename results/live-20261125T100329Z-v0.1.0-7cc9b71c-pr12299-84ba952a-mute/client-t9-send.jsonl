@@ -1,0 +1,3 @@
+{"ev": "me", "num": 2802770832, "id": "!a70ee390", "t": 1795602401.198}
+{"ev": "sent", "k": 0, "id": 2154245937, "text": "w3 final t9 sf9 00", "t": 1795602401.198}
+{"ev": "rx", "fr": G2_NODE, "to": 4294967295, "id": 3751271085, "port": "NODEINFO_APP", "text": null, "snr": 10.5, "rssi": -47, "hop_limit": 3, "hop_start": 3, "relay": 216, "routing": null, "request_id": null, "t": 1795602401.199}

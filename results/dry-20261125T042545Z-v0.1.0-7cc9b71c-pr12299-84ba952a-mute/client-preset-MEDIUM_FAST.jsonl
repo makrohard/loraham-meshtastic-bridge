@@ -1,0 +1,3 @@
+{"ev": "me", "num": 3245248583, "id": "!c16e9047", "t": 1795580908.214}
+{"ev": "set", "key": "preset", "value": "MEDIUM_FAST", "t": 1795580908.214}
+{"ev": "rx", "fr": 3245248583, "to": 3245248583, "id": 2289077823, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": "NONE", "request_id": 512324376, "t": 1795580908.354}

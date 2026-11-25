@@ -1,0 +1,3 @@
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "01:59:38Z"}
+{"ev": "sent", "id": 2253845903, "to": "^all", "text": "w3 live g2 t3b 015937", "t": "01:59:38Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 1712129077, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "local_stats": null, "t": "01:59:38Z"}

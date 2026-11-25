@@ -1,0 +1,6 @@
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:08:33Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 1557499404, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "t": "10:08:34Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 2183163405, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "t": "10:08:34Z"}
+{"ev": "rx", "from": "!a70ee390", "to": "^all", "id": 1659889786, "port": "NODEINFO_APP", "text": null, "snr": 6.0, "rssi": -13, "hop_limit": 3, "hop_start": 3, "relay": 144, "pki": null, "routing": null, "request_id": null, "t": "10:08:34Z"}
+{"ev": "rx", "from": "!a70ee390", "to": "^all", "id": 584135762, "port": "TEXT_MESSAGE_APP", "text": "w3 final tx 00", "snr": 6.5, "rssi": -14, "hop_limit": 3, "hop_start": 3, "relay": 144, "pki": null, "routing": null, "request_id": null, "t": "10:08:42Z"}
+{"ev": "rx", "from": "!a70ee390", "to": "^all", "id": 1357078611, "port": "TEXT_MESSAGE_APP", "text": "w3 final tx 01", "snr": 6.0, "rssi": -13, "hop_limit": 3, "hop_start": 3, "relay": 144, "pki": null, "routing": null, "request_id": null, "t": "10:08:47Z"}

@@ -1,0 +1,3 @@
+{"ev": "me", "num": 855638017, "id": "!33000001", "t": 1795580762.298}
+{"ev": "set", "key": "region", "value": "EU_868", "t": 1795580762.298}
+{"ev": "rx", "fr": 3245248583, "to": 3245248583, "id": 3957412408, "port": "ROUTING_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "routing": "NO_RESPONSE", "request_id": 3836085385, "t": 1795580762.44}

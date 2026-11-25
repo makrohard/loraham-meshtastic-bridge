@@ -1,0 +1,11 @@
+2026-11-25 11:09:46,387 INFO loraham_mt.node: RX 0x843299e7 from G2_NODE to 0xffffffff 43 B rssi -46.0 snr 6.75
+2026-11-25 11:10:04,447 INFO loraham_mt.node: RX 0x402dd4bb from G2_NODE to 0xffffffff 70 B rssi -47.0 snr 6.25
+2026-11-25 11:10:24,779 INFO loraham_mt.node: RX 0x7e0ff3c2 from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:10:44,347 INFO loraham_mt.node: RX 0x19072154 from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:11:04,851 INFO loraham_mt.node: RX 0x92ae5dca from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:11:25,454 INFO loraham_mt.node: RX 0xe851839f from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:11:46,048 INFO loraham_mt.node: RX 0xa9687cc7 from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.5
+2026-11-25 11:12:06,120 INFO loraham_mt.node: RX 0xe943403e from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:12:28,867 INFO loraham_mt.node: RX 0x2ef490a6 from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:12:49,299 INFO loraham_mt.node: RX 0x6552693a from G2_NODE to 0xffffffff 70 B rssi -47.0 snr 6.25
+2026-11-25 11:13:09,945 INFO loraham_mt.node: RX 0xd011d0d3 from G2_NODE to 0xffffffff 71 B rssi -46.0 snr 6.0

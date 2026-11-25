@@ -1,0 +1,2 @@
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "02:02:05Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 2214069305, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "local_stats": null, "t": "02:02:27Z"}

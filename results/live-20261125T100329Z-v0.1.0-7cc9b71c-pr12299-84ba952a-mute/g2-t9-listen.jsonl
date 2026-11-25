@@ -1,0 +1,4 @@
+{"ev": "me", "num": G2_NODE, "id": "!G2_NODE", "t": "10:26:34Z"}
+{"ev": "rx", "from": "!a70ee390", "to": "^all", "id": 2154245937, "port": "TEXT_MESSAGE_APP", "text": "w3 final t9 sf9 00", "snr": 11.0, "rssi": -13, "hop_limit": 3, "hop_start": 3, "relay": 144, "pki": null, "routing": null, "request_id": null, "t": "10:26:42Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 1006926510, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "t": "10:27:07Z"}
+{"ev": "rx", "from": "!G2_NODE", "to": "^all", "id": 2114904751, "port": "TELEMETRY_APP", "text": null, "snr": null, "rssi": null, "hop_limit": 3, "hop_start": null, "relay": null, "pki": null, "routing": null, "request_id": null, "t": "10:27:07Z"}

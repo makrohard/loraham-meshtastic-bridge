@@ -1,0 +1,1 @@
+  loraham-daemon           stopped        [service] band -  tx disabled  src binary, current

@@ -1,0 +1,1694 @@
+2026-11-25T02:51:06.021709000+01:00 Portduino is starting, VFS root at /root/.portduino/default
+2026-11-25T02:51:06.022853000+01:00 Using /cfg/config.yaml as config file
+2026-11-25T02:51:06.022950000+01:00 MAC ADDRESS: 02:57:33:00:00:01
+2026-11-25T02:51:06.023024000+01:00 ERROR | ??:??:?? 0.003 No radio instance available to provide entropy
+2026-11-25T02:51:06.023096000+01:00 Initializing extra pins
+2026-11-25T02:51:06.024882000+01:00 sh: 1: timedatectl: not found
+2026-11-25T02:51:06.037261000+01:00 DEBUG | ??:??:?? 0.015 Upgrade time to quality Device
+2026-11-25T02:51:06.037477000+01:00 WARN  | 01:51:06 0.015 RTC set: not found (addr 0x00)
+2026-11-25T02:51:06.037570000+01:00 WARN  | 01:51:06 0.015 RTC read: not found (addr 0x00)
+2026-11-25T02:51:06.037643000+01:00 INFO  | 01:51:06 0.015 
+2026-11-25T02:51:06.037720000+01:00 
+2026-11-25T02:51:06.037795000+01:00 //\ E S H T /\ S T / C
+2026-11-25T02:51:06.037866000+01:00 
+2026-11-25T02:51:06.037931000+01:00 INFO  | 01:51:06 0.015 No I2C device configured, Skip
+2026-11-25T02:51:06.038004000+01:00 INFO  | 01:51:06 0.015 No I2C devices found
+2026-11-25T02:51:06.038073000+01:00 DEBUG | 01:51:06 0.015 acc_info = 0
+2026-11-25T02:51:06.038132000+01:00 DEBUG | 01:51:06 0.015 mag_info = 0
+2026-11-25T02:51:06.038209000+01:00 INFO  | 01:51:06 0.015 S:B:37,2.8.3.84ba952,native,meshtastic/firmware
+2026-11-25T02:51:06.038280000+01:00 INFO  | 01:51:06 0.015 Build timestamp: 1795392000
+2026-11-25T02:51:06.038347000+01:00 INFO  | 01:51:06 0.015 Init NodeDB
+2026-11-25T02:51:06.038423000+01:00 /root/.portduino/default/prefs/nodes.proto does not exist
+2026-11-25T02:51:06.038490000+01:00 ERROR | 01:51:06 0.015 Can't open/read /prefs/nodes.proto
+2026-11-25T02:51:06.038552000+01:00 WARN  | 01:51:06 0.015 NodeDatabase 0 is old, discard
+2026-11-25T02:51:06.038619000+01:00 DEBUG | 01:51:06 0.015 Install default NodeDatabase
+2026-11-25T02:51:06.038680000+01:00 /root/.portduino/default/prefs/warm.dat does not exist
+2026-11-25T02:51:06.038735000+01:00 /root/.portduino/default/prefs/device.proto does not exist
+2026-11-25T02:51:06.038797000+01:00 ERROR | 01:51:06 0.015 Can't open/read /prefs/device.proto
+2026-11-25T02:51:06.038858000+01:00 WARN  | 01:51:06 0.015 Devicestate 0 is old or invalid, discard
+2026-11-25T02:51:06.038922000+01:00 INFO  | 01:51:06 0.015 Install default DeviceState
+2026-11-25T02:51:06.038993000+01:00 DEBUG | 01:51:06 0.015 Initial packet id 15794037
+2026-11-25T02:51:06.039055000+01:00 DEBUG | 01:51:06 0.015 Use nodenum 0x33000001 
+2026-11-25T02:51:06.039117000+01:00 /root/.portduino/default/prefs/config.proto does not exist
+2026-11-25T02:51:06.039197000+01:00 ERROR | 01:51:06 0.015 Can't open/read /prefs/config.proto
+2026-11-25T02:51:06.039261000+01:00 INFO  | 01:51:06 0.015 Install default LocalConfig
+2026-11-25T02:51:06.039337000+01:00 INFO  | 01:51:06 0.015 Set default channel and radio prefs
+2026-11-25T02:51:06.039404000+01:00 DEBUG | 01:51:06 0.015 Expand short PSK #1
+2026-11-25T02:51:06.039470000+01:00 INFO  | 01:51:06 0.015 Wanted region 0, using UNSET
+2026-11-25T02:51:06.039538000+01:00 /root/.portduino/default/prefs/module.proto does not exist
+2026-11-25T02:51:06.039604000+01:00 ERROR | 01:51:06 0.015 Can't open/read /prefs/module.proto
+2026-11-25T02:51:06.039665000+01:00 INFO  | 01:51:06 0.015 Install default ModuleConfig
+2026-11-25T02:51:06.039728000+01:00 /root/.portduino/default/prefs/channels.proto does not exist
+2026-11-25T02:51:06.039792000+01:00 ERROR | 01:51:06 0.015 Can't open/read /prefs/channels.proto
+2026-11-25T02:51:06.039854000+01:00 INFO  | 01:51:06 0.015 Install default ChannelFile
+2026-11-25T02:51:06.039915000+01:00 /root/.portduino/default/prefs/uiconfig.proto does not exist
+2026-11-25T02:51:06.039977000+01:00 ERROR | 01:51:06 0.015 Can't open/read /prefs/uiconfig.proto
+2026-11-25T02:51:06.040038000+01:00 INFO  | 01:51:06 0.015 Opt-in migration: disabling position broadcast on public channels
+2026-11-25T02:51:06.042952000+01:00 DEBUG | 01:51:06 0.015 Save to disk 8
+2026-11-25T02:51:06.043081000+01:00 DEBUG | 01:51:06 0.015 Opening /prefs/channels.proto, fullAtomic=1
+2026-11-25T02:51:06.043162000+01:00 INFO  | 01:51:06 0.016 Save /prefs/channels.proto
+2026-11-25T02:51:06.043245000+01:00 INFO  | 01:51:06 0.016 Opt-in migration: forcing device telemetry broadcast to opt-in
+2026-11-25T02:51:06.043303000+01:00 DEBUG | 01:51:06 0.016 Save to disk 2
+2026-11-25T02:51:06.043373000+01:00 DEBUG | 01:51:06 0.016 Opening /prefs/module.proto, fullAtomic=1
+2026-11-25T02:51:06.043441000+01:00 INFO  | 01:51:06 0.016 Save /prefs/module.proto
+2026-11-25T02:51:06.043498000+01:00 DEBUG | 01:51:06 0.016 cleanupMeshDB purged 0 entries
+2026-11-25T02:51:06.043560000+01:00 DEBUG | 01:51:06 0.016 Use nodenum 0x33000001 
+2026-11-25T02:51:06.043628000+01:00 INFO  | 01:51:06 0.016 Add node to database: 1 nodes, 4294967295 bytes free
+2026-11-25T02:51:06.043695000+01:00 DEBUG | 01:51:06 0.016 Skip NodeDB without key
+2026-11-25T02:51:06.043757000+01:00 INFO  | 01:51:06 0.016 Set default channel and radio prefs
+2026-11-25T02:51:06.043836000+01:00 DEBUG | 01:51:06 0.016 Expand short PSK #1
+2026-11-25T02:51:06.043904000+01:00 INFO  | 01:51:06 0.016 Wanted region 0, using UNSET
+2026-11-25T02:51:06.043965000+01:00 DEBUG | 01:51:06 0.016 Coerce telemetry to role-aware min on defaults
+2026-11-25T02:51:06.044027000+01:00 INFO  | 01:51:06 0.016 Sort took 0 ms
+2026-11-25T02:51:06.044095000+01:00 DEBUG | 01:51:06 0.016 Save to disk 12
+2026-11-25T02:51:06.044171000+01:00 DEBUG | 01:51:06 0.016 Opening /prefs/channels.proto, fullAtomic=1
+2026-11-25T02:51:06.044242000+01:00 INFO  | 01:51:06 0.016 Save /prefs/channels.proto
+2026-11-25T02:51:06.044300000+01:00 DEBUG | 01:51:06 0.017 Opening /prefs/device.proto, fullAtomic=1
+2026-11-25T02:51:06.044362000+01:00 INFO  | 01:51:06 0.017 Save /prefs/device.proto
+2026-11-25T02:51:06.044429000+01:00 /root/.portduino/default/prefs/transmit_history.dat does not exist
+2026-11-25T02:51:06.044509000+01:00 INFO  | 01:51:06 0.017 TransmitHistory: no history file found, starting fresh
+2026-11-25T02:51:06.044571000+01:00 Portduino critical error: Failed to open posix file /dev/spidev0.0, errno=2
+2026-11-25T02:51:06.044637000+01:00 No hardware spi chip found...
+2026-11-25T02:51:06.044687000+01:00 DEBUG | 01:51:06 0.017 Use compiled/slipstreamed tzplaceholder                                         
+2026-11-25T02:51:06.044744000+01:00 DEBUG | 01:51:06 0.017 Set Timezone to GMT0
+2026-11-25T02:51:06.044807000+01:00 WARN  | 01:51:06 0.017 RTC read: not found (addr 0x00)
+2026-11-25T02:51:06.044877000+01:00 DEBUG | 01:51:06 0.017 Start multicast thread
+2026-11-25T02:51:06.044939000+01:00 INFO  | 01:51:06 0.017 [TM] Config: nodeinfo_max_hops=0 rate_window=0s rate_max=0 unknown_thresh=0 pos_interval=21600s
+2026-11-25T02:51:06.045008000+01:00 INFO  | 01:51:06 0.017 [TM] Allocating unified cache: 2048 entries (20480 bytes)
+2026-11-25T02:51:06.045078000+01:00 DEBUG | 01:51:06 0.017 [TM] NodeInfo cache not available on this target
+2026-11-25T02:51:06.045153000+01:00 /root/.portduino/default/prefs/hopScalingState.bin does not exist
+2026-11-25T02:51:06.045225000+01:00 /root/.portduino/default/prefs/cannedConf.proto does not exist
+2026-11-25T02:51:06.045288000+01:00 ERROR | 01:51:06 0.017 Can't open/read /prefs/cannedConf.proto
+2026-11-25T02:51:06.045351000+01:00 INFO  | 01:51:06 0.017 CannedMessageModule is enabled
+2026-11-25T02:51:06.045415000+01:00 WARN  | 01:51:06 0.017 DMShell enabled on Portduino: remote shell access is dangerous and intended for trusted debugging only
+2026-11-25T02:51:06.045480000+01:00 INFO  | 01:51:06 0.017 DMShell: bounding unacknowledged output to 4 frames
+2026-11-25T02:51:06.045544000+01:00 INFO  | 01:51:06 0.017 Init External Notification Module
+2026-11-25T02:51:06.045609000+01:00 INFO  | 01:51:06 0.017 Start meshradio init
+2026-11-25T02:51:06.045672000+01:00 INFO  | 01:51:06 0.017 Radio freq=906.875, config.lora.frequency_offset=0.000
+2026-11-25T02:51:06.045747000+01:00 INFO  | 01:51:06 0.017 Set radio: region=UNSET, name=LongFast, config=0, ch=19, power=30
+2026-11-25T02:51:06.045811000+01:00 INFO  | 01:51:06 0.017 newRegion->freqStart -> newRegion->freqEnd: 902.000000 -> 928.000000 (26.000000 MHz)
+2026-11-25T02:51:06.045873000+01:00 INFO  | 01:51:06 0.017 numFreqSlots: 104 x 250.000kHz
+2026-11-25T02:51:06.045942000+01:00 INFO  | 01:51:06 0.017 channel_num: 20
+2026-11-25T02:51:06.046006000+01:00 INFO  | 01:51:06 0.017 frequency: 906.875000
+2026-11-25T02:51:06.046069000+01:00 INFO  | 01:51:06 0.017 Slot time: 44 msec, preamble time: 131 msec
+2026-11-25T02:51:06.046127000+01:00 INFO  | 01:51:06 0.017 Transparent radio via 127.0.0.1:24403
+2026-11-25T02:51:06.046207000+01:00 INFO  | 01:51:06 0.017 API server listen on TCP port 4403
+2026-11-25T02:51:06.052447000+01:00 DEBUG | 01:51:06 0.035 LoRA bitrate = 118.394310 bytes / sec
+2026-11-25T02:51:06.055169000+01:00 INFO  | 01:51:06 0.037 PowerFSM init, USB power=1
+2026-11-25T02:51:06.055360000+01:00 INFO  | 01:51:06 0.037 MemAudit[boot]: msgstore=4400 warm=80000 nodedb=20000 satmaps=0 pkthist=10048 tmm=20480 total=134928
+2026-11-25T02:51:06.055438000+01:00 DEBUG | 01:51:06 0.037 Node status update: 0 online, 1 total
+2026-11-25T02:51:06.056160000+01:00 INFO  | 01:51:06 0.038 Avahi unavailable (Daemon not running); will retry
+2026-11-25T02:51:06.056281000+01:00 INFO  | 01:51:06 0.038 [Power] Power: battery hardware absent (USB-only)
+2026-11-25T02:51:06.056362000+01:00 INFO  | 01:51:06 0.038 [ExternalNotification] Turning off external notification: 
+2026-11-25T02:51:06.056434000+01:00 INFO  | 01:51:06 0.038 [ExternalNotification] Stop RTTTL playback
+2026-11-25T02:51:06.056505000+01:00 INFO  | 01:51:06 0.038 [ExternalNotification] Turning off setExternalStates
+2026-11-25T02:51:06.160990000+01:00 INFO  | 01:51:06 0.143 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T02:51:06.262442000+01:00 WARN  | 01:51:06 0.245 [TransparentRadio] Transparent radio: no LoRa region set, so 127.0.0.1:24403 is left as it is
+2026-11-25T02:51:36.113442000+01:00 INFO  | 01:51:36 30.095 [HOPSCALE] hop=7 util=0% nodes=0 samp=1/1 filt=1/1
+2026-11-25T02:51:36.113915000+01:00 INFO  | 01:51:36 30.095 [NodeInfo] Send our nodeinfo to mesh (wantReplies=1)
+2026-11-25T02:51:36.113939000+01:00 INFO  | 01:51:36 30.095 [NodeInfo] Send owner !33000001/Meshtastic 0001/0001
+2026-11-25T02:51:36.113974000+01:00 DEBUG | 01:51:36 30.095 [NodeInfo] Ignore update from self
+2026-11-25T02:51:36.114003000+01:00 DEBUG | 01:51:36 30.095 [NodeInfo] handleReceived(LOCAL) (id=0x8497af77 fr=0x33000001 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=4 WANTRESP priority=10)
+2026-11-25T02:51:36.114018000+01:00 DEBUG | 01:51:36 30.095 [NodeInfo] No modules interested in portnum=4, src=LOCAL
+2026-11-25T02:51:36.114037000+01:00 DEBUG | 01:51:36 30.095 [NodeInfo] Expand short PSK #1
+2026-11-25T02:51:36.114055000+01:00 DEBUG | 01:51:36 30.095 [NodeInfo] Use AES128 key
+2026-11-25T02:51:36.114072000+01:00 WARN  | 01:51:36 30.095 [NodeInfo] NodeInfo send rejected (err=34)
+2026-11-25T02:52:06.047772000+01:00 INFO  | 01:52:06 60.029 [TM] Preloaded 0 next-hop hints from NodeDB
+2026-11-25T02:52:36.077136000+01:00 INFO  | 01:52:36 90.059 [DeviceTelemetry] Send: air_util_tx=0.000000, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=90
+2026-11-25T02:52:36.077873000+01:00 DEBUG | 01:52:36 90.060 [DeviceTelemetry] Node status update: 0 online, 1 total
+2026-11-25T02:52:36.077940000+01:00 INFO  | 01:52:36 90.060 [DeviceTelemetry] Send packet to phone
+2026-11-25T02:52:36.077985000+01:00 INFO  | 01:52:36 90.060 [DeviceTelemetry] Sending local stats: uptime=90, channel_utilization=0.000000, air_util_tx=0.000000, num_online_nodes=0, num_total_nodes=1, noise_floor=0
+2026-11-25T02:52:36.078029000+01:00 INFO  | 01:52:36 90.060 [DeviceTelemetry] num_packets_tx=0, num_packets_rx=0, num_packets_rx_bad=0
+2026-11-25T02:56:36.145384000+01:00 INFO  | 01:56:36 330.127 [HOPSCALE] hop=7 util=0% nodes=0 samp=1/1 filt=1/1
+2026-11-25T02:56:45.857950000+01:00 INFO  | 01:56:45 339.840 [ApiServer] Incoming API connection
+2026-11-25T02:56:45.859214000+01:00 INFO  | 01:56:45 339.840 [ApiServer] Incoming wifi connection
+2026-11-25T02:56:45.957881000+01:00 INFO  | 01:56:45 339.940 [ServerAPI] Client wants config, nonce=1659518284
+2026-11-25T02:56:45.958725000+01:00 DEBUG | 01:56:45 339.941 [ServerAPI] Got 3 files in manifest
+2026-11-25T02:56:45.958921000+01:00 INFO  | 01:56:45 339.941 [ServerAPI] Start API client config millis=339941
+2026-11-25T02:56:45.959005000+01:00 DEBUG | 01:56:45 339.941 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T02:56:45.959080000+01:00 INFO  | 01:56:45 339.941 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T02:56:45.959179000+01:00 DEBUG | 01:56:45 339.941 [ServerAPI] Send My NodeInfo
+2026-11-25T02:56:45.959261000+01:00 DEBUG | 01:56:45 339.941 [ServerAPI] Send device metadata
+2026-11-25T02:56:45.959333000+01:00 DEBUG | 01:56:45 339.941 [ServerAPI] Send region preset map
+2026-11-25T02:56:45.959426000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send channels 8
+2026-11-25T02:56:45.959497000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: device
+2026-11-25T02:56:45.959576000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: position
+2026-11-25T02:56:45.959655000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: power
+2026-11-25T02:56:45.959725000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: network
+2026-11-25T02:56:45.959795000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: display
+2026-11-25T02:56:45.959865000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: lora
+2026-11-25T02:56:45.959949000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: bluetooth
+2026-11-25T02:56:45.960034000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: security
+2026-11-25T02:56:45.960105000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send config: sessionkey
+2026-11-25T02:56:45.960191000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: mqtt
+2026-11-25T02:56:45.960269000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: serial
+2026-11-25T02:56:45.960340000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: ext notification
+2026-11-25T02:56:45.960416000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: store forward
+2026-11-25T02:56:45.960485000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: range test
+2026-11-25T02:56:45.960562000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: telemetry
+2026-11-25T02:56:45.960632000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: canned message
+2026-11-25T02:56:45.960708000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: audio
+2026-11-25T02:56:45.960794000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: remote hardware
+2026-11-25T02:56:45.960872000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: neighbor info
+2026-11-25T02:56:45.960941000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: ambient lighting
+2026-11-25T02:56:45.961010000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: detection sensor
+2026-11-25T02:56:45.961074000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: paxcounter
+2026-11-25T02:56:45.961163000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: status message
+2026-11-25T02:56:45.961247000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: traffic management
+2026-11-25T02:56:45.961330000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: tak
+2026-11-25T02:56:45.961405000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Send module config: mesh beacon
+2026-11-25T02:56:45.961474000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] Done sending 1 of 1 nodeinfos millis=339942
+2026-11-25T02:56:45.961551000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:45.961627000+01:00 DEBUG | 01:56:45 339.942 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:45.961691000+01:00 DEBUG | 01:56:45 339.943 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:45.961776000+01:00 DEBUG | 01:56:45 339.943 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:45.961840000+01:00 INFO  | 01:56:45 339.943 [ServerAPI] Config Send Complete millis=339943
+2026-11-25T02:56:45.961915000+01:00 DEBUG | 01:56:45 339.943 [ServerAPI] phone downloaded packet (id=0xf1e18778 fr=0x33000001 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T02:56:45.961991000+01:00 DEBUG | 01:56:45 339.943 [ServerAPI] phone downloaded packet (id=0x7db93779 fr=0x33000001 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T02:56:45.962077000+01:00 INFO  | 01:56:45 339.943 [ServerAPI] Begin position replay: 0 entries millis=339943
+2026-11-25T02:56:45.962141000+01:00 DEBUG | 01:56:45 339.943 [ServerAPI] Replay drain: positions done (count=0) millis=339943
+2026-11-25T02:56:45.962225000+01:00 INFO  | 01:56:45 339.943 [ServerAPI] Begin telemetry replay: 0 entries millis=339943
+2026-11-25T02:56:45.962302000+01:00 DEBUG | 01:56:45 339.943 [ServerAPI] Replay drain: telemetry done (count=0) millis=339943
+2026-11-25T02:56:45.962373000+01:00 INFO  | 01:56:45 339.943 [ServerAPI] Begin environment replay: 0 entries millis=339943
+2026-11-25T02:56:45.962442000+01:00 DEBUG | 01:56:45 339.943 [ServerAPI] Replay drain: environment done (count=0) millis=339943
+2026-11-25T02:56:45.962505000+01:00 INFO  | 01:56:45 339.943 [ServerAPI] Begin status replay: 0 entries millis=339943
+2026-11-25T02:56:45.962575000+01:00 INFO  | 01:56:45 339.943 [ServerAPI] Replay drain complete (status count=0) millis=339943
+2026-11-25T02:56:46.060577000+01:00 INFO  | 01:56:46 340.043 Tell client new packets 5
+2026-11-25T02:56:46.060685000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] PACKET FROM PHONE (id=0x2eec8954 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:56:46.060709000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Enqueued local (id=0x2eec8954 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:56:46.060730000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] handleReceived(USER) (id=0x2eec8954 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:56:46.060750000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+2026-11-25T02:56:46.060765000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Received Admin from=0x00000000, id=0x2eec8954, portnum=6, payloadlen=10
+2026-11-25T02:56:46.060783000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Handle admin payload 34
+2026-11-25T02:56:46.060801000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Client set config
+2026-11-25T02:56:46.060815000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Non-LoRa config, applying directly
+2026-11-25T02:56:46.060832000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Set config: Device
+2026-11-25T02:56:46.060849000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Save changes to disk
+2026-11-25T02:56:46.060865000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Expand short PSK #1
+2026-11-25T02:56:46.060880000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Wanted region 0, using UNSET
+2026-11-25T02:56:46.060903000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Radio freq=906.875, config.lora.frequency_offset=0.000
+2026-11-25T02:56:46.060920000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Set radio: region=UNSET, name=LongFast, config=0, ch=19, power=30
+2026-11-25T02:56:46.060936000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 902.000000 -> 928.000000 (26.000000 MHz)
+2026-11-25T02:56:46.060953000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] numFreqSlots: 104 x 250.000kHz
+2026-11-25T02:56:46.060969000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] channel_num: 20
+2026-11-25T02:56:46.060985000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] frequency: 906.875000
+2026-11-25T02:56:46.061001000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Slot time: 44 msec, preamble time: 131 msec
+2026-11-25T02:56:46.061016000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Save to disk 21
+2026-11-25T02:56:46.061036000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+2026-11-25T02:56:46.061051000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Save /prefs/config.proto
+2026-11-25T02:56:46.061065000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Opening /prefs/device.proto, fullAtomic=1
+2026-11-25T02:56:46.061080000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Save /prefs/device.proto
+2026-11-25T02:56:46.061098000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Skip NodeDB without key
+2026-11-25T02:56:46.061117000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Reboot in 7 seconds
+2026-11-25T02:56:46.061134000+01:00 INFO  | 01:56:46 340.043 [ServerAPI] Asked module 'Admin' to send a response
+2026-11-25T02:56:46.061154000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Routing sniffing (id=0x2eec8954 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:56:46.061169000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Another module replied to this message, no need for 2nd ack
+2026-11-25T02:56:46.061186000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Send response (id=0xde64837a fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x2eec8954 priority=120)
+2026-11-25T02:56:46.061200000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Ignore update from self
+2026-11-25T02:56:46.061219000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] Enqueued local (id=0xde64837a fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x2eec8954 priority=120)
+2026-11-25T02:56:46.061236000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] handleReceived(LOCAL) (id=0xde64837a fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x2eec8954 priority=120)
+2026-11-25T02:56:46.061252000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] No modules interested in portnum=5, src=LOCAL
+2026-11-25T02:56:46.061269000+01:00 DEBUG | 01:56:46 340.043 [ServerAPI] phone downloaded packet (id=0xde64837a fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x2eec8954 priority=120)
+2026-11-25T02:56:46.161131000+01:00 INFO  | 01:56:46 340.143 Tell client new packets 8
+2026-11-25T02:56:48.064118000+01:00 DEBUG | 01:56:48 342.046 [ServerAPI] PACKET FROM PHONE (id=0xdbbf9955 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:56:48.064891000+01:00 DEBUG | 01:56:48 342.046 [ServerAPI] Enqueued local (id=0xdbbf9955 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:56:48.064988000+01:00 DEBUG | 01:56:48 342.046 [ServerAPI] handleReceived(USER) (id=0xdbbf9955 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:56:48.065064000+01:00 DEBUG | 01:56:48 342.046 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+2026-11-25T02:56:48.065154000+01:00 INFO  | 01:56:48 342.046 [ServerAPI] Received Admin from=0x00000000, id=0xdbbf9955, portnum=6, payloadlen=18
+2026-11-25T02:56:48.065228000+01:00 INFO  | 01:56:48 342.046 [ServerAPI] Handle admin payload 34
+2026-11-25T02:56:48.065318000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Client set config
+2026-11-25T02:56:48.065392000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] LoRa config, region is not LORA_24, applying directly
+2026-11-25T02:56:48.065466000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] Set config: LoRa
+2026-11-25T02:56:48.065545000+01:00 WARN  | 01:56:48 342.047 [ServerAPI] Invalid coding_rate 0, set to 5
+2026-11-25T02:56:48.065621000+01:00 WARN  | 01:56:48 342.047 [ServerAPI] Invalid spread_factor 0, set to 11
+2026-11-25T02:56:48.065691000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] Save changes to disk
+2026-11-25T02:56:48.065777000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Expand short PSK #1
+2026-11-25T02:56:48.065853000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] Wanted region 0, using UNSET
+2026-11-25T02:56:48.065916000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] Radio freq=906.875, config.lora.frequency_offset=0.000
+2026-11-25T02:56:48.065985000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] Set radio: region=UNSET, name=LongFast, config=0, ch=19, power=10
+2026-11-25T02:56:48.066056000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 902.000000 -> 928.000000 (26.000000 MHz)
+2026-11-25T02:56:48.066115000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] numFreqSlots: 104 x 250.000kHz
+2026-11-25T02:56:48.066191000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] channel_num: 20
+2026-11-25T02:56:48.066262000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] frequency: 906.875000
+2026-11-25T02:56:48.066340000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] Slot time: 44 msec, preamble time: 131 msec
+2026-11-25T02:56:48.066403000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Save to disk 1
+2026-11-25T02:56:48.066478000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+2026-11-25T02:56:48.066550000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] Save /prefs/config.proto
+2026-11-25T02:56:48.066631000+01:00 INFO  | 01:56:48 342.047 [ServerAPI] Asked module 'Admin' to send a response
+2026-11-25T02:56:48.066694000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Routing sniffing (id=0xdbbf9955 fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:56:48.066764000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Another module replied to this message, no need for 2nd ack
+2026-11-25T02:56:48.066847000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Send response (id=0xebb2f77b fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0xdbbf9955 priority=120)
+2026-11-25T02:56:48.066916000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Ignore update from self
+2026-11-25T02:56:48.066988000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] Enqueued local (id=0xebb2f77b fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0xdbbf9955 priority=120)
+2026-11-25T02:56:48.067065000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] handleReceived(LOCAL) (id=0xebb2f77b fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0xdbbf9955 priority=120)
+2026-11-25T02:56:48.067128000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] No modules interested in portnum=5, src=LOCAL
+2026-11-25T02:56:48.067203000+01:00 DEBUG | 01:56:48 342.047 [ServerAPI] phone downloaded packet (id=0xebb2f77b fr=0x33000001 to=0x33000001, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0xdbbf9955 priority=120)
+2026-11-25T02:56:48.165184000+01:00 INFO  | 01:56:48 342.148 Tell client new packets 11
+2026-11-25T02:56:53.071488000+01:00 INFO  | 01:56:53 347.054 Rebooting
+2026-11-25T02:56:53.071792000+01:00 DEBUG | 01:56:53 347.054 PhoneAPI::close()
+2026-11-25T02:56:53.071837000+01:00 DEBUG | 01:56:53 347.054 final reboot
+2026-11-25T02:56:53.090812000+01:00 Portduino is starting, VFS root at /root/.portduino/default
+2026-11-25T02:56:53.091057000+01:00 Using /cfg/config.yaml as config file
+2026-11-25T02:56:53.091108000+01:00 MAC ADDRESS: 02:57:33:00:00:01
+2026-11-25T02:56:53.091146000+01:00 ERROR | ??:??:?? 0.000 No radio instance available to provide entropy
+2026-11-25T02:56:53.091188000+01:00 Initializing extra pins
+2026-11-25T02:56:53.092040000+01:00 sh: 1: timedatectl: not found
+2026-11-25T02:56:53.092817000+01:00 DEBUG | ??:??:?? 0.002 Upgrade time to quality Device
+2026-11-25T02:56:53.092935000+01:00 WARN  | 01:56:53 0.002 RTC set: not found (addr 0x00)
+2026-11-25T02:56:53.092980000+01:00 WARN  | 01:56:53 0.002 RTC read: not found (addr 0x00)
+2026-11-25T02:56:53.093017000+01:00 INFO  | 01:56:53 0.002 
+2026-11-25T02:56:53.093050000+01:00 
+2026-11-25T02:56:53.093085000+01:00 //\ E S H T /\ S T / C
+2026-11-25T02:56:53.093115000+01:00 
+2026-11-25T02:56:53.093140000+01:00 INFO  | 01:56:53 0.002 No I2C device configured, Skip
+2026-11-25T02:56:53.093176000+01:00 INFO  | 01:56:53 0.002 No I2C devices found
+2026-11-25T02:56:53.093207000+01:00 DEBUG | 01:56:53 0.002 acc_info = 0
+2026-11-25T02:56:53.093238000+01:00 DEBUG | 01:56:53 0.002 mag_info = 0
+2026-11-25T02:56:53.093271000+01:00 INFO  | 01:56:53 0.002 S:B:37,2.8.3.84ba952,native,meshtastic/firmware
+2026-11-25T02:56:53.093299000+01:00 INFO  | 01:56:53 0.002 Build timestamp: 1795392000
+2026-11-25T02:56:53.093329000+01:00 INFO  | 01:56:53 0.002 Init NodeDB
+2026-11-25T02:56:53.093359000+01:00 /root/.portduino/default/prefs/nodes.proto does not exist
+2026-11-25T02:56:53.093389000+01:00 ERROR | 01:56:53 0.003 Can't open/read /prefs/nodes.proto
+2026-11-25T02:56:53.093419000+01:00 WARN  | 01:56:53 0.003 NodeDatabase 0 is old, discard
+2026-11-25T02:56:53.093455000+01:00 DEBUG | 01:56:53 0.003 Install default NodeDatabase
+2026-11-25T02:56:53.093490000+01:00 /root/.portduino/default/prefs/warm.dat does not exist
+2026-11-25T02:56:53.093518000+01:00 INFO  | 01:56:53 0.003 Load /prefs/device.proto
+2026-11-25T02:56:53.093549000+01:00 INFO  | 01:56:53 0.003 Loaded /prefs/device.proto
+2026-11-25T02:56:53.093582000+01:00 INFO  | 01:56:53 0.003 Loaded saved devicestate v25
+2026-11-25T02:56:53.093616000+01:00 INFO  | 01:56:53 0.003 Load /prefs/config.proto
+2026-11-25T02:56:53.093645000+01:00 INFO  | 01:56:53 0.003 Loaded /prefs/config.proto
+2026-11-25T02:56:53.093681000+01:00 INFO  | 01:56:53 0.003 Loaded saved config v25
+2026-11-25T02:56:53.093711000+01:00 ERROR | 01:56:53 0.003 Invalid channel index 0 > 0, malformed packet received?
+2026-11-25T02:56:53.093744000+01:00 INFO  | 01:56:53 0.003 Load /prefs/module.proto
+2026-11-25T02:56:53.093773000+01:00 INFO  | 01:56:53 0.003 Loaded /prefs/module.proto
+2026-11-25T02:56:53.093803000+01:00 INFO  | 01:56:53 0.003 Loaded saved moduleConfig v26
+2026-11-25T02:56:53.093835000+01:00 INFO  | 01:56:53 0.003 Load /prefs/channels.proto
+2026-11-25T02:56:53.093865000+01:00 INFO  | 01:56:53 0.003 Loaded /prefs/channels.proto
+2026-11-25T02:56:53.093902000+01:00 INFO  | 01:56:53 0.003 Loaded saved channelFile v26
+2026-11-25T02:56:53.093929000+01:00 /root/.portduino/default/prefs/uiconfig.proto does not exist
+2026-11-25T02:56:53.093962000+01:00 ERROR | 01:56:53 0.003 Can't open/read /prefs/uiconfig.proto
+2026-11-25T02:56:53.093997000+01:00 DEBUG | 01:56:53 0.003 cleanupMeshDB purged 0 entries
+2026-11-25T02:56:53.094028000+01:00 DEBUG | 01:56:53 0.003 Use nodenum 0x33000001 
+2026-11-25T02:56:53.094057000+01:00 INFO  | 01:56:53 0.003 Add node to database: 1 nodes, 4294967295 bytes free
+2026-11-25T02:56:53.094092000+01:00 DEBUG | 01:56:53 0.003 Skip NodeDB without key
+2026-11-25T02:56:53.094122000+01:00 DEBUG | 01:56:53 0.003 Expand short PSK #1
+2026-11-25T02:56:53.094254000+01:00 INFO  | 01:56:53 0.003 Wanted region 0, using UNSET
+2026-11-25T02:56:53.094342000+01:00 DEBUG | 01:56:53 0.003 Coerce telemetry to role-aware min on defaults
+2026-11-25T02:56:53.094363000+01:00 INFO  | 01:56:53 0.003 Sort took 0 ms
+2026-11-25T02:56:53.094379000+01:00 DEBUG | 01:56:53 0.003 Save to disk 4
+2026-11-25T02:56:53.094398000+01:00 DEBUG | 01:56:53 0.003 Opening /prefs/device.proto, fullAtomic=1
+2026-11-25T02:56:53.094417000+01:00 INFO  | 01:56:53 0.003 Save /prefs/device.proto
+2026-11-25T02:56:53.094435000+01:00 /root/.portduino/default/prefs/transmit_history.dat does not exist
+2026-11-25T02:56:53.094453000+01:00 INFO  | 01:56:53 0.003 TransmitHistory: no history file found, starting fresh
+2026-11-25T02:56:53.094469000+01:00 Portduino critical error: Failed to open posix file /dev/spidev0.0, errno=2
+2026-11-25T02:56:53.094488000+01:00 No hardware spi chip found...
+2026-11-25T02:56:53.094501000+01:00 DEBUG | 01:56:53 0.003 Use compiled/slipstreamed tzplaceholder                                         
+2026-11-25T02:56:53.094515000+01:00 DEBUG | 01:56:53 0.003 Set Timezone to GMT0
+2026-11-25T02:56:53.094533000+01:00 WARN  | 01:56:53 0.003 RTC read: not found (addr 0x00)
+2026-11-25T02:56:53.094549000+01:00 DEBUG | 01:56:53 0.003 Start multicast thread
+2026-11-25T02:56:53.094563000+01:00 INFO  | 01:56:53 0.003 [TM] Config: nodeinfo_max_hops=0 rate_window=0s rate_max=0 unknown_thresh=0 pos_interval=21600s
+2026-11-25T02:56:53.094579000+01:00 INFO  | 01:56:53 0.003 [TM] Allocating unified cache: 2048 entries (20480 bytes)
+2026-11-25T02:56:53.094596000+01:00 DEBUG | 01:56:53 0.003 [TM] NodeInfo cache not available on this target
+2026-11-25T02:56:53.094611000+01:00 /root/.portduino/default/prefs/hopScalingState.bin does not exist
+2026-11-25T02:56:53.094627000+01:00 /root/.portduino/default/prefs/cannedConf.proto does not exist
+2026-11-25T02:56:53.094642000+01:00 ERROR | 01:56:53 0.003 Can't open/read /prefs/cannedConf.proto
+2026-11-25T02:56:53.094658000+01:00 INFO  | 01:56:53 0.003 CannedMessageModule is enabled
+2026-11-25T02:56:53.094673000+01:00 WARN  | 01:56:53 0.003 DMShell enabled on Portduino: remote shell access is dangerous and intended for trusted debugging only
+2026-11-25T02:56:53.094688000+01:00 INFO  | 01:56:53 0.003 DMShell: bounding unacknowledged output to 4 frames
+2026-11-25T02:56:53.094704000+01:00 INFO  | 01:56:53 0.003 Init External Notification Module
+2026-11-25T02:56:53.094722000+01:00 INFO  | 01:56:53 0.003 Start meshradio init
+2026-11-25T02:56:53.094740000+01:00 INFO  | 01:56:53 0.003 Radio freq=906.875, config.lora.frequency_offset=0.000
+2026-11-25T02:56:53.094757000+01:00 INFO  | 01:56:53 0.003 Set radio: region=UNSET, name=LongFast, config=0, ch=19, power=10
+2026-11-25T02:56:53.094776000+01:00 INFO  | 01:56:53 0.003 newRegion->freqStart -> newRegion->freqEnd: 902.000000 -> 928.000000 (26.000000 MHz)
+2026-11-25T02:56:53.094791000+01:00 INFO  | 01:56:53 0.003 numFreqSlots: 104 x 250.000kHz
+2026-11-25T02:56:53.094805000+01:00 INFO  | 01:56:53 0.003 channel_num: 20
+2026-11-25T02:56:53.094819000+01:00 INFO  | 01:56:53 0.003 frequency: 906.875000
+2026-11-25T02:56:53.094834000+01:00 INFO  | 01:56:53 0.003 Slot time: 44 msec, preamble time: 131 msec
+2026-11-25T02:56:53.094850000+01:00 INFO  | 01:56:53 0.003 Transparent radio via 127.0.0.1:24403
+2026-11-25T02:56:53.094868000+01:00 INFO  | 01:56:53 0.003 API server listen on TCP port 4403
+2026-11-25T02:56:53.094884000+01:00 DEBUG | 01:56:53 0.003 LoRA bitrate = 118.394310 bytes / sec
+2026-11-25T02:56:53.094900000+01:00 INFO  | 01:56:53 0.003 PowerFSM init, USB power=1
+2026-11-25T02:56:53.094915000+01:00 INFO  | 01:56:53 0.003 MemAudit[boot]: msgstore=4400 warm=80000 nodedb=20000 satmaps=0 pkthist=10048 tmm=20480 total=134928
+2026-11-25T02:56:53.094933000+01:00 DEBUG | 01:56:53 0.003 Node status update: 0 online, 1 total
+2026-11-25T02:56:53.094947000+01:00 INFO  | 01:56:53 0.003 [Power] Power: battery hardware absent (USB-only)
+2026-11-25T02:56:53.094961000+01:00 INFO  | 01:56:53 0.003 [ExternalNotification] Turning off external notification: 
+2026-11-25T02:56:53.094977000+01:00 INFO  | 01:56:53 0.003 [ExternalNotification] Stop RTTTL playback
+2026-11-25T02:56:53.094992000+01:00 INFO  | 01:56:53 0.003 [ExternalNotification] Turning off setExternalStates
+2026-11-25T02:56:53.194336000+01:00 INFO  | 01:56:53 0.104 Avahi unavailable (Daemon not running); will retry
+2026-11-25T02:56:53.194459000+01:00 INFO  | 01:56:53 0.104 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T02:56:53.294627000+01:00 WARN  | 01:56:53 0.204 [TransparentRadio] Transparent radio: no LoRa region set, so 127.0.0.1:24403 is left as it is
+2026-11-25T02:56:53.995866000+01:00 INFO  | 01:56:53 0.905 [ApiServer] Incoming API connection
+2026-11-25T02:56:53.996014000+01:00 INFO  | 01:56:53 0.905 [ApiServer] Incoming wifi connection
+2026-11-25T02:56:59.103821000+01:00 INFO  | 01:56:59 6.013 [ApiServer] Force close previous TCP connection
+2026-11-25T02:56:59.104213000+01:00 DEBUG | 01:56:59 6.013 [ApiServer] PhoneAPI::close()
+2026-11-25T02:56:59.104244000+01:00 INFO  | 01:56:59 6.013 [ApiServer] Incoming API connection
+2026-11-25T02:56:59.104263000+01:00 INFO  | 01:56:59 6.013 [ApiServer] Incoming wifi connection
+2026-11-25T02:56:59.204104000+01:00 INFO  | 01:56:59 6.113 [ServerAPI] Client wants config, nonce=200410160
+2026-11-25T02:56:59.204246000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Got 4 files in manifest
+2026-11-25T02:56:59.204288000+01:00 INFO  | 01:56:59 6.114 [ServerAPI] Start API client config millis=6114
+2026-11-25T02:56:59.204309000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T02:56:59.204333000+01:00 INFO  | 01:56:59 6.114 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T02:56:59.204364000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send My NodeInfo
+2026-11-25T02:56:59.204394000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send device metadata
+2026-11-25T02:56:59.204423000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send region preset map
+2026-11-25T02:56:59.204450000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send channels 8
+2026-11-25T02:56:59.204469000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: device
+2026-11-25T02:56:59.204488000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: position
+2026-11-25T02:56:59.204503000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: power
+2026-11-25T02:56:59.204520000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: network
+2026-11-25T02:56:59.204539000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: display
+2026-11-25T02:56:59.204556000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: lora
+2026-11-25T02:56:59.204571000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: bluetooth
+2026-11-25T02:56:59.204590000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: security
+2026-11-25T02:56:59.204610000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send config: sessionkey
+2026-11-25T02:56:59.204631000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: mqtt
+2026-11-25T02:56:59.204651000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: serial
+2026-11-25T02:56:59.204670000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: ext notification
+2026-11-25T02:56:59.204693000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: store forward
+2026-11-25T02:56:59.204712000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: range test
+2026-11-25T02:56:59.204731000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: telemetry
+2026-11-25T02:56:59.204751000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: canned message
+2026-11-25T02:56:59.204768000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: audio
+2026-11-25T02:56:59.204796000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: remote hardware
+2026-11-25T02:56:59.204816000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: neighbor info
+2026-11-25T02:56:59.204836000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: ambient lighting
+2026-11-25T02:56:59.204853000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: detection sensor
+2026-11-25T02:56:59.204872000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: paxcounter
+2026-11-25T02:56:59.204887000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: status message
+2026-11-25T02:56:59.204905000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: traffic management
+2026-11-25T02:56:59.204924000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: tak
+2026-11-25T02:56:59.204940000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Send module config: mesh beacon
+2026-11-25T02:56:59.204957000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Done sending 1 of 1 nodeinfos millis=6114
+2026-11-25T02:56:59.204979000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:59.204996000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:59.205013000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:59.205029000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:59.205045000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:56:59.205062000+01:00 INFO  | 01:56:59 6.114 [ServerAPI] Config Send Complete millis=6114
+2026-11-25T02:56:59.205081000+01:00 INFO  | 01:56:59 6.114 [ServerAPI] Begin position replay: 0 entries millis=6114
+2026-11-25T02:56:59.205099000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Replay drain: positions done (count=0) millis=6114
+2026-11-25T02:56:59.205122000+01:00 INFO  | 01:56:59 6.114 [ServerAPI] Begin telemetry replay: 0 entries millis=6114
+2026-11-25T02:56:59.205145000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Replay drain: telemetry done (count=0) millis=6114
+2026-11-25T02:56:59.205175000+01:00 INFO  | 01:56:59 6.114 [ServerAPI] Begin environment replay: 0 entries millis=6114
+2026-11-25T02:56:59.205193000+01:00 DEBUG | 01:56:59 6.114 [ServerAPI] Replay drain: environment done (count=0) millis=6114
+2026-11-25T02:56:59.205217000+01:00 INFO  | 01:56:59 6.114 [ServerAPI] Begin status replay: 0 entries millis=6114
+2026-11-25T02:56:59.205241000+01:00 INFO  | 01:56:59 6.114 [ServerAPI] Replay drain complete (status count=0) millis=6114
+2026-11-25T02:56:59.304514000+01:00 INFO  | 01:56:59 6.214 Tell client new packets 2
+2026-11-25T02:57:22.637249000+01:00 INFO  | 01:57:22 29.546 [ApiServer] Force close previous TCP connection
+2026-11-25T02:57:22.637645000+01:00 DEBUG | 01:57:22 29.547 [ApiServer] PhoneAPI::close()
+2026-11-25T02:57:22.637668000+01:00 INFO  | 01:57:22 29.547 [ApiServer] Incoming API connection
+2026-11-25T02:57:22.637687000+01:00 INFO  | 01:57:22 29.547 [ApiServer] Incoming wifi connection
+2026-11-25T02:57:22.737534000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] Client wants config, nonce=129409291
+2026-11-25T02:57:22.737656000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Got 4 files in manifest
+2026-11-25T02:57:22.737684000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] Start API client config millis=29647
+2026-11-25T02:57:22.737707000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T02:57:22.737728000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T02:57:22.737746000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send My NodeInfo
+2026-11-25T02:57:22.737766000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send device metadata
+2026-11-25T02:57:22.737786000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send region preset map
+2026-11-25T02:57:22.737802000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send channels 8
+2026-11-25T02:57:22.737820000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: device
+2026-11-25T02:57:22.737836000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: position
+2026-11-25T02:57:22.737851000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: power
+2026-11-25T02:57:22.737879000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: network
+2026-11-25T02:57:22.737896000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: display
+2026-11-25T02:57:22.737913000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: lora
+2026-11-25T02:57:22.737939000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: bluetooth
+2026-11-25T02:57:22.737956000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: security
+2026-11-25T02:57:22.737972000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send config: sessionkey
+2026-11-25T02:57:22.737995000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: mqtt
+2026-11-25T02:57:22.738012000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: serial
+2026-11-25T02:57:22.738036000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: ext notification
+2026-11-25T02:57:22.738052000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: store forward
+2026-11-25T02:57:22.738071000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: range test
+2026-11-25T02:57:22.738089000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: telemetry
+2026-11-25T02:57:22.738109000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: canned message
+2026-11-25T02:57:22.738126000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: audio
+2026-11-25T02:57:22.738147000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: remote hardware
+2026-11-25T02:57:22.738163000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: neighbor info
+2026-11-25T02:57:22.738179000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: ambient lighting
+2026-11-25T02:57:22.738196000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: detection sensor
+2026-11-25T02:57:22.738216000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: paxcounter
+2026-11-25T02:57:22.738231000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: status message
+2026-11-25T02:57:22.738246000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: traffic management
+2026-11-25T02:57:22.738262000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: tak
+2026-11-25T02:57:22.738283000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Send module config: mesh beacon
+2026-11-25T02:57:22.738300000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Done sending 1 of 1 nodeinfos millis=29647
+2026-11-25T02:57:22.738315000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:22.738332000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:22.738347000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:22.738360000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:22.738374000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:22.738389000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] Config Send Complete millis=29647
+2026-11-25T02:57:22.738405000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] Begin position replay: 0 entries millis=29647
+2026-11-25T02:57:22.738422000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Replay drain: positions done (count=0) millis=29647
+2026-11-25T02:57:22.738437000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] Begin telemetry replay: 0 entries millis=29647
+2026-11-25T02:57:22.738455000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Replay drain: telemetry done (count=0) millis=29647
+2026-11-25T02:57:22.738471000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] Begin environment replay: 0 entries millis=29647
+2026-11-25T02:57:22.738489000+01:00 DEBUG | 01:57:22 29.647 [ServerAPI] Replay drain: environment done (count=0) millis=29647
+2026-11-25T02:57:22.738504000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] Begin status replay: 0 entries millis=29647
+2026-11-25T02:57:22.738519000+01:00 INFO  | 01:57:22 29.647 [ServerAPI] Replay drain complete (status count=0) millis=29647
+2026-11-25T02:57:22.837896000+01:00 INFO  | 01:57:22 29.747 Tell client new packets 3
+2026-11-25T02:57:22.838000000+01:00 DEBUG | 01:57:22 29.747 [ServerAPI] PACKET FROM PHONE (id=0xef1e209b fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:57:22.838023000+01:00 DEBUG | 01:57:22 29.747 [ServerAPI] Enqueued local (id=0xef1e209b fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:57:22.838044000+01:00 DEBUG | 01:57:22 29.747 [ServerAPI] handleReceived(USER) (id=0xef1e209b fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:57:22.838062000+01:00 DEBUG | 01:57:22 29.747 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+2026-11-25T02:57:22.838080000+01:00 INFO  | 01:57:22 29.747 [ServerAPI] Received Admin from=0x00000000, id=0xef1e209b, portnum=6, payloadlen=24
+2026-11-25T02:57:22.838105000+01:00 INFO  | 01:57:22 29.747 [ServerAPI] Handle admin payload 34
+2026-11-25T02:57:22.838123000+01:00 DEBUG | 01:57:22 29.747 [ServerAPI] Client set config
+2026-11-25T02:57:22.838147000+01:00 DEBUG | 01:57:22 29.747 [ServerAPI] LoRa config, region is not LORA_24, applying directly
+2026-11-25T02:57:22.838171000+01:00 INFO  | 01:57:22 29.747 [ServerAPI] Set config: LoRa
+2026-11-25T02:57:22.838186000+01:00 INFO  | 01:57:22 29.747 [ServerAPI] Generate new PKI keys
+2026-11-25T02:57:22.838205000+01:00 ERROR | 01:57:22 29.747 [ServerAPI] No radio instance available to provide entropy
+2026-11-25T02:57:22.838221000+01:00 DEBUG | 01:57:22 29.747 [ServerAPI] Generate Curve25519 keypair
+2026-11-25T02:57:22.838238000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Old node num 0x33000001 now 0xd1b6f711, remove stale identity
+2026-11-25T02:57:22.838253000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] NodeDB::removeNodeByNum purged 1 entries, saving
+2026-11-25T02:57:22.838269000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Opening /prefs/nodes.proto, fullAtomic=0
+2026-11-25T02:57:22.838286000+01:00 /prefs/nodes.proto does not exists or is directory
+2026-11-25T02:57:22.838306000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Save /prefs/nodes.proto
+2026-11-25T02:57:22.838358000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Add node to database: 1 nodes, 4294967295 bytes free
+2026-11-25T02:57:22.838378000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Wanted region 3, using EU_868
+2026-11-25T02:57:22.838392000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Save changes to disk
+2026-11-25T02:57:22.838408000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Expand short PSK #1
+2026-11-25T02:57:22.838422000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Wanted region 3, using EU_868
+2026-11-25T02:57:22.838438000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Radio freq=869.525, config.lora.frequency_offset=0.000
+2026-11-25T02:57:22.838456000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Set radio: region=EU_868, name=LongFast, config=0, ch=0, power=10
+2026-11-25T02:57:22.838472000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 869.400024 -> 869.650024 (0.250000 MHz)
+2026-11-25T02:57:22.838491000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] numFreqSlots: 1 x 250.000kHz
+2026-11-25T02:57:22.838508000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] channel_num: 1
+2026-11-25T02:57:22.838523000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] frequency: 869.525024
+2026-11-25T02:57:22.838541000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Slot time: 44 msec, preamble time: 131 msec
+2026-11-25T02:57:22.838556000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Initial packet id 137317959
+2026-11-25T02:57:22.838573000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Save to disk 23
+2026-11-25T02:57:22.838587000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+2026-11-25T02:57:22.838603000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Save /prefs/config.proto
+2026-11-25T02:57:22.838618000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Opening /prefs/module.proto, fullAtomic=1
+2026-11-25T02:57:22.838632000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Save /prefs/module.proto
+2026-11-25T02:57:22.838648000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Opening /prefs/device.proto, fullAtomic=1
+2026-11-25T02:57:22.838664000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Save /prefs/device.proto
+2026-11-25T02:57:22.838687000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Opening /prefs/nodes.proto, fullAtomic=0
+2026-11-25T02:57:22.838711000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Save /prefs/nodes.proto
+2026-11-25T02:57:22.838912000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Attached ACK proof for 0xef1e209b to 0xd1b6f711
+2026-11-25T02:57:22.838943000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Discard an unneeded response
+2026-11-25T02:57:22.838961000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Routing sniffing (id=0xef1e209b fr=0x00000000 to=0x33000001, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T02:57:22.838983000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] No one responded, send a nak
+2026-11-25T02:57:22.839002000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Attached ACK proof for 0xef1e209b to 0xd1b6f711
+2026-11-25T02:57:22.839017000+01:00 WARN  | 01:57:22 29.748 [ServerAPI] Alloc an err=8,to=0xd1b6f711,idFrom=0xef1e209b,id=0x11321a4b
+2026-11-25T02:57:22.839036000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Enqueued local (id=0x11321a4b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0xef1e209b priority=120)
+2026-11-25T02:57:22.839054000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] handleReceived(REMOTE) (id=0x11321a4b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0xef1e209b priority=120)
+2026-11-25T02:57:22.839084000+01:00 INFO  | 01:57:22 29.748 [ServerAPI] Received routing from=0xd1b6f711, id=0x11321a4b, portnum=5, payloadlen=12
+2026-11-25T02:57:22.839101000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Routing sniffing (id=0x11321a4b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0xef1e209b priority=120)
+2026-11-25T02:57:22.839118000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Received a NAK for 0x00000000, stopping retransmissions
+2026-11-25T02:57:22.839138000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Delivering rx packet (id=0x11321a4b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0xef1e209b priority=120)
+2026-11-25T02:57:22.839161000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Ignore update from self
+2026-11-25T02:57:22.839176000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] Forwarding to phone (id=0x11321a4b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0xef1e209b priority=120)
+2026-11-25T02:57:22.839193000+01:00 DEBUG | 01:57:22 29.748 [ServerAPI] phone downloaded packet (id=0x11321a4b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 requestId=0xef1e209b priority=120)
+2026-11-25T02:57:22.939294000+01:00 INFO  | 01:57:22 29.849 Tell client new packets 6
+2026-11-25T02:57:22.939378000+01:00 INFO  | 01:57:22 29.849 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+2026-11-25T02:57:22.939403000+01:00 INFO  | 01:57:22 29.849 [ServerAPI] FromRadio=STATE_RESEND_MY_INFO, node num now 0xd1b6f711
+2026-11-25T02:57:23.139361000+01:00 INFO  | 01:57:23 30.049 [HOPSCALE] hop=7 util=0% nodes=0 samp=1/1 filt=1/1
+2026-11-25T02:57:23.139487000+01:00 INFO  | 01:57:23 30.049 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+2026-11-25T02:57:23.139522000+01:00 INFO  | 01:57:23 30.049 [NodeInfo] Send owner !d1b6f711/Meshtastic 0001/0001
+2026-11-25T02:57:23.139544000+01:00 DEBUG | 01:57:23 30.049 [NodeInfo] Ignore update from self
+2026-11-25T02:57:23.139569000+01:00 DEBUG | 01:57:23 30.049 [NodeInfo] handleReceived(LOCAL) (id=0x7fc4a24c fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=4 priority=10)
+2026-11-25T02:57:23.139591000+01:00 DEBUG | 01:57:23 30.049 [NodeInfo] No modules interested in portnum=4, src=LOCAL
+2026-11-25T02:57:23.139620000+01:00 DEBUG | 01:57:23 30.049 [NodeInfo] Expand short PSK #1
+2026-11-25T02:57:23.139639000+01:00 DEBUG | 01:57:23 30.049 [NodeInfo] Use AES128 key
+2026-11-25T02:57:23.146639000+01:00 DEBUG | 01:57:23 30.056 [NodeInfo] TransmitHistory: saved 1 entries to disk
+2026-11-25T02:57:23.146744000+01:00 DEBUG | 01:57:23 30.056 [TransparentRadio] Packet TX: 1009ms
+2026-11-25T02:57:23.146768000+01:00 DEBUG | 01:57:23 30.056 [TransparentRadio] Sent via transparent radio (id=0x7fc4a24c fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=104 hopStart=3 relay=0x11 priority=10)
+2026-11-25T02:57:23.246906000+01:00 INFO  | 01:57:23 30.156 Tell client new packets 7
+2026-11-25T02:57:29.755276000+01:00 INFO  | 01:57:29 36.664 [ApiServer] Force close previous TCP connection
+2026-11-25T02:57:29.755641000+01:00 DEBUG | 01:57:29 36.664 [ApiServer] PhoneAPI::close()
+2026-11-25T02:57:29.755664000+01:00 INFO  | 01:57:29 36.664 [ApiServer] Incoming API connection
+2026-11-25T02:57:29.755680000+01:00 INFO  | 01:57:29 36.664 [ApiServer] Incoming wifi connection
+2026-11-25T02:57:29.855250000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] Client wants config, nonce=3330089515
+2026-11-25T02:57:29.855366000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Got 6 files in manifest
+2026-11-25T02:57:29.855385000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] Start API client config millis=36765
+2026-11-25T02:57:29.855406000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T02:57:29.855422000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T02:57:29.855440000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send My NodeInfo
+2026-11-25T02:57:29.855461000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send device metadata
+2026-11-25T02:57:29.855479000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send region preset map
+2026-11-25T02:57:29.855494000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send channels 8
+2026-11-25T02:57:29.855513000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: device
+2026-11-25T02:57:29.855526000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: position
+2026-11-25T02:57:29.855545000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: power
+2026-11-25T02:57:29.855559000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: network
+2026-11-25T02:57:29.855574000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: display
+2026-11-25T02:57:29.855589000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: lora
+2026-11-25T02:57:29.855608000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: bluetooth
+2026-11-25T02:57:29.855626000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: security
+2026-11-25T02:57:29.855640000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send config: sessionkey
+2026-11-25T02:57:29.855654000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: mqtt
+2026-11-25T02:57:29.855672000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: serial
+2026-11-25T02:57:29.855689000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: ext notification
+2026-11-25T02:57:29.855703000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: store forward
+2026-11-25T02:57:29.855721000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: range test
+2026-11-25T02:57:29.855738000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: telemetry
+2026-11-25T02:57:29.855753000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: canned message
+2026-11-25T02:57:29.855769000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: audio
+2026-11-25T02:57:29.855787000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: remote hardware
+2026-11-25T02:57:29.855801000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: neighbor info
+2026-11-25T02:57:29.855819000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: ambient lighting
+2026-11-25T02:57:29.855836000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: detection sensor
+2026-11-25T02:57:29.855854000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: paxcounter
+2026-11-25T02:57:29.855868000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: status message
+2026-11-25T02:57:29.855883000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: traffic management
+2026-11-25T02:57:29.855897000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: tak
+2026-11-25T02:57:29.855918000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Send module config: mesh beacon
+2026-11-25T02:57:29.855931000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Done sending 1 of 1 nodeinfos millis=36765
+2026-11-25T02:57:29.855946000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:29.855962000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:29.855976000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:29.855992000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:29.856005000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:29.856017000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:29.856030000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:29.856045000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] Config Send Complete millis=36765
+2026-11-25T02:57:29.856060000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] Begin position replay: 0 entries millis=36765
+2026-11-25T02:57:29.856075000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Replay drain: positions done (count=0) millis=36765
+2026-11-25T02:57:29.856091000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] Begin telemetry replay: 0 entries millis=36765
+2026-11-25T02:57:29.856108000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Replay drain: telemetry done (count=0) millis=36765
+2026-11-25T02:57:29.856123000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] Begin environment replay: 0 entries millis=36765
+2026-11-25T02:57:29.856139000+01:00 DEBUG | 01:57:29 36.765 [ServerAPI] Replay drain: environment done (count=0) millis=36765
+2026-11-25T02:57:29.856159000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] Begin status replay: 0 entries millis=36765
+2026-11-25T02:57:29.856174000+01:00 INFO  | 01:57:29 36.765 [ServerAPI] Replay drain complete (status count=0) millis=36765
+2026-11-25T02:57:29.955611000+01:00 INFO  | 01:57:29 36.865 Tell client new packets 8
+2026-11-25T02:57:53.190355000+01:00 INFO  | 01:57:53 60.100 [TM] Preloaded 0 next-hop hints from NodeDB
+2026-11-25T02:57:53.690614000+01:00 INFO  | 01:57:53 60.600 [ApiServer] Force close previous TCP connection
+2026-11-25T02:57:53.690702000+01:00 DEBUG | 01:57:53 60.600 [ApiServer] PhoneAPI::close()
+2026-11-25T02:57:53.690730000+01:00 INFO  | 01:57:53 60.600 [ApiServer] Incoming API connection
+2026-11-25T02:57:53.690748000+01:00 INFO  | 01:57:53 60.600 [ApiServer] Incoming wifi connection
+2026-11-25T02:57:53.790769000+01:00 INFO  | 01:57:53 60.700 [ServerAPI] Client wants config, nonce=670784128
+2026-11-25T02:57:53.790884000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Got 6 files in manifest
+2026-11-25T02:57:53.790912000+01:00 INFO  | 01:57:53 60.700 [ServerAPI] Start API client config millis=60700
+2026-11-25T02:57:53.790934000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T02:57:53.790963000+01:00 INFO  | 01:57:53 60.700 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T02:57:53.790993000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send My NodeInfo
+2026-11-25T02:57:53.791021000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send device metadata
+2026-11-25T02:57:53.791045000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send region preset map
+2026-11-25T02:57:53.791063000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send channels 8
+2026-11-25T02:57:53.791081000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: device
+2026-11-25T02:57:53.791097000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: position
+2026-11-25T02:57:53.791114000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: power
+2026-11-25T02:57:53.791131000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: network
+2026-11-25T02:57:53.791149000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: display
+2026-11-25T02:57:53.791171000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: lora
+2026-11-25T02:57:53.791190000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: bluetooth
+2026-11-25T02:57:53.791209000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: security
+2026-11-25T02:57:53.791226000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send config: sessionkey
+2026-11-25T02:57:53.791247000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: mqtt
+2026-11-25T02:57:53.791267000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: serial
+2026-11-25T02:57:53.791284000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: ext notification
+2026-11-25T02:57:53.791304000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: store forward
+2026-11-25T02:57:53.791322000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: range test
+2026-11-25T02:57:53.791341000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: telemetry
+2026-11-25T02:57:53.791358000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: canned message
+2026-11-25T02:57:53.791375000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: audio
+2026-11-25T02:57:53.791391000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: remote hardware
+2026-11-25T02:57:53.791407000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: neighbor info
+2026-11-25T02:57:53.791424000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: ambient lighting
+2026-11-25T02:57:53.791455000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: detection sensor
+2026-11-25T02:57:53.791471000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: paxcounter
+2026-11-25T02:57:53.791490000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: status message
+2026-11-25T02:57:53.791506000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: traffic management
+2026-11-25T02:57:53.791526000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: tak
+2026-11-25T02:57:53.791547000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Send module config: mesh beacon
+2026-11-25T02:57:53.791569000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] Done sending 1 of 1 nodeinfos millis=60700
+2026-11-25T02:57:53.791584000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:53.791600000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:53.791615000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:53.791630000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:53.791646000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:53.791662000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:53.791675000+01:00 DEBUG | 01:57:53 60.700 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:57:53.791689000+01:00 INFO  | 01:57:53 60.701 [ServerAPI] Config Send Complete millis=60700
+2026-11-25T02:57:53.791704000+01:00 INFO  | 01:57:53 60.701 [ServerAPI] Begin position replay: 0 entries millis=60701
+2026-11-25T02:57:53.791720000+01:00 DEBUG | 01:57:53 60.701 [ServerAPI] Replay drain: positions done (count=0) millis=60701
+2026-11-25T02:57:53.791735000+01:00 INFO  | 01:57:53 60.701 [ServerAPI] Begin telemetry replay: 0 entries millis=60701
+2026-11-25T02:57:53.791750000+01:00 DEBUG | 01:57:53 60.701 [ServerAPI] Replay drain: telemetry done (count=0) millis=60701
+2026-11-25T02:57:53.791766000+01:00 INFO  | 01:57:53 60.701 [ServerAPI] Begin environment replay: 0 entries millis=60701
+2026-11-25T02:57:53.791782000+01:00 DEBUG | 01:57:53 60.701 [ServerAPI] Replay drain: environment done (count=0) millis=60701
+2026-11-25T02:57:53.791796000+01:00 INFO  | 01:57:53 60.701 [ServerAPI] Begin status replay: 0 entries millis=60701
+2026-11-25T02:57:53.791811000+01:00 INFO  | 01:57:53 60.701 [ServerAPI] Replay drain complete (status count=0) millis=60701
+2026-11-25T02:57:53.891270000+01:00 INFO  | 01:57:53 60.801 Tell client new packets 9
+2026-11-25T02:57:53.891360000+01:00 DEBUG | 01:57:53 60.801 [ServerAPI] PACKET FROM PHONE (id=0x1220c136 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T02:57:53.891400000+01:00 DEBUG | 01:57:53 60.801 [ServerAPI] handleReceived(USER) (id=0x1220c136 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T02:57:53.891429000+01:00 INFO  | 01:57:53 60.801 [ServerAPI] Received text msg from=0x00000000, id=0x1220c136, msg=w3 live tx 00
+2026-11-25T02:57:53.891448000+01:00 DEBUG | 01:57:53 60.801 [ServerAPI] Routing sniffing (id=0x1220c136 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T02:57:53.891471000+01:00 DEBUG | 01:57:53 60.801 [ServerAPI] Expand short PSK #1
+2026-11-25T02:57:53.891491000+01:00 DEBUG | 01:57:53 60.801 [ServerAPI] Use AES128 key
+2026-11-25T02:57:53.991471000+01:00 INFO  | 01:57:53 60.901 Tell client new packets 10
+2026-11-25T02:57:53.991551000+01:00 DEBUG | 01:57:53 60.901 [TransparentRadio] Packet TX: 493ms
+2026-11-25T02:57:53.991573000+01:00 DEBUG | 01:57:53 60.901 [TransparentRadio] Sent via transparent radio (id=0x1220c136 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=35 hopStart=3 relay=0x11 priority=70)
+2026-11-25T02:57:57.194303000+01:00 DEBUG | 01:57:57 64.104 [TransparentRadio] Packet RX: 493ms
+2026-11-25T02:57:57.194635000+01:00 DEBUG | 01:57:57 64.104 [TransparentRadio] Lora RX (id=0x1220c136 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=35 rxSNR=3.5 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T02:57:57.294486000+01:00 DEBUG | 01:57:57 64.204 [Router] Use channel 0 (hash 0x8)
+2026-11-25T02:57:57.294592000+01:00 DEBUG | 01:57:57 64.204 [Router] Expand short PSK #1
+2026-11-25T02:57:57.294615000+01:00 DEBUG | 01:57:57 64.204 [Router] Use AES128 key
+2026-11-25T02:57:57.294639000+01:00 DEBUG | 01:57:57 64.204 [Router] decoded message (id=0x1220c136 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=3.5 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T02:57:57.294661000+01:00 DEBUG | 01:57:57 64.204 [Router] Rx someone rebroadcasting for us (id=0x1220c136 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=35 rxSNR=3.5 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T02:57:57.294680000+01:00 DEBUG | 01:57:57 64.204 [Router] Didn't find pending packet
+2026-11-25T02:57:57.294700000+01:00 DEBUG | 01:57:57 64.204 [Router] Ignore dupe incoming msg (id=0x1220c136 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=35 rxSNR=3.5 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T02:57:57.294721000+01:00 DEBUG | 01:57:57 64.204 [Router] Incoming msg filtered from 0xd1b6f711
+2026-11-25T02:57:58.896020000+01:00 DEBUG | 01:57:58 65.805 [ServerAPI] PACKET FROM PHONE (id=0xeedf1937 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T02:57:58.896313000+01:00 DEBUG | 01:57:58 65.805 [ServerAPI] handleReceived(USER) (id=0xeedf1937 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T02:57:58.896343000+01:00 INFO  | 01:57:58 65.805 [ServerAPI] Received text msg from=0x00000000, id=0xeedf1937, msg=w3 live tx 01
+2026-11-25T02:57:58.896365000+01:00 DEBUG | 01:57:58 65.805 [ServerAPI] Routing sniffing (id=0xeedf1937 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T02:57:58.896390000+01:00 DEBUG | 01:57:58 65.806 [ServerAPI] Expand short PSK #1
+2026-11-25T02:57:58.896409000+01:00 DEBUG | 01:57:58 65.806 [ServerAPI] Use AES128 key
+2026-11-25T02:57:58.996239000+01:00 INFO  | 01:57:58 65.906 Tell client new packets 11
+2026-11-25T02:57:59.096445000+01:00 DEBUG | 01:57:59 66.006 [TransparentRadio] Packet TX: 493ms
+2026-11-25T02:57:59.096572000+01:00 DEBUG | 01:57:59 66.006 [TransparentRadio] Sent via transparent radio (id=0xeedf1937 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=35 hopStart=3 relay=0x11 priority=70)
+2026-11-25T02:58:06.004491000+01:00 DEBUG | 01:58:05 72.914 [TransparentRadio] Packet RX: 493ms
+2026-11-25T02:58:06.004884000+01:00 DEBUG | 01:58:05 72.914 [TransparentRadio] Lora RX (id=0xeedf1937 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=35 rxSNR=3 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T02:58:06.104627000+01:00 DEBUG | 01:58:06 73.014 [Router] Use channel 0 (hash 0x8)
+2026-11-25T02:58:06.104714000+01:00 DEBUG | 01:58:06 73.014 [Router] Expand short PSK #1
+2026-11-25T02:58:06.104738000+01:00 DEBUG | 01:58:06 73.014 [Router] Use AES128 key
+2026-11-25T02:58:06.104754000+01:00 DEBUG | 01:58:06 73.014 [Router] decoded message (id=0xeedf1937 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=3 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T02:58:06.104774000+01:00 DEBUG | 01:58:06 73.014 [Router] Rx someone rebroadcasting for us (id=0xeedf1937 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=35 rxSNR=3 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T02:58:06.104793000+01:00 DEBUG | 01:58:06 73.014 [Router] Didn't find pending packet
+2026-11-25T02:58:06.104809000+01:00 DEBUG | 01:58:06 73.014 [Router] Ignore dupe incoming msg (id=0xeedf1937 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=35 rxSNR=3 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T02:58:06.104828000+01:00 DEBUG | 01:58:06 73.014 [Router] Incoming msg filtered from 0xd1b6f711
+2026-11-25T02:58:23.130874000+01:00 INFO  | 01:58:23 90.040 [DeviceTelemetry] Send: air_util_tx=0.055417, channel_utilization=3.286667, battery_level=101, voltage=0.000000, uptime=90
+2026-11-25T02:58:23.131879000+01:00 DEBUG | 01:58:23 90.040 [DeviceTelemetry] Node status update: 0 online, 1 total
+2026-11-25T02:58:23.133297000+01:00 INFO  | 01:58:23 90.040 [DeviceTelemetry] Send packet to phone
+2026-11-25T02:58:23.133494000+01:00 INFO  | 01:58:23 90.040 [DeviceTelemetry] Sending local stats: uptime=90, channel_utilization=3.286667, air_util_tx=0.055417, num_online_nodes=0, num_total_nodes=1, noise_floor=0
+2026-11-25T02:58:23.133575000+01:00 INFO  | 01:58:23 90.040 [DeviceTelemetry] num_packets_tx=0, num_packets_rx=0, num_packets_rx_bad=0
+2026-11-25T02:58:23.133647000+01:00 DEBUG | 01:58:23 90.040 [ServerAPI] phone downloaded packet (id=0xf27dee4d fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T02:58:23.133716000+01:00 DEBUG | 01:58:23 90.040 [ServerAPI] phone downloaded packet (id=0xe7e89e4e fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T02:58:23.231188000+01:00 INFO  | 01:58:23 90.140 Tell client new packets 13
+2026-11-25T02:58:28.941180000+01:00 INFO  | 01:58:28 95.850 [ApiServer] Force close previous TCP connection
+2026-11-25T02:58:28.941990000+01:00 DEBUG | 01:58:28 95.850 [ApiServer] PhoneAPI::close()
+2026-11-25T02:58:28.942099000+01:00 INFO  | 01:58:28 95.851 [ApiServer] Incoming API connection
+2026-11-25T02:58:28.942197000+01:00 INFO  | 01:58:28 95.851 [ApiServer] Incoming wifi connection
+2026-11-25T02:58:29.041392000+01:00 INFO  | 01:58:28 95.951 [ServerAPI] Client wants config, nonce=2166124374
+2026-11-25T02:58:29.041876000+01:00 DEBUG | 01:58:28 95.951 [ServerAPI] Got 6 files in manifest
+2026-11-25T02:58:29.041977000+01:00 INFO  | 01:58:28 95.951 [ServerAPI] Start API client config millis=95951
+2026-11-25T02:58:29.042077000+01:00 DEBUG | 01:58:28 95.951 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T02:58:29.042157000+01:00 INFO  | 01:58:28 95.951 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T02:58:29.042226000+01:00 DEBUG | 01:58:28 95.951 [ServerAPI] Send My NodeInfo
+2026-11-25T02:58:29.042298000+01:00 DEBUG | 01:58:28 95.951 [ServerAPI] Send device metadata
+2026-11-25T02:58:29.042384000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send region preset map
+2026-11-25T02:58:29.042464000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send channels 8
+2026-11-25T02:58:29.042545000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: device
+2026-11-25T02:58:29.042620000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: position
+2026-11-25T02:58:29.042702000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: power
+2026-11-25T02:58:29.042772000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: network
+2026-11-25T02:58:29.042842000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: display
+2026-11-25T02:58:29.042920000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: lora
+2026-11-25T02:58:29.042991000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: bluetooth
+2026-11-25T02:58:29.043063000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: security
+2026-11-25T02:58:29.043141000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send config: sessionkey
+2026-11-25T02:58:29.043235000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: mqtt
+2026-11-25T02:58:29.043320000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: serial
+2026-11-25T02:58:29.043392000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: ext notification
+2026-11-25T02:58:29.043463000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: store forward
+2026-11-25T02:58:29.043528000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: range test
+2026-11-25T02:58:29.043606000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: telemetry
+2026-11-25T02:58:29.043680000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: canned message
+2026-11-25T02:58:29.043762000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: audio
+2026-11-25T02:58:29.043838000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: remote hardware
+2026-11-25T02:58:29.043916000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: neighbor info
+2026-11-25T02:58:29.043992000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: ambient lighting
+2026-11-25T02:58:29.044075000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: detection sensor
+2026-11-25T02:58:29.044138000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: paxcounter
+2026-11-25T02:58:29.044217000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: status message
+2026-11-25T02:58:29.044287000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: traffic management
+2026-11-25T02:58:29.044360000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: tak
+2026-11-25T02:58:29.044430000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Send module config: mesh beacon
+2026-11-25T02:58:29.044506000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Done sending 1 of 1 nodeinfos millis=95952
+2026-11-25T02:58:29.044584000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:58:29.044653000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:58:29.044717000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:58:29.044779000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:58:29.044848000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:58:29.044918000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:58:29.044976000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:58:29.045039000+01:00 INFO  | 01:58:28 95.952 [ServerAPI] Config Send Complete millis=95952
+2026-11-25T02:58:29.045118000+01:00 INFO  | 01:58:28 95.952 [ServerAPI] Begin position replay: 0 entries millis=95952
+2026-11-25T02:58:29.045200000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Replay drain: positions done (count=0) millis=95952
+2026-11-25T02:58:29.045284000+01:00 INFO  | 01:58:28 95.952 [ServerAPI] Begin telemetry replay: 0 entries millis=95952
+2026-11-25T02:58:29.045353000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Replay drain: telemetry done (count=0) millis=95952
+2026-11-25T02:58:29.045431000+01:00 INFO  | 01:58:28 95.952 [ServerAPI] Begin environment replay: 0 entries millis=95952
+2026-11-25T02:58:29.045505000+01:00 DEBUG | 01:58:28 95.952 [ServerAPI] Replay drain: environment done (count=0) millis=95952
+2026-11-25T02:58:29.045577000+01:00 INFO  | 01:58:28 95.952 [ServerAPI] Begin status replay: 0 entries millis=95952
+2026-11-25T02:58:29.045654000+01:00 INFO  | 01:58:28 95.952 [ServerAPI] Replay drain complete (status count=0) millis=95952
+2026-11-25T02:58:29.143319000+01:00 INFO  | 01:58:29 96.053 Tell client new packets 14
+2026-11-25T02:59:23.131496000+01:00 INFO  | 01:59:23 150.040 [DeviceTelemetry] Send: air_util_tx=0.055417, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=150
+2026-11-25T02:59:23.140660000+01:00 DEBUG | 01:59:23 150.040 [DeviceTelemetry] Node status update: 0 online, 1 total
+2026-11-25T02:59:23.140810000+01:00 INFO  | 01:59:23 150.040 [DeviceTelemetry] Send packet to phone
+2026-11-25T02:59:23.140904000+01:00 DEBUG | 01:59:23 150.040 [ServerAPI] phone downloaded packet (id=0x0028fe4f fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T02:59:23.230989000+01:00 INFO  | 01:59:23 150.140 Tell client new packets 15
+2026-11-25T02:59:27.236650000+01:00 INFO  | 01:59:27 154.146 [ApiServer] Force close previous TCP connection
+2026-11-25T02:59:27.237280000+01:00 DEBUG | 01:59:27 154.146 [ApiServer] PhoneAPI::close()
+2026-11-25T02:59:27.237360000+01:00 INFO  | 01:59:27 154.146 [ApiServer] Incoming API connection
+2026-11-25T02:59:27.237424000+01:00 INFO  | 01:59:27 154.146 [ApiServer] Incoming wifi connection
+2026-11-25T02:59:27.337003000+01:00 INFO  | 01:59:27 154.246 [ServerAPI] Client wants config, nonce=3441052682
+2026-11-25T02:59:27.337597000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Got 6 files in manifest
+2026-11-25T02:59:27.337779000+01:00 INFO  | 01:59:27 154.247 [ServerAPI] Start API client config millis=154247
+2026-11-25T02:59:27.337877000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T02:59:27.337966000+01:00 INFO  | 01:59:27 154.247 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T02:59:27.338050000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send My NodeInfo
+2026-11-25T02:59:27.338122000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send device metadata
+2026-11-25T02:59:27.338235000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send region preset map
+2026-11-25T02:59:27.338309000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send channels 8
+2026-11-25T02:59:27.338386000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: device
+2026-11-25T02:59:27.338455000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: position
+2026-11-25T02:59:27.338531000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: power
+2026-11-25T02:59:27.338607000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: network
+2026-11-25T02:59:27.338685000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: display
+2026-11-25T02:59:27.338768000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: lora
+2026-11-25T02:59:27.338836000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: bluetooth
+2026-11-25T02:59:27.338913000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: security
+2026-11-25T02:59:27.338999000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send config: sessionkey
+2026-11-25T02:59:27.339075000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: mqtt
+2026-11-25T02:59:27.339153000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: serial
+2026-11-25T02:59:27.339237000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: ext notification
+2026-11-25T02:59:27.339306000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: store forward
+2026-11-25T02:59:27.339395000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: range test
+2026-11-25T02:59:27.339478000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: telemetry
+2026-11-25T02:59:27.339559000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: canned message
+2026-11-25T02:59:27.339636000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: audio
+2026-11-25T02:59:27.339712000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: remote hardware
+2026-11-25T02:59:27.339780000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: neighbor info
+2026-11-25T02:59:27.339849000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: ambient lighting
+2026-11-25T02:59:27.339922000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: detection sensor
+2026-11-25T02:59:27.339998000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: paxcounter
+2026-11-25T02:59:27.340073000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: status message
+2026-11-25T02:59:27.340158000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: traffic management
+2026-11-25T02:59:27.340227000+01:00 DEBUG | 01:59:27 154.247 [ServerAPI] Send module config: tak
+2026-11-25T02:59:27.340304000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] Send module config: mesh beacon
+2026-11-25T02:59:27.340380000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] Done sending 1 of 1 nodeinfos millis=154248
+2026-11-25T02:59:27.340449000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:59:27.340523000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:59:27.340594000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:59:27.340662000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:59:27.340724000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:59:27.340786000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:59:27.340854000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T02:59:27.340917000+01:00 INFO  | 01:59:27 154.248 [ServerAPI] Config Send Complete millis=154248
+2026-11-25T02:59:27.340992000+01:00 INFO  | 01:59:27 154.248 [ServerAPI] Begin position replay: 0 entries millis=154248
+2026-11-25T02:59:27.341061000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] Replay drain: positions done (count=0) millis=154248
+2026-11-25T02:59:27.341138000+01:00 INFO  | 01:59:27 154.248 [ServerAPI] Begin telemetry replay: 0 entries millis=154248
+2026-11-25T02:59:27.341220000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] Replay drain: telemetry done (count=0) millis=154248
+2026-11-25T02:59:27.341289000+01:00 INFO  | 01:59:27 154.248 [ServerAPI] Begin environment replay: 0 entries millis=154248
+2026-11-25T02:59:27.341352000+01:00 DEBUG | 01:59:27 154.248 [ServerAPI] Replay drain: environment done (count=0) millis=154248
+2026-11-25T02:59:27.341426000+01:00 INFO  | 01:59:27 154.248 [ServerAPI] Begin status replay: 0 entries millis=154248
+2026-11-25T02:59:27.341495000+01:00 INFO  | 01:59:27 154.248 [ServerAPI] Replay drain complete (status count=0) millis=154248
+2026-11-25T02:59:27.438458000+01:00 INFO  | 01:59:27 154.348 Tell client new packets 16
+2026-11-25T03:00:23.225597000+01:00 INFO  | 02:00:23 210.134 [DeviceTelemetry] Send: air_util_tx=0.055417, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=210
+2026-11-25T03:00:23.226726000+01:00 DEBUG | 02:00:23 210.134 [DeviceTelemetry] Node status update: 0 online, 1 total
+2026-11-25T03:00:23.226832000+01:00 INFO  | 02:00:23 210.134 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:00:23.226918000+01:00 DEBUG | 02:00:23 210.134 [ServerAPI] phone downloaded packet (id=0x40a15a50 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:00:23.325438000+01:00 INFO  | 02:00:23 210.235 Tell client new packets 17
+2026-11-25T03:01:06.592979000+01:00 INFO  | 02:01:06 253.502 [ApiServer] Force close previous TCP connection
+2026-11-25T03:01:06.593384000+01:00 DEBUG | 02:01:06 253.502 [ApiServer] PhoneAPI::close()
+2026-11-25T03:01:06.593408000+01:00 INFO  | 02:01:06 253.502 [ApiServer] Incoming API connection
+2026-11-25T03:01:06.593426000+01:00 INFO  | 02:01:06 253.502 [ApiServer] Incoming wifi connection
+2026-11-25T03:01:06.693030000+01:00 INFO  | 02:01:06 253.602 [ServerAPI] Client wants config, nonce=2412322705
+2026-11-25T03:01:06.693728000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:01:06.693947000+01:00 INFO  | 02:01:06 253.603 [ServerAPI] Start API client config millis=253603
+2026-11-25T03:01:06.694039000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:01:06.694130000+01:00 INFO  | 02:01:06 253.603 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:01:06.694220000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send My NodeInfo
+2026-11-25T03:01:06.694298000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send device metadata
+2026-11-25T03:01:06.694382000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send region preset map
+2026-11-25T03:01:06.694458000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send channels 8
+2026-11-25T03:01:06.694528000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: device
+2026-11-25T03:01:06.694606000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: position
+2026-11-25T03:01:06.694694000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: power
+2026-11-25T03:01:06.694771000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: network
+2026-11-25T03:01:06.694840000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: display
+2026-11-25T03:01:06.694912000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: lora
+2026-11-25T03:01:06.694989000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: bluetooth
+2026-11-25T03:01:06.695072000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: security
+2026-11-25T03:01:06.695187000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send config: sessionkey
+2026-11-25T03:01:06.695259000+01:00 DEBUG | 02:01:06 253.603 [ServerAPI] Send module config: mqtt
+2026-11-25T03:01:06.695335000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: serial
+2026-11-25T03:01:06.695404000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: ext notification
+2026-11-25T03:01:06.695472000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: store forward
+2026-11-25T03:01:06.695540000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: range test
+2026-11-25T03:01:06.695608000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: telemetry
+2026-11-25T03:01:06.695684000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: canned message
+2026-11-25T03:01:06.695752000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: audio
+2026-11-25T03:01:06.695815000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:01:06.695905000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:01:06.695976000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:01:06.696056000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:01:06.696124000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:01:06.696209000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: status message
+2026-11-25T03:01:06.696286000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: traffic management
+2026-11-25T03:01:06.696356000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: tak
+2026-11-25T03:01:06.696424000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:01:06.696499000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Done sending 1 of 1 nodeinfos millis=253604
+2026-11-25T03:01:06.696578000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:01:06.696659000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:01:06.696729000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:01:06.696804000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:01:06.696866000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:01:06.696927000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:01:06.696991000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:01:06.697054000+01:00 INFO  | 02:01:06 253.604 [ServerAPI] Config Send Complete millis=253604
+2026-11-25T03:01:06.697117000+01:00 INFO  | 02:01:06 253.604 [ServerAPI] Begin position replay: 0 entries millis=253604
+2026-11-25T03:01:06.697211000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Replay drain: positions done (count=0) millis=253604
+2026-11-25T03:01:06.697293000+01:00 INFO  | 02:01:06 253.604 [ServerAPI] Begin telemetry replay: 0 entries millis=253604
+2026-11-25T03:01:06.697374000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Replay drain: telemetry done (count=0) millis=253604
+2026-11-25T03:01:06.697455000+01:00 INFO  | 02:01:06 253.604 [ServerAPI] Begin environment replay: 0 entries millis=253604
+2026-11-25T03:01:06.697537000+01:00 DEBUG | 02:01:06 253.604 [ServerAPI] Replay drain: environment done (count=0) millis=253604
+2026-11-25T03:01:06.697605000+01:00 INFO  | 02:01:06 253.604 [ServerAPI] Begin status replay: 0 entries millis=253604
+2026-11-25T03:01:06.697686000+01:00 INFO  | 02:01:06 253.604 [ServerAPI] Replay drain complete (status count=0) millis=253604
+2026-11-25T03:01:06.794728000+01:00 INFO  | 02:01:06 253.704 Tell client new packets 18
+2026-11-25T03:01:19.520589000+01:00 DEBUG | 02:01:19 266.430 [TransparentRadio] Packet RX: 419ms
+2026-11-25T03:01:19.520909000+01:00 DEBUG | 02:01:19 266.430 [TransparentRadio] Lora RX (id=0xd84ce89c fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=8 encrypted len=25 rxSNR=3 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:01:19.620625000+01:00 DEBUG | 02:01:19 266.530 [Router] Use channel 0 (hash 0x8)
+2026-11-25T03:01:19.620748000+01:00 DEBUG | 02:01:19 266.530 [Router] Expand short PSK #1
+2026-11-25T03:01:19.620786000+01:00 DEBUG | 02:01:19 266.530 [Router] Use AES128 key
+2026-11-25T03:01:19.620821000+01:00 DEBUG | 02:01:19 266.530 [Router] decoded message (id=0xd84ce89c fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=3 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:01:19.620853000+01:00 DEBUG | 02:01:19 266.530 [Router] handleReceived(REMOTE) (id=0xd84ce89c fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=3 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:01:19.620898000+01:00 INFO  | 02:01:19 266.530 [Router] Received text msg from=G2_NODE, id=0xd84ce89c, msg=t3c
+2026-11-25T03:01:19.620930000+01:00 INFO  | 02:01:19 266.530 [Router] Toggling nagCycleCutoff to 266530
+2026-11-25T03:01:19.620962000+01:00 INFO  | 02:01:19 266.530 [Router] externalNotificationModule - Generic alert
+2026-11-25T03:01:19.620995000+01:00 DEBUG | 02:01:19 266.530 [Router] Routing sniffing (id=0xd84ce89c fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=3 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:01:19.621026000+01:00 DEBUG | 02:01:19 266.530 [Router] No rebroadcast: Role = CLIENT_MUTE or Rebroadcast Mode = NONE
+2026-11-25T03:01:19.621087000+01:00 DEBUG | 02:01:19 266.530 [Router] Delivering rx packet (id=0xd84ce89c fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=3 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:01:19.621121000+01:00 INFO  | 02:01:19 266.530 [Router] Add node to database: 2 nodes, 4294967295 bytes free
+2026-11-25T03:01:19.621188000+01:00 INFO  | 02:01:19 266.530 [Router] Sort took 0 ms
+2026-11-25T03:01:19.621264000+01:00 INFO  | 02:01:19 266.530 [Router] Heard new node on ch. 0, send NodeInfo, ask response
+2026-11-25T03:01:19.621288000+01:00 DEBUG | 02:01:19 266.530 [Router] Skip send NodeInfo since we sent it <1800s ago
+2026-11-25T03:01:19.621314000+01:00 DEBUG | 02:01:19 266.530 [Router] Forwarding to phone (id=0xd84ce89c fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=3 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:01:19.621334000+01:00 INFO  | 02:01:19 266.530 [ExternalNotification] Turning off external notification: 
+2026-11-25T03:01:19.621361000+01:00 INFO  | 02:01:19 266.530 [ExternalNotification] Stop RTTTL playback
+2026-11-25T03:01:19.621386000+01:00 INFO  | 02:01:19 266.530 [ExternalNotification] Turning off setExternalStates
+2026-11-25T03:01:19.621414000+01:00 DEBUG | 02:01:19 266.530 [ServerAPI] phone downloaded packet (id=0xd84ce89c fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=3 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:01:19.720957000+01:00 INFO  | 02:01:19 266.630 Tell client new packets 19
+2026-11-25T03:01:23.226516000+01:00 INFO  | 02:01:23 270.136 [DeviceTelemetry] Send: air_util_tx=0.055417, channel_utilization=0.698333, battery_level=101, voltage=0.000000, uptime=270
+2026-11-25T03:01:23.227718000+01:00 DEBUG | 02:01:23 270.136 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:01:23.227834000+01:00 INFO  | 02:01:23 270.136 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:01:23.227929000+01:00 DEBUG | 02:01:23 270.136 [ServerAPI] phone downloaded packet (id=0xa8d63251 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:01:23.326791000+01:00 INFO  | 02:01:23 270.236 Tell client new packets 20
+2026-11-25T03:02:15.702817000+01:00 INFO  | 02:02:15 322.612 [ApiServer] Force close previous TCP connection
+2026-11-25T03:02:15.703327000+01:00 DEBUG | 02:02:15 322.612 [ApiServer] PhoneAPI::close()
+2026-11-25T03:02:15.703373000+01:00 INFO  | 02:02:15 322.612 [ApiServer] Incoming API connection
+2026-11-25T03:02:15.703404000+01:00 INFO  | 02:02:15 322.612 [ApiServer] Incoming wifi connection
+2026-11-25T03:02:15.802660000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Client wants config, nonce=3609703534
+2026-11-25T03:02:15.802856000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:02:15.802906000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Start API client config millis=322712
+2026-11-25T03:02:15.802941000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:02:15.802981000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:02:15.803013000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send My NodeInfo
+2026-11-25T03:02:15.803043000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send device metadata
+2026-11-25T03:02:15.803079000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send region preset map
+2026-11-25T03:02:15.803115000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send channels 8
+2026-11-25T03:02:15.803149000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: device
+2026-11-25T03:02:15.803181000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: position
+2026-11-25T03:02:15.803217000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: power
+2026-11-25T03:02:15.803245000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: network
+2026-11-25T03:02:15.803276000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: display
+2026-11-25T03:02:15.803307000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: lora
+2026-11-25T03:02:15.803336000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: bluetooth
+2026-11-25T03:02:15.803366000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: security
+2026-11-25T03:02:15.803394000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send config: sessionkey
+2026-11-25T03:02:15.803426000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: mqtt
+2026-11-25T03:02:15.803452000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: serial
+2026-11-25T03:02:15.803480000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: ext notification
+2026-11-25T03:02:15.803513000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: store forward
+2026-11-25T03:02:15.803544000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: range test
+2026-11-25T03:02:15.803584000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: telemetry
+2026-11-25T03:02:15.803615000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: canned message
+2026-11-25T03:02:15.803643000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: audio
+2026-11-25T03:02:15.803671000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:02:15.803705000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:02:15.803733000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:02:15.803759000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:02:15.803785000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:02:15.803816000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: status message
+2026-11-25T03:02:15.803846000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: traffic management
+2026-11-25T03:02:15.803875000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: tak
+2026-11-25T03:02:15.803908000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:02:15.803937000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Start sending nodeinfos millis=322712
+2026-11-25T03:02:15.803965000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Start sending nodeinfos millis=322712
+2026-11-25T03:02:15.803988000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Done sending 2 of 2 nodeinfos millis=322712
+2026-11-25T03:02:15.804016000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:15.804047000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:15.804073000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:15.804101000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:15.804126000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:15.804157000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:15.804186000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:15.804214000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Config Send Complete millis=322712
+2026-11-25T03:02:15.804245000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Begin position replay: 0 entries millis=322712
+2026-11-25T03:02:15.804276000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Replay drain: positions done (count=0) millis=322712
+2026-11-25T03:02:15.804306000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Begin telemetry replay: 0 entries millis=322712
+2026-11-25T03:02:15.804335000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Replay drain: telemetry done (count=0) millis=322712
+2026-11-25T03:02:15.804366000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Begin environment replay: 0 entries millis=322712
+2026-11-25T03:02:15.804396000+01:00 DEBUG | 02:02:15 322.712 [ServerAPI] Replay drain: environment done (count=0) millis=322712
+2026-11-25T03:02:15.804426000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Begin status replay: 0 entries millis=322712
+2026-11-25T03:02:15.804454000+01:00 INFO  | 02:02:15 322.712 [ServerAPI] Replay drain complete (status count=0) millis=322712
+2026-11-25T03:02:15.903465000+01:00 INFO  | 02:02:15 322.813 Tell client new packets 21
+2026-11-25T03:02:15.903577000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] PACKET FROM PHONE (id=0xce1ec6da fr=0x00000000 to=G2_NODE, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T03:02:15.903607000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI]  (id=0xce1ec6da fr=0x00000000 to=G2_NODE, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T03:02:15.903643000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Use PKI
+2026-11-25T03:02:15.903678000+01:00 WARN  | 02:02:15 322.813 [ServerAPI] Unknown public key for G2_NODE (portnum 1), refuse legacy DM
+2026-11-25T03:02:15.903712000+01:00 ERROR | 02:02:15 322.813 [ServerAPI] Error=39, return NAK and drop packet
+2026-11-25T03:02:15.903747000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Attached ACK proof for 0xce1ec6da to 0xd1b6f711
+2026-11-25T03:02:15.903784000+01:00 WARN  | 02:02:15 322.813 [ServerAPI] Alloc an err=39,to=0xd1b6f711,idFrom=0xce1ec6da,id=0x523a8252
+2026-11-25T03:02:15.903813000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Enqueued local (id=0x523a8252 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=0 Ch=0 Portnum=5 requestId=0xce1ec6da priority=120)
+2026-11-25T03:02:15.903843000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] handleReceived(REMOTE) (id=0x523a8252 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=0 Ch=0 Portnum=5 requestId=0xce1ec6da priority=120)
+2026-11-25T03:02:15.903874000+01:00 INFO  | 02:02:15 322.813 [ServerAPI] Received routing from=0xd1b6f711, id=0x523a8252, portnum=5, payloadlen=12
+2026-11-25T03:02:15.903905000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Routing sniffing (id=0x523a8252 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=0 Ch=0 Portnum=5 requestId=0xce1ec6da priority=120)
+2026-11-25T03:02:15.903928000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Ack for 0xce1ec6da is not from the node we addressed, not a receipt
+2026-11-25T03:02:15.903960000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Received a NAK for 0x00000000, stopping retransmissions
+2026-11-25T03:02:15.903992000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Delivering rx packet (id=0x523a8252 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=0 Ch=0 Portnum=5 requestId=0xce1ec6da priority=120)
+2026-11-25T03:02:15.904027000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Ignore update from self
+2026-11-25T03:02:15.904055000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] Forwarding to phone (id=0x523a8252 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=0 Ch=0 Portnum=5 requestId=0xce1ec6da priority=120)
+2026-11-25T03:02:15.904086000+01:00 DEBUG | 02:02:15 322.813 [ServerAPI] phone downloaded packet (id=0x523a8252 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=0 Ch=0 Portnum=5 requestId=0xce1ec6da priority=120)
+2026-11-25T03:02:16.003811000+01:00 INFO  | 02:02:15 322.913 Tell client new packets 23
+2026-11-25T03:02:23.215947000+01:00 INFO  | 02:02:23 330.125 [HOPSCALE] hop=7 util=0% nodes=1 samp=1/1 filt=1/1
+2026-11-25T03:02:23.316011000+01:00 INFO  | 02:02:23 330.225 [DeviceTelemetry] Send: air_util_tx=0.055417, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=330
+2026-11-25T03:02:23.316286000+01:00 DEBUG | 02:02:23 330.225 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:02:23.316386000+01:00 INFO  | 02:02:23 330.225 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:02:23.316485000+01:00 DEBUG | 02:02:23 330.225 [ServerAPI] phone downloaded packet (id=0xbada5253 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:02:23.416382000+01:00 INFO  | 02:02:23 330.326 Tell client new packets 24
+2026-11-25T03:02:55.772994000+01:00 INFO  | 02:02:55 362.682 [ApiServer] Force close previous TCP connection
+2026-11-25T03:02:55.773326000+01:00 DEBUG | 02:02:55 362.682 [ApiServer] PhoneAPI::close()
+2026-11-25T03:02:55.773352000+01:00 INFO  | 02:02:55 362.682 [ApiServer] Incoming API connection
+2026-11-25T03:02:55.773372000+01:00 INFO  | 02:02:55 362.682 [ApiServer] Incoming wifi connection
+2026-11-25T03:02:55.873031000+01:00 INFO  | 02:02:55 362.782 [ServerAPI] Client wants config, nonce=126062118
+2026-11-25T03:02:55.873632000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:02:55.873862000+01:00 INFO  | 02:02:55 362.783 [ServerAPI] Start API client config millis=362783
+2026-11-25T03:02:55.873956000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:02:55.874041000+01:00 INFO  | 02:02:55 362.783 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:02:55.874135000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send My NodeInfo
+2026-11-25T03:02:55.874237000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send device metadata
+2026-11-25T03:02:55.874315000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send region preset map
+2026-11-25T03:02:55.874384000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send channels 8
+2026-11-25T03:02:55.874455000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: device
+2026-11-25T03:02:55.874530000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: position
+2026-11-25T03:02:55.874608000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: power
+2026-11-25T03:02:55.874672000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: network
+2026-11-25T03:02:55.874748000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: display
+2026-11-25T03:02:55.874823000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: lora
+2026-11-25T03:02:55.874899000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: bluetooth
+2026-11-25T03:02:55.874975000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: security
+2026-11-25T03:02:55.875043000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send config: sessionkey
+2026-11-25T03:02:55.875107000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send module config: mqtt
+2026-11-25T03:02:55.875187000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send module config: serial
+2026-11-25T03:02:55.875263000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send module config: ext notification
+2026-11-25T03:02:55.875332000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send module config: store forward
+2026-11-25T03:02:55.875401000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send module config: range test
+2026-11-25T03:02:55.875469000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send module config: telemetry
+2026-11-25T03:02:55.875544000+01:00 DEBUG | 02:02:55 362.783 [ServerAPI] Send module config: canned message
+2026-11-25T03:02:55.875613000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: audio
+2026-11-25T03:02:55.875687000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:02:55.875758000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:02:55.875828000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:02:55.875903000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:02:55.875986000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:02:55.876054000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: status message
+2026-11-25T03:02:55.876122000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: traffic management
+2026-11-25T03:02:55.876202000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: tak
+2026-11-25T03:02:55.876265000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:02:55.876333000+01:00 INFO  | 02:02:55 362.784 [ServerAPI] Start sending nodeinfos millis=362784
+2026-11-25T03:02:55.876408000+01:00 INFO  | 02:02:55 362.784 [ServerAPI] Start sending nodeinfos millis=362784
+2026-11-25T03:02:55.876471000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Done sending 2 of 2 nodeinfos millis=362784
+2026-11-25T03:02:55.876540000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:55.876608000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:55.876670000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:55.876732000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:55.876802000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:55.876866000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:55.876928000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:02:55.876997000+01:00 INFO  | 02:02:55 362.784 [ServerAPI] Config Send Complete millis=362784
+2026-11-25T03:02:55.877065000+01:00 INFO  | 02:02:55 362.784 [ServerAPI] Begin position replay: 0 entries millis=362784
+2026-11-25T03:02:55.877133000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Replay drain: positions done (count=0) millis=362784
+2026-11-25T03:02:55.877215000+01:00 INFO  | 02:02:55 362.784 [ServerAPI] Begin telemetry replay: 0 entries millis=362784
+2026-11-25T03:02:55.877284000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Replay drain: telemetry done (count=0) millis=362784
+2026-11-25T03:02:55.877347000+01:00 INFO  | 02:02:55 362.784 [ServerAPI] Begin environment replay: 0 entries millis=362784
+2026-11-25T03:02:55.877415000+01:00 DEBUG | 02:02:55 362.784 [ServerAPI] Replay drain: environment done (count=0) millis=362784
+2026-11-25T03:02:55.877484000+01:00 INFO  | 02:02:55 362.784 [ServerAPI] Begin status replay: 0 entries millis=362784
+2026-11-25T03:02:55.877560000+01:00 INFO  | 02:02:55 362.784 [ServerAPI] Replay drain complete (status count=0) millis=362784
+2026-11-25T03:02:55.974738000+01:00 INFO  | 02:02:55 362.884 Tell client new packets 25
+2026-11-25T03:03:23.321462000+01:00 INFO  | 02:03:23 390.231 [DeviceTelemetry] Send: air_util_tx=0.055417, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=390
+2026-11-25T03:03:23.322237000+01:00 DEBUG | 02:03:23 390.231 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:03:23.322335000+01:00 INFO  | 02:03:23 390.231 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:03:23.421818000+01:00 INFO  | 02:03:23 390.331 Tell client new packets 26
+2026-11-25T03:03:23.521977000+01:00 DEBUG | 02:03:23 390.431 [ServerAPI] phone downloaded packet (id=0xdefda654 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:04:23.329639000+01:00 INFO  | 02:04:23 450.239 [DeviceTelemetry] Send: air_util_tx=0.055417, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=450
+2026-11-25T03:04:23.338843000+01:00 DEBUG | 02:04:23 450.239 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:04:23.339006000+01:00 INFO  | 02:04:23 450.239 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:04:23.339086000+01:00 DEBUG | 02:04:23 450.239 [ServerAPI] phone downloaded packet (id=0xbca79655 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:04:23.430182000+01:00 INFO  | 02:04:23 450.339 Tell client new packets 27
+2026-11-25T03:04:50.578501000+01:00 INFO  | 02:04:50 477.487 [ApiServer] Force close previous TCP connection
+2026-11-25T03:04:50.579787000+01:00 DEBUG | 02:04:50 477.487 [ApiServer] PhoneAPI::close()
+2026-11-25T03:04:50.579962000+01:00 INFO  | 02:04:50 477.488 [ApiServer] Incoming API connection
+2026-11-25T03:04:50.580080000+01:00 INFO  | 02:04:50 477.488 [ApiServer] Incoming wifi connection
+2026-11-25T03:04:50.678351000+01:00 INFO  | 02:04:50 477.588 [ServerAPI] Client wants config, nonce=1748483515
+2026-11-25T03:04:50.678677000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:04:50.678842000+01:00 INFO  | 02:04:50 477.588 [ServerAPI] Start API client config millis=477588
+2026-11-25T03:04:50.678965000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:04:50.679082000+01:00 INFO  | 02:04:50 477.588 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:04:50.679219000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send My NodeInfo
+2026-11-25T03:04:50.679350000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send device metadata
+2026-11-25T03:04:50.679462000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send region preset map
+2026-11-25T03:04:50.679640000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send channels 8
+2026-11-25T03:04:50.679758000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send config: device
+2026-11-25T03:04:50.679871000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send config: position
+2026-11-25T03:04:50.679970000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send config: power
+2026-11-25T03:04:50.680089000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send config: network
+2026-11-25T03:04:50.680223000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send config: display
+2026-11-25T03:04:50.680344000+01:00 DEBUG | 02:04:50 477.588 [ServerAPI] Send config: lora
+2026-11-25T03:04:50.680449000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send config: bluetooth
+2026-11-25T03:04:50.680582000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send config: security
+2026-11-25T03:04:50.680710000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send config: sessionkey
+2026-11-25T03:04:50.680824000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: mqtt
+2026-11-25T03:04:50.680943000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: serial
+2026-11-25T03:04:50.681031000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: ext notification
+2026-11-25T03:04:50.681108000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: store forward
+2026-11-25T03:04:50.681211000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: range test
+2026-11-25T03:04:50.681281000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: telemetry
+2026-11-25T03:04:50.681350000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: canned message
+2026-11-25T03:04:50.681426000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: audio
+2026-11-25T03:04:50.681495000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:04:50.681572000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:04:50.681642000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:04:50.681717000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:04:50.681786000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:04:50.681867000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: status message
+2026-11-25T03:04:50.681947000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: traffic management
+2026-11-25T03:04:50.682022000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: tak
+2026-11-25T03:04:50.682103000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:04:50.682195000+01:00 INFO  | 02:04:50 477.589 [ServerAPI] Start sending nodeinfos millis=477589
+2026-11-25T03:04:50.682271000+01:00 INFO  | 02:04:50 477.589 [ServerAPI] Start sending nodeinfos millis=477589
+2026-11-25T03:04:50.682342000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Done sending 2 of 2 nodeinfos millis=477589
+2026-11-25T03:04:50.682411000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:04:50.682478000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:04:50.682541000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:04:50.682598000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:04:50.682660000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:04:50.682721000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:04:50.682784000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:04:50.682846000+01:00 INFO  | 02:04:50 477.589 [ServerAPI] Config Send Complete millis=477589
+2026-11-25T03:04:50.682921000+01:00 INFO  | 02:04:50 477.589 [ServerAPI] Begin position replay: 0 entries millis=477589
+2026-11-25T03:04:50.682990000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Replay drain: positions done (count=0) millis=477589
+2026-11-25T03:04:50.683060000+01:00 INFO  | 02:04:50 477.589 [ServerAPI] Begin telemetry replay: 0 entries millis=477589
+2026-11-25T03:04:50.683124000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Replay drain: telemetry done (count=0) millis=477589
+2026-11-25T03:04:50.683200000+01:00 INFO  | 02:04:50 477.589 [ServerAPI] Begin environment replay: 0 entries millis=477589
+2026-11-25T03:04:50.683268000+01:00 DEBUG | 02:04:50 477.589 [ServerAPI] Replay drain: environment done (count=0) millis=477589
+2026-11-25T03:04:50.683339000+01:00 INFO  | 02:04:50 477.589 [ServerAPI] Begin status replay: 0 entries millis=477589
+2026-11-25T03:04:50.683415000+01:00 INFO  | 02:04:50 477.589 [ServerAPI] Replay drain complete (status count=0) millis=477589
+2026-11-25T03:04:50.779833000+01:00 INFO  | 02:04:50 477.689 Tell client new packets 28
+2026-11-25T03:04:50.780085000+01:00 DEBUG | 02:04:50 477.689 [ServerAPI] PACKET FROM PHONE (id=0xcfbdc4b4 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:50.780223000+01:00 DEBUG | 02:04:50 477.689 [ServerAPI] handleReceived(USER) (id=0xcfbdc4b4 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:50.780330000+01:00 DEBUG | 02:04:50 477.689 [ServerAPI] Routing sniffing (id=0xcfbdc4b4 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:50.780426000+01:00 DEBUG | 02:04:50 477.689 [ServerAPI] Expand short PSK #1
+2026-11-25T03:04:50.780506000+01:00 DEBUG | 02:04:50 477.689 [ServerAPI] Use AES128 key
+2026-11-25T03:04:50.880344000+01:00 INFO  | 02:04:50 477.789 Tell client new packets 29
+2026-11-25T03:04:50.880576000+01:00 DEBUG | 02:04:50 477.790 [TransparentRadio] Packet TX: 477ms
+2026-11-25T03:04:50.880664000+01:00 DEBUG | 02:04:50 477.790 [TransparentRadio] Sent via transparent radio (id=0xcfbdc4b4 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:04:50.980470000+01:00 DEBUG | 02:04:50 477.890 [ServerAPI] PACKET FROM PHONE (id=0x11e910b5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:50.980712000+01:00 DEBUG | 02:04:50 477.890 [ServerAPI] handleReceived(USER) (id=0x11e910b5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:50.980813000+01:00 DEBUG | 02:04:50 477.890 [ServerAPI] Routing sniffing (id=0x11e910b5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:50.980903000+01:00 DEBUG | 02:04:50 477.890 [ServerAPI] Expand short PSK #1
+2026-11-25T03:04:50.980978000+01:00 DEBUG | 02:04:50 477.890 [ServerAPI] Use AES128 key
+2026-11-25T03:04:51.080717000+01:00 INFO  | 02:04:50 477.990 Tell client new packets 30
+2026-11-25T03:04:51.181035000+01:00 DEBUG | 02:04:51 478.090 [ServerAPI] PACKET FROM PHONE (id=0x9a50a0b6 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.181292000+01:00 DEBUG | 02:04:51 478.090 [ServerAPI] handleReceived(USER) (id=0x9a50a0b6 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.181385000+01:00 DEBUG | 02:04:51 478.090 [ServerAPI] Routing sniffing (id=0x9a50a0b6 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.181461000+01:00 DEBUG | 02:04:51 478.090 [ServerAPI] Expand short PSK #1
+2026-11-25T03:04:51.181534000+01:00 DEBUG | 02:04:51 478.090 [ServerAPI] Use AES128 key
+2026-11-25T03:04:51.281334000+01:00 INFO  | 02:04:51 478.191 Tell client new packets 31
+2026-11-25T03:04:51.381546000+01:00 DEBUG | 02:04:51 478.291 [ServerAPI] PACKET FROM PHONE (id=0xdb84b8b7 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.381809000+01:00 DEBUG | 02:04:51 478.291 [ServerAPI] handleReceived(USER) (id=0xdb84b8b7 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.381907000+01:00 DEBUG | 02:04:51 478.291 [ServerAPI] Routing sniffing (id=0xdb84b8b7 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.381993000+01:00 DEBUG | 02:04:51 478.291 [ServerAPI] Expand short PSK #1
+2026-11-25T03:04:51.382069000+01:00 DEBUG | 02:04:51 478.291 [ServerAPI] Use AES128 key
+2026-11-25T03:04:51.481935000+01:00 INFO  | 02:04:51 478.391 Tell client new packets 32
+2026-11-25T03:04:51.482219000+01:00 DEBUG | 02:04:51 478.391 [TransparentRadio] Packet TX: 477ms
+2026-11-25T03:04:51.482323000+01:00 DEBUG | 02:04:51 478.391 [TransparentRadio] Sent via transparent radio (id=0x11e910b5 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:04:51.582099000+01:00 DEBUG | 02:04:51 478.491 [ServerAPI] PACKET FROM PHONE (id=0xac10f0b8 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.582866000+01:00 DEBUG | 02:04:51 478.491 [ServerAPI] handleReceived(USER) (id=0xac10f0b8 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.582959000+01:00 DEBUG | 02:04:51 478.491 [ServerAPI] Routing sniffing (id=0xac10f0b8 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.583036000+01:00 DEBUG | 02:04:51 478.492 [ServerAPI] Expand short PSK #1
+2026-11-25T03:04:51.583124000+01:00 DEBUG | 02:04:51 478.492 [ServerAPI] Use AES128 key
+2026-11-25T03:04:51.682289000+01:00 INFO  | 02:04:51 478.592 Tell client new packets 33
+2026-11-25T03:04:51.782714000+01:00 DEBUG | 02:04:51 478.692 [ServerAPI] PACKET FROM PHONE (id=0x829490b9 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.782979000+01:00 DEBUG | 02:04:51 478.692 [ServerAPI] handleReceived(USER) (id=0x829490b9 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.783087000+01:00 DEBUG | 02:04:51 478.692 [ServerAPI] Routing sniffing (id=0x829490b9 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.783183000+01:00 DEBUG | 02:04:51 478.692 [ServerAPI] Expand short PSK #1
+2026-11-25T03:04:51.783259000+01:00 DEBUG | 02:04:51 478.692 [ServerAPI] Use AES128 key
+2026-11-25T03:04:51.882974000+01:00 INFO  | 02:04:51 478.792 Tell client new packets 34
+2026-11-25T03:04:51.982987000+01:00 DEBUG | 02:04:51 478.892 [TransparentRadio] Packet TX: 477ms
+2026-11-25T03:04:51.983104000+01:00 DEBUG | 02:04:51 478.892 [TransparentRadio] Sent via transparent radio (id=0x9a50a0b6 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:04:51.983129000+01:00 DEBUG | 02:04:51 478.892 [ServerAPI] PACKET FROM PHONE (id=0xac6c14ba fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.983160000+01:00 DEBUG | 02:04:51 478.892 [ServerAPI] handleReceived(USER) (id=0xac6c14ba fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.983178000+01:00 DEBUG | 02:04:51 478.892 [ServerAPI] Routing sniffing (id=0xac6c14ba fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:51.983197000+01:00 DEBUG | 02:04:51 478.893 [ServerAPI] Expand short PSK #1
+2026-11-25T03:04:51.983213000+01:00 DEBUG | 02:04:51 478.893 [ServerAPI] Use AES128 key
+2026-11-25T03:04:52.083281000+01:00 INFO  | 02:04:51 478.993 Tell client new packets 35
+2026-11-25T03:04:52.183367000+01:00 DEBUG | 02:04:52 479.093 [ServerAPI] PACKET FROM PHONE (id=0xa17524bb fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:52.183542000+01:00 DEBUG | 02:04:52 479.093 [ServerAPI] handleReceived(USER) (id=0xa17524bb fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:52.183591000+01:00 DEBUG | 02:04:52 479.093 [ServerAPI] Routing sniffing (id=0xa17524bb fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=256 priority=70)
+2026-11-25T03:04:52.183627000+01:00 DEBUG | 02:04:52 479.093 [ServerAPI] Expand short PSK #1
+2026-11-25T03:04:52.183665000+01:00 DEBUG | 02:04:52 479.093 [ServerAPI] Use AES128 key
+2026-11-25T03:04:52.283607000+01:00 INFO  | 02:04:52 479.193 Tell client new packets 36
+2026-11-25T03:04:52.684257000+01:00 DEBUG | 02:04:52 479.594 [TransparentRadio] Packet TX: 477ms
+2026-11-25T03:04:52.685031000+01:00 DEBUG | 02:04:52 479.594 [TransparentRadio] Sent via transparent radio (id=0xdb84b8b7 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:04:53.385801000+01:00 DEBUG | 02:04:53 480.295 [TransparentRadio] Packet TX: 477ms
+2026-11-25T03:04:53.386052000+01:00 DEBUG | 02:04:53 480.295 [TransparentRadio] Sent via transparent radio (id=0xac10f0b8 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:04:54.187067000+01:00 DEBUG | 02:04:54 481.096 [TransparentRadio] Packet TX: 477ms
+2026-11-25T03:04:54.187887000+01:00 DEBUG | 02:04:54 481.096 [TransparentRadio] Sent via transparent radio (id=0x829490b9 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:04:54.988280000+01:00 DEBUG | 02:04:54 481.898 [TransparentRadio] Packet TX: 477ms
+2026-11-25T03:04:54.988573000+01:00 DEBUG | 02:04:54 481.898 [TransparentRadio] Sent via transparent radio (id=0xac6c14ba fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:04:55.789994000+01:00 DEBUG | 02:04:55 482.699 [TransparentRadio] Packet TX: 477ms
+2026-11-25T03:04:55.790260000+01:00 DEBUG | 02:04:55 482.699 [TransparentRadio] Sent via transparent radio (id=0xa17524bb fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=33 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:05:02.599972000+01:00 DEBUG | 02:05:02 489.509 [TransparentRadio] Packet RX: 477ms
+2026-11-25T03:05:02.600754000+01:00 DEBUG | 02:05:02 489.509 [TransparentRadio] Lora RX (id=0xcfbdc4b4 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=3.25 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T03:05:02.700348000+01:00 DEBUG | 02:05:02 489.610 [Router] Use channel 0 (hash 0x8)
+2026-11-25T03:05:02.700640000+01:00 DEBUG | 02:05:02 489.610 [Router] Expand short PSK #1
+2026-11-25T03:05:02.700749000+01:00 DEBUG | 02:05:02 489.610 [Router] Use AES128 key
+2026-11-25T03:05:02.700836000+01:00 DEBUG | 02:05:02 489.610 [Router] decoded message (id=0xcfbdc4b4 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=256 rxSNR=3.25 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T03:05:02.700910000+01:00 DEBUG | 02:05:02 489.610 [Router] Rx someone rebroadcasting for us (id=0xcfbdc4b4 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=3.25 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T03:05:02.700986000+01:00 DEBUG | 02:05:02 489.610 [Router] Didn't find pending packet
+2026-11-25T03:05:02.701065000+01:00 DEBUG | 02:05:02 489.610 [Router] Ignore dupe incoming msg (id=0xcfbdc4b4 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=3.25 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T03:05:02.701130000+01:00 DEBUG | 02:05:02 489.610 [Router] Incoming msg filtered from 0xd1b6f711
+2026-11-25T03:05:05.304388000+01:00 DEBUG | 02:05:05 492.214 [TransparentRadio] Packet RX: 477ms
+2026-11-25T03:05:05.305223000+01:00 DEBUG | 02:05:05 492.214 [TransparentRadio] Lora RX (id=0x11e910b5 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=3.75 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:05:05.404495000+01:00 DEBUG | 02:05:05 492.314 [Router] Use channel 0 (hash 0x8)
+2026-11-25T03:05:05.404597000+01:00 DEBUG | 02:05:05 492.314 [Router] Expand short PSK #1
+2026-11-25T03:05:05.404623000+01:00 DEBUG | 02:05:05 492.314 [Router] Use AES128 key
+2026-11-25T03:05:05.404650000+01:00 DEBUG | 02:05:05 492.314 [Router] decoded message (id=0x11e910b5 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=256 rxSNR=3.75 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:05:05.404669000+01:00 DEBUG | 02:05:05 492.314 [Router] Rx someone rebroadcasting for us (id=0x11e910b5 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=3.75 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:05:05.404686000+01:00 DEBUG | 02:05:05 492.314 [Router] Didn't find pending packet
+2026-11-25T03:05:05.404709000+01:00 DEBUG | 02:05:05 492.314 [Router] Ignore dupe incoming msg (id=0x11e910b5 fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=3.75 rxRSSI=-54 hopStart=3 relay=0xd8)
+2026-11-25T03:05:05.404728000+01:00 DEBUG | 02:05:05 492.314 [Router] Incoming msg filtered from 0xd1b6f711
+2026-11-25T03:05:23.334997000+01:00 INFO  | 02:05:23 510.244 [DeviceTelemetry] Send: air_util_tx=0.161417, channel_utilization=7.950000, battery_level=101, voltage=0.000000, uptime=510
+2026-11-25T03:05:23.336292000+01:00 DEBUG | 02:05:23 510.244 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:05:23.336404000+01:00 INFO  | 02:05:23 510.244 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:05:23.336479000+01:00 DEBUG | 02:05:23 510.244 [ServerAPI] phone downloaded packet (id=0xc1e20656 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:05:23.435332000+01:00 INFO  | 02:05:23 510.345 Tell client new packets 37
+2026-11-25T03:05:24.336688000+01:00 DEBUG | 02:05:24 511.246 [TransparentRadio] Packet RX: 477ms
+2026-11-25T03:05:24.337533000+01:00 DEBUG | 02:05:24 511.246 [TransparentRadio] Lora RX (id=0xac6c14ba fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=4.25 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:05:24.436868000+01:00 DEBUG | 02:05:24 511.346 [Router] Use channel 0 (hash 0x8)
+2026-11-25T03:05:24.437188000+01:00 DEBUG | 02:05:24 511.346 [Router] Expand short PSK #1
+2026-11-25T03:05:24.437280000+01:00 DEBUG | 02:05:24 511.346 [Router] Use AES128 key
+2026-11-25T03:05:24.437379000+01:00 DEBUG | 02:05:24 511.346 [Router] decoded message (id=0xac6c14ba fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=256 rxSNR=4.25 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:05:24.437462000+01:00 DEBUG | 02:05:24 511.346 [Router] Rx someone rebroadcasting for us (id=0xac6c14ba fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=4.25 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:05:24.437540000+01:00 DEBUG | 02:05:24 511.346 [Router] Didn't find pending packet
+2026-11-25T03:05:24.437619000+01:00 DEBUG | 02:05:24 511.346 [Router] Ignore dupe incoming msg (id=0xac6c14ba fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=8 encrypted len=33 rxSNR=4.25 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:05:24.437697000+01:00 DEBUG | 02:05:24 511.346 [Router] Incoming msg filtered from 0xd1b6f711
+2026-11-25T03:05:57.079174000+01:00 WARN  | 02:05:56 543.987 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:02.184152000+01:00 INFO  | 02:06:02 549.094 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:02.284327000+01:00 WARN  | 02:06:02 549.194 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:07.390289000+01:00 INFO  | 02:06:07 554.300 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:07.490297000+01:00 WARN  | 02:06:07 554.400 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:12.596274000+01:00 INFO  | 02:06:12 559.505 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:12.696172000+01:00 WARN  | 02:06:12 559.606 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:17.803915000+01:00 INFO  | 02:06:17 564.713 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:17.904079000+01:00 WARN  | 02:06:17 564.813 [TransparentRadio] Transparent radio: lost 127.0.0.1:24403
+2026-11-25T03:06:23.010806000+01:00 INFO  | 02:06:22 569.920 [TransparentRadio] Transparent radio: connected to 127.0.0.1:24403
+2026-11-25T03:06:23.110925000+01:00 INFO  | 02:06:23 570.020 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+2026-11-25T03:06:23.411442000+01:00 INFO  | 02:06:23 570.321 [DeviceTelemetry] Send: air_util_tx=0.161417, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=570
+2026-11-25T03:06:23.411676000+01:00 DEBUG | 02:06:23 570.321 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:06:23.411768000+01:00 INFO  | 02:06:23 570.321 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:06:23.411863000+01:00 DEBUG | 02:06:23 570.321 [ServerAPI] phone downloaded packet (id=0xbc84ca57 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:06:23.411946000+01:00 INFO  | 02:06:23 570.321 [ServerAPI] Lost phone connection
+2026-11-25T03:06:23.412013000+01:00 DEBUG | 02:06:23 570.321 [ServerAPI] PhoneAPI::close()
+2026-11-25T03:06:23.511455000+01:00 DEBUG | 02:06:23 570.421 [ApiServer] PhoneAPI::close()
+2026-11-25T03:06:50.049749000+01:00 INFO  | 02:06:49 596.959 [ApiServer] Incoming API connection
+2026-11-25T03:06:50.050542000+01:00 INFO  | 02:06:49 596.959 [ApiServer] Incoming wifi connection
+2026-11-25T03:06:50.149512000+01:00 INFO  | 02:06:50 597.059 [ServerAPI] Client wants config, nonce=3079217659
+2026-11-25T03:06:50.149972000+01:00 DEBUG | 02:06:50 597.059 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:06:50.150034000+01:00 INFO  | 02:06:50 597.059 [ServerAPI] Start API client config millis=597059
+2026-11-25T03:06:50.150089000+01:00 DEBUG | 02:06:50 597.059 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:06:50.150135000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:06:50.150329000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send My NodeInfo
+2026-11-25T03:06:50.150382000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send device metadata
+2026-11-25T03:06:50.150431000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send region preset map
+2026-11-25T03:06:50.150471000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send channels 8
+2026-11-25T03:06:50.150516000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: device
+2026-11-25T03:06:50.150561000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: position
+2026-11-25T03:06:50.150605000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: power
+2026-11-25T03:06:50.150651000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: network
+2026-11-25T03:06:50.150702000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: display
+2026-11-25T03:06:50.150750000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: lora
+2026-11-25T03:06:50.150794000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: bluetooth
+2026-11-25T03:06:50.150834000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: security
+2026-11-25T03:06:50.150877000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send config: sessionkey
+2026-11-25T03:06:50.150921000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: mqtt
+2026-11-25T03:06:50.150965000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: serial
+2026-11-25T03:06:50.151012000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: ext notification
+2026-11-25T03:06:50.151097000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: store forward
+2026-11-25T03:06:50.151172000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: range test
+2026-11-25T03:06:50.151230000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: telemetry
+2026-11-25T03:06:50.151258000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: canned message
+2026-11-25T03:06:50.151286000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: audio
+2026-11-25T03:06:50.151315000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:06:50.151348000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:06:50.151380000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:06:50.151409000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:06:50.151438000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:06:50.151469000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: status message
+2026-11-25T03:06:50.151500000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: traffic management
+2026-11-25T03:06:50.151526000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: tak
+2026-11-25T03:06:50.151555000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:06:50.151583000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] Start sending nodeinfos millis=597060
+2026-11-25T03:06:50.151613000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] Start sending nodeinfos millis=597060
+2026-11-25T03:06:50.151704000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Done sending 2 of 2 nodeinfos millis=597060
+2026-11-25T03:06:50.151735000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:06:50.151765000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:06:50.151785000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:06:50.151809000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:06:50.151833000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:06:50.151855000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:06:50.151876000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:06:50.151902000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] Config Send Complete millis=597060
+2026-11-25T03:06:50.151925000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] Begin position replay: 0 entries millis=597060
+2026-11-25T03:06:50.151953000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Replay drain: positions done (count=0) millis=597060
+2026-11-25T03:06:50.151984000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] Begin telemetry replay: 0 entries millis=597060
+2026-11-25T03:06:50.152066000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Replay drain: telemetry done (count=0) millis=597060
+2026-11-25T03:06:50.152166000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] Begin environment replay: 0 entries millis=597060
+2026-11-25T03:06:50.152230000+01:00 DEBUG | 02:06:50 597.060 [ServerAPI] Replay drain: environment done (count=0) millis=597060
+2026-11-25T03:06:50.152273000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] Begin status replay: 0 entries millis=597060
+2026-11-25T03:06:50.152315000+01:00 INFO  | 02:06:50 597.060 [ServerAPI] Replay drain complete (status count=0) millis=597060
+2026-11-25T03:06:50.250849000+01:00 INFO  | 02:06:50 597.160 Tell client new packets 39
+2026-11-25T03:06:50.250986000+01:00 DEBUG | 02:06:50 597.160 [ServerAPI] PACKET FROM PHONE (id=0xdbc0d1e5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T03:06:50.251017000+01:00 DEBUG | 02:06:50 597.160 [ServerAPI] handleReceived(USER) (id=0xdbc0d1e5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T03:06:50.251045000+01:00 INFO  | 02:06:50 597.160 [ServerAPI] Received text msg from=0x00000000, id=0xdbc0d1e5, msg=w3 t7a after 00
+2026-11-25T03:06:50.251084000+01:00 DEBUG | 02:06:50 597.160 [ServerAPI] Routing sniffing (id=0xdbc0d1e5 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T03:06:50.251121000+01:00 DEBUG | 02:06:50 597.160 [ServerAPI] Expand short PSK #1
+2026-11-25T03:06:50.251158000+01:00 DEBUG | 02:06:50 597.160 [ServerAPI] Use AES128 key
+2026-11-25T03:06:50.351284000+01:00 INFO  | 02:06:50 597.261 Tell client new packets 40
+2026-11-25T03:06:50.451379000+01:00 DEBUG | 02:06:50 597.361 [TransparentRadio] Packet TX: 509ms
+2026-11-25T03:06:50.451551000+01:00 DEBUG | 02:06:50 597.361 [TransparentRadio] Sent via transparent radio (id=0xdbc0d1e5 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=8 encrypted len=37 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:07:23.287323000+01:00 INFO  | 02:07:23 630.196 [HOPSCALE] hop=7 util=0% nodes=1 samp=1/1 filt=1/1
+2026-11-25T03:07:23.487646000+01:00 INFO  | 02:07:23 630.396 [DeviceTelemetry] Send: air_util_tx=0.175556, channel_utilization=0.848333, battery_level=101, voltage=0.000000, uptime=630
+2026-11-25T03:07:23.487917000+01:00 DEBUG | 02:07:23 630.396 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:07:23.488018000+01:00 INFO  | 02:07:23 630.396 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:07:23.488103000+01:00 DEBUG | 02:07:23 630.396 [ServerAPI] phone downloaded packet (id=0x5e264658 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:07:23.587623000+01:00 INFO  | 02:07:23 630.497 Tell client new packets 41
+2026-11-25T03:07:35.605725000+01:00 INFO  | 02:07:35 642.515 [ApiServer] Force close previous TCP connection
+2026-11-25T03:07:35.606569000+01:00 DEBUG | 02:07:35 642.515 [ApiServer] PhoneAPI::close()
+2026-11-25T03:07:35.609985000+01:00 INFO  | 02:07:35 642.515 [ApiServer] Incoming API connection
+2026-11-25T03:07:35.612387000+01:00 INFO  | 02:07:35 642.515 [ApiServer] Incoming wifi connection
+2026-11-25T03:07:35.705889000+01:00 INFO  | 02:07:35 642.615 [ServerAPI] Client wants config, nonce=4260188495
+2026-11-25T03:07:35.706735000+01:00 DEBUG | 02:07:35 642.615 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:07:35.707392000+01:00 INFO  | 02:07:35 642.615 [ServerAPI] Start API client config millis=642615
+2026-11-25T03:07:35.707434000+01:00 DEBUG | 02:07:35 642.615 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:07:35.707456000+01:00 INFO  | 02:07:35 642.615 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:07:35.707477000+01:00 DEBUG | 02:07:35 642.615 [ServerAPI] Send My NodeInfo
+2026-11-25T03:07:35.708872000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send device metadata
+2026-11-25T03:07:35.709313000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send region preset map
+2026-11-25T03:07:35.709347000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send channels 8
+2026-11-25T03:07:35.709415000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: device
+2026-11-25T03:07:35.709435000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: position
+2026-11-25T03:07:35.709460000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: power
+2026-11-25T03:07:35.709479000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: network
+2026-11-25T03:07:35.709501000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: display
+2026-11-25T03:07:35.710065000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: lora
+2026-11-25T03:07:35.710089000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: bluetooth
+2026-11-25T03:07:35.710109000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: security
+2026-11-25T03:07:35.710126000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send config: sessionkey
+2026-11-25T03:07:35.710166000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: mqtt
+2026-11-25T03:07:35.710242000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: serial
+2026-11-25T03:07:35.710279000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: ext notification
+2026-11-25T03:07:35.710303000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: store forward
+2026-11-25T03:07:35.710327000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: range test
+2026-11-25T03:07:35.710350000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: telemetry
+2026-11-25T03:07:35.710370000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: canned message
+2026-11-25T03:07:35.710389000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: audio
+2026-11-25T03:07:35.710419000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:07:35.710442000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:07:35.710971000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:07:35.710988000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:07:35.711006000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:07:35.711024000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: status message
+2026-11-25T03:07:35.711043000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: traffic management
+2026-11-25T03:07:35.711058000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: tak
+2026-11-25T03:07:35.711078000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:07:35.711094000+01:00 INFO  | 02:07:35 642.616 [ServerAPI] Start sending nodeinfos millis=642616
+2026-11-25T03:07:35.711116000+01:00 INFO  | 02:07:35 642.616 [ServerAPI] Start sending nodeinfos millis=642616
+2026-11-25T03:07:35.711132000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Done sending 2 of 2 nodeinfos millis=642616
+2026-11-25T03:07:35.711158000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:07:35.711176000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:07:35.711195000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:07:35.711229000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:07:35.711246000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:07:35.711265000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:07:35.711281000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:07:35.711298000+01:00 INFO  | 02:07:35 642.616 [ServerAPI] Config Send Complete millis=642616
+2026-11-25T03:07:35.711322000+01:00 INFO  | 02:07:35 642.616 [ServerAPI] Begin position replay: 0 entries millis=642616
+2026-11-25T03:07:35.711348000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Replay drain: positions done (count=0) millis=642616
+2026-11-25T03:07:35.711368000+01:00 INFO  | 02:07:35 642.616 [ServerAPI] Begin telemetry replay: 0 entries millis=642616
+2026-11-25T03:07:35.711383000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Replay drain: telemetry done (count=0) millis=642616
+2026-11-25T03:07:35.711404000+01:00 INFO  | 02:07:35 642.616 [ServerAPI] Begin environment replay: 0 entries millis=642616
+2026-11-25T03:07:35.711419000+01:00 DEBUG | 02:07:35 642.616 [ServerAPI] Replay drain: environment done (count=0) millis=642616
+2026-11-25T03:07:35.711438000+01:00 INFO  | 02:07:35 642.616 [ServerAPI] Begin status replay: 0 entries millis=642616
+2026-11-25T03:07:35.711454000+01:00 INFO  | 02:07:35 642.616 [ServerAPI] Replay drain complete (status count=0) millis=642616
+2026-11-25T03:07:35.806691000+01:00 INFO  | 02:07:35 642.716 Tell client new packets 42
+2026-11-25T03:07:35.807011000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] PACKET FROM PHONE (id=0x4a784007 fr=0x00000000 to=0xd1b6f711, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T03:07:35.807107000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] Enqueued local (id=0x4a784007 fr=0x00000000 to=0xd1b6f711, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T03:07:35.807246000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] handleReceived(USER) (id=0x4a784007 fr=0x00000000 to=0xd1b6f711, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T03:07:35.807326000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+2026-11-25T03:07:35.807421000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] Received Admin from=0x00000000, id=0x4a784007, portnum=6, payloadlen=29
+2026-11-25T03:07:35.807521000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] Handle admin payload 34
+2026-11-25T03:07:35.807622000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] Client set config
+2026-11-25T03:07:35.807723000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] LoRa config, region is not LORA_24, applying directly
+2026-11-25T03:07:35.807808000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] Set config: LoRa
+2026-11-25T03:07:35.807880000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] Save changes to disk
+2026-11-25T03:07:35.807949000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] Expand short PSK #1
+2026-11-25T03:07:35.808025000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] Wanted region 3, using EU_868
+2026-11-25T03:07:35.808121000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] Radio freq=869.525, config.lora.frequency_offset=0.000
+2026-11-25T03:07:35.808223000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] Set radio: region=EU_868, name=MediumFast, config=4, ch=0, power=10
+2026-11-25T03:07:35.808299000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 869.400024 -> 869.650024 (0.250000 MHz)
+2026-11-25T03:07:35.808381000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] numFreqSlots: 1 x 250.000kHz
+2026-11-25T03:07:35.808461000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] channel_num: 1
+2026-11-25T03:07:35.808546000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] frequency: 869.525024
+2026-11-25T03:07:35.808632000+01:00 INFO  | 02:07:35 642.716 [ServerAPI] Slot time: 16 msec, preamble time: 32 msec
+2026-11-25T03:07:35.808744000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] Save to disk 1
+2026-11-25T03:07:35.808819000+01:00 DEBUG | 02:07:35 642.716 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+2026-11-25T03:07:35.808887000+01:00 INFO  | 02:07:35 642.717 [ServerAPI] Save /prefs/config.proto
+2026-11-25T03:07:35.808971000+01:00 DEBUG | 02:07:35 642.717 [ServerAPI] Attached ACK proof for 0x4a784007 to 0xd1b6f711
+2026-11-25T03:07:35.809048000+01:00 INFO  | 02:07:35 642.717 [ServerAPI] Asked module 'Admin' to send a response
+2026-11-25T03:07:35.809137000+01:00 DEBUG | 02:07:35 642.717 [ServerAPI] Routing sniffing (id=0x4a784007 fr=0x00000000 to=0xd1b6f711, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T03:07:35.809219000+01:00 DEBUG | 02:07:35 642.717 [ServerAPI] Another module replied to this message, no need for 2nd ack
+2026-11-25T03:07:35.809290000+01:00 DEBUG | 02:07:35 642.717 [ServerAPI] Send response (id=0x9bcfb25b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x4a784007 priority=120)
+2026-11-25T03:07:35.809360000+01:00 DEBUG | 02:07:35 642.717 [ServerAPI] Ignore update from self
+2026-11-25T03:07:35.809447000+01:00 DEBUG | 02:07:35 642.717 [ServerAPI] Enqueued local (id=0x9bcfb25b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x4a784007 priority=120)
+2026-11-25T03:07:35.809516000+01:00 DEBUG | 02:07:35 642.717 [ServerAPI] handleReceived(LOCAL) (id=0x9bcfb25b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x4a784007 priority=120)
+2026-11-25T03:07:35.809580000+01:00 DEBUG | 02:07:35 642.717 [ServerAPI] No modules interested in portnum=5, src=LOCAL
+2026-11-25T03:07:35.809676000+01:00 DEBUG | 02:07:35 642.718 [ServerAPI] phone downloaded packet (id=0x9bcfb25b fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x4a784007 priority=120)
+2026-11-25T03:07:35.908480000+01:00 INFO  | 02:07:35 642.818 Tell client new packets 45
+2026-11-25T03:07:35.908749000+01:00 INFO  | 02:07:35 642.818 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+2026-11-25T03:08:23.577656000+01:00 INFO  | 02:08:23 690.486 [DeviceTelemetry] Send: air_util_tx=0.175556, channel_utilization=0.000000, battery_level=101, voltage=0.000000, uptime=690
+2026-11-25T03:08:23.578788000+01:00 DEBUG | 02:08:23 690.486 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:08:23.578855000+01:00 INFO  | 02:08:23 690.487 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:08:23.677267000+01:00 INFO  | 02:08:23 690.587 Tell client new packets 46
+2026-11-25T03:08:23.777507000+01:00 DEBUG | 02:08:23 690.687 [ServerAPI] phone downloaded packet (id=0xe392c65c fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:08:27.687060000+01:00 DEBUG | 02:08:27 694.596 [TransparentRadio] Packet RX: 283ms
+2026-11-25T03:08:27.688085000+01:00 DEBUG | 02:08:27 694.596 [TransparentRadio] Lora RX (id=0x22fa1595 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=31 encrypted len=98 rxSNR=9.25 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:08:27.787183000+01:00 DEBUG | 02:08:27 694.697 [Router] Use channel 0 (hash 0x1f)
+2026-11-25T03:08:27.787343000+01:00 DEBUG | 02:08:27 694.697 [Router] Expand short PSK #1
+2026-11-25T03:08:27.787371000+01:00 DEBUG | 02:08:27 694.697 [Router] Use AES128 key
+2026-11-25T03:08:27.787393000+01:00 DEBUG | 02:08:27 694.697 [Router] decoded message (id=0x22fa1595 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=4 rxSNR=9.25 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:08:27.787413000+01:00 DEBUG | 02:08:27 694.697 [Router] handleReceived(REMOTE) (id=0x22fa1595 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=4 rxSNR=9.25 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:08:27.787433000+01:00 INFO  | 02:08:27 694.697 [Router] Received nodeinfo from=G2_NODE, id=0x22fa1595, portnum=4, payloadlen=76
+2026-11-25T03:08:27.787456000+01:00 DEBUG | 02:08:27 694.697 [Router] Incoming Pubkey:  <G2 key>
+2026-11-25T03:08:27.787489000+01:00 
+2026-11-25T03:08:27.787516000+01:00 INFO  | 02:08:27 694.697 [Router] Update Node Pubkey
+2026-11-25T03:08:27.787541000+01:00 DEBUG | 02:08:27 694.697 [Router] Saved Pubkey:  <G2 key>
+2026-11-25T03:08:27.787563000+01:00 
+2026-11-25T03:08:27.787582000+01:00 DEBUG | 02:08:27 694.697 [Router] Update changed=1 user <G2 owner>/<G2 short>, id=G2_NODE, channel=0
+2026-11-25T03:08:27.787605000+01:00 DEBUG | 02:08:27 694.697 [Router] Node status update: 0 online, 2 total
+2026-11-25T03:08:27.787623000+01:00 DEBUG | 02:08:27 694.697 [Router] Save to disk 16
+2026-11-25T03:08:27.787644000+01:00 DEBUG | 02:08:27 694.697 [Router] Opening /prefs/nodes.proto, fullAtomic=0
+2026-11-25T03:08:27.787684000+01:00 INFO  | 02:08:27 694.697 [Router] Save /prefs/nodes.proto
+2026-11-25T03:08:27.787760000+01:00 DEBUG | 02:08:27 694.697 [Router] Routing sniffing (id=0x22fa1595 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=4 rxSNR=9.25 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:08:27.787784000+01:00 DEBUG | 02:08:27 694.697 [Router] No rebroadcast: Role = CLIENT_MUTE or Rebroadcast Mode = NONE
+2026-11-25T03:08:27.787806000+01:00 DEBUG | 02:08:27 694.697 [Router] Delivering rx packet (id=0x22fa1595 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=4 rxSNR=9.25 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:08:27.787830000+01:00 INFO  | 02:08:27 694.697 [Router] Sort took 0 ms
+2026-11-25T03:08:27.787855000+01:00 DEBUG | 02:08:27 694.697 [Router] Forwarding to phone (id=0x22fa1595 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=4 rxSNR=9.25 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:08:27.887916000+01:00 INFO  | 02:08:27 694.797 Tell client new packets 47
+2026-11-25T03:08:27.988085000+01:00 DEBUG | 02:08:27 694.897 [ServerAPI] phone downloaded packet (id=0x22fa1595 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=4 rxSNR=9.25 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:08:27.988180000+01:00 INFO  | 02:08:27 694.898 [ServerAPI] Lost phone connection
+2026-11-25T03:08:27.988204000+01:00 DEBUG | 02:08:27 694.898 [ServerAPI] PhoneAPI::close()
+2026-11-25T03:08:28.088298000+01:00 DEBUG | 02:08:27 694.998 [ApiServer] PhoneAPI::close()
+2026-11-25T03:08:44.115524000+01:00 INFO  | 02:08:44 711.024 [ApiServer] Incoming API connection
+2026-11-25T03:08:44.116358000+01:00 INFO  | 02:08:44 711.025 [ApiServer] Incoming wifi connection
+2026-11-25T03:08:44.215493000+01:00 INFO  | 02:08:44 711.125 [ServerAPI] Client wants config, nonce=3200429074
+2026-11-25T03:08:44.215840000+01:00 DEBUG | 02:08:44 711.125 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:08:44.215957000+01:00 INFO  | 02:08:44 711.125 [ServerAPI] Start API client config millis=711125
+2026-11-25T03:08:44.216069000+01:00 DEBUG | 02:08:44 711.125 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:08:44.216190000+01:00 INFO  | 02:08:44 711.125 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:08:44.216448000+01:00 DEBUG | 02:08:44 711.125 [ServerAPI] Send My NodeInfo
+2026-11-25T03:08:44.216605000+01:00 DEBUG | 02:08:44 711.125 [ServerAPI] Send device metadata
+2026-11-25T03:08:44.216689000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send region preset map
+2026-11-25T03:08:44.216788000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send channels 8
+2026-11-25T03:08:44.216912000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: device
+2026-11-25T03:08:44.217107000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: position
+2026-11-25T03:08:44.217210000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: power
+2026-11-25T03:08:44.217290000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: network
+2026-11-25T03:08:44.217399000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: display
+2026-11-25T03:08:44.217483000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: lora
+2026-11-25T03:08:44.217587000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: bluetooth
+2026-11-25T03:08:44.217689000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: security
+2026-11-25T03:08:44.217759000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send config: sessionkey
+2026-11-25T03:08:44.217829000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: mqtt
+2026-11-25T03:08:44.217908000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: serial
+2026-11-25T03:08:44.217993000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: ext notification
+2026-11-25T03:08:44.218071000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: store forward
+2026-11-25T03:08:44.218130000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: range test
+2026-11-25T03:08:44.218223000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: telemetry
+2026-11-25T03:08:44.218297000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: canned message
+2026-11-25T03:08:44.218377000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: audio
+2026-11-25T03:08:44.218458000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:08:44.218533000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:08:44.218614000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:08:44.218682000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:08:44.218758000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:08:44.218841000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: status message
+2026-11-25T03:08:44.218910000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: traffic management
+2026-11-25T03:08:44.218985000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: tak
+2026-11-25T03:08:44.219073000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:08:44.219154000+01:00 INFO  | 02:08:44 711.126 [ServerAPI] Start sending nodeinfos millis=711126
+2026-11-25T03:08:44.219230000+01:00 INFO  | 02:08:44 711.126 [ServerAPI] Start sending nodeinfos millis=711126
+2026-11-25T03:08:44.219294000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Done sending 2 of 2 nodeinfos millis=711126
+2026-11-25T03:08:44.219370000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:08:44.219439000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:08:44.219515000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:08:44.219578000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:08:44.219649000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:08:44.219712000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:08:44.219774000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:08:44.219850000+01:00 INFO  | 02:08:44 711.126 [ServerAPI] Config Send Complete millis=711126
+2026-11-25T03:08:44.219919000+01:00 INFO  | 02:08:44 711.126 [ServerAPI] Begin position replay: 0 entries millis=711126
+2026-11-25T03:08:44.220001000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Replay drain: positions done (count=0) millis=711126
+2026-11-25T03:08:44.220071000+01:00 INFO  | 02:08:44 711.126 [ServerAPI] Begin telemetry replay: 0 entries millis=711126
+2026-11-25T03:08:44.220160000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Replay drain: telemetry done (count=0) millis=711126
+2026-11-25T03:08:44.220232000+01:00 INFO  | 02:08:44 711.126 [ServerAPI] Begin environment replay: 0 entries millis=711126
+2026-11-25T03:08:44.220308000+01:00 DEBUG | 02:08:44 711.126 [ServerAPI] Replay drain: environment done (count=0) millis=711126
+2026-11-25T03:08:44.220372000+01:00 INFO  | 02:08:44 711.126 [ServerAPI] Begin status replay: 0 entries millis=711126
+2026-11-25T03:08:44.220445000+01:00 INFO  | 02:08:44 711.126 [ServerAPI] Replay drain complete (status count=0) millis=711126
+2026-11-25T03:08:44.316982000+01:00 INFO  | 02:08:44 711.226 Tell client new packets 48
+2026-11-25T03:08:44.317085000+01:00 DEBUG | 02:08:44 711.226 [ServerAPI] PACKET FROM PHONE (id=0x170d012e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T03:08:44.317119000+01:00 DEBUG | 02:08:44 711.226 [ServerAPI] handleReceived(USER) (id=0x170d012e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T03:08:44.317141000+01:00 INFO  | 02:08:44 711.226 [ServerAPI] Received text msg from=0x00000000, id=0x170d012e, msg=t9 mf 00
+2026-11-25T03:08:44.317171000+01:00 DEBUG | 02:08:44 711.226 [ServerAPI] Routing sniffing (id=0x170d012e fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=1 priority=70)
+2026-11-25T03:08:44.317187000+01:00 DEBUG | 02:08:44 711.227 [ServerAPI] Expand short PSK #1
+2026-11-25T03:08:44.317206000+01:00 DEBUG | 02:08:44 711.227 [ServerAPI] Use AES128 key
+2026-11-25T03:08:44.417627000+01:00 INFO  | 02:08:44 711.327 Tell client new packets 49
+2026-11-25T03:08:44.417869000+01:00 DEBUG | 02:08:44 711.327 [TransparentRadio] Packet TX: 129ms
+2026-11-25T03:08:44.417974000+01:00 DEBUG | 02:08:44 711.327 [TransparentRadio] Sent via transparent radio (id=0x170d012e fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=31 encrypted len=30 hopStart=3 relay=0x11 priority=70)
+2026-11-25T03:08:47.121601000+01:00 DEBUG | 02:08:47 714.031 [TransparentRadio] Packet RX: 129ms
+2026-11-25T03:08:47.122179000+01:00 DEBUG | 02:08:47 714.031 [TransparentRadio] Lora RX (id=0x170d012e fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=31 encrypted len=30 rxSNR=8.25 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T03:08:47.221701000+01:00 DEBUG | 02:08:47 714.131 [Router] Use channel 0 (hash 0x1f)
+2026-11-25T03:08:47.221815000+01:00 DEBUG | 02:08:47 714.131 [Router] Expand short PSK #1
+2026-11-25T03:08:47.221845000+01:00 DEBUG | 02:08:47 714.131 [Router] Use AES128 key
+2026-11-25T03:08:47.221874000+01:00 DEBUG | 02:08:47 714.131 [Router] decoded message (id=0x170d012e fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0 Portnum=1 rxSNR=8.25 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T03:08:47.221892000+01:00 DEBUG | 02:08:47 714.131 [Router] Rx someone rebroadcasting for us (id=0x170d012e fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=31 encrypted len=30 rxSNR=8.25 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T03:08:47.221914000+01:00 DEBUG | 02:08:47 714.131 [Router] Didn't find pending packet
+2026-11-25T03:08:47.221933000+01:00 DEBUG | 02:08:47 714.131 [Router] Ignore dupe incoming msg (id=0x170d012e fr=0xd1b6f711 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=31 encrypted len=30 rxSNR=8.25 rxRSSI=-53 hopStart=3 relay=0xd8)
+2026-11-25T03:08:47.221958000+01:00 DEBUG | 02:08:47 714.131 [Router] Incoming msg filtered from 0xd1b6f711
+2026-11-25T03:09:10.347196000+01:00 INFO  | 02:09:10 737.257 [ApiServer] Force close previous TCP connection
+2026-11-25T03:09:10.347510000+01:00 DEBUG | 02:09:10 737.257 [ApiServer] PhoneAPI::close()
+2026-11-25T03:09:10.347534000+01:00 INFO  | 02:09:10 737.257 [ApiServer] Incoming API connection
+2026-11-25T03:09:10.347552000+01:00 INFO  | 02:09:10 737.257 [ApiServer] Incoming wifi connection
+2026-11-25T03:09:10.447283000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Client wants config, nonce=4275788018
+2026-11-25T03:09:10.447402000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:09:10.447430000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Start API client config millis=737357
+2026-11-25T03:09:10.447450000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:09:10.447469000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:09:10.447488000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send My NodeInfo
+2026-11-25T03:09:10.447506000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send device metadata
+2026-11-25T03:09:10.447527000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send region preset map
+2026-11-25T03:09:10.447549000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send channels 8
+2026-11-25T03:09:10.447571000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: device
+2026-11-25T03:09:10.447589000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: position
+2026-11-25T03:09:10.447607000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: power
+2026-11-25T03:09:10.447630000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: network
+2026-11-25T03:09:10.447651000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: display
+2026-11-25T03:09:10.447675000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: lora
+2026-11-25T03:09:10.447696000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: bluetooth
+2026-11-25T03:09:10.447716000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: security
+2026-11-25T03:09:10.447738000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send config: sessionkey
+2026-11-25T03:09:10.447767000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: mqtt
+2026-11-25T03:09:10.447788000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: serial
+2026-11-25T03:09:10.447811000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: ext notification
+2026-11-25T03:09:10.447837000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: store forward
+2026-11-25T03:09:10.447858000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: range test
+2026-11-25T03:09:10.447876000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: telemetry
+2026-11-25T03:09:10.447899000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: canned message
+2026-11-25T03:09:10.447917000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: audio
+2026-11-25T03:09:10.447936000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:09:10.447955000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:09:10.447973000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:09:10.447990000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:09:10.448014000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:09:10.448031000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: status message
+2026-11-25T03:09:10.448051000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: traffic management
+2026-11-25T03:09:10.448068000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: tak
+2026-11-25T03:09:10.448087000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:09:10.448111000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Start sending nodeinfos millis=737357
+2026-11-25T03:09:10.448132000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Start sending nodeinfos millis=737357
+2026-11-25T03:09:10.448151000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Done sending 2 of 2 nodeinfos millis=737357
+2026-11-25T03:09:10.448175000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:09:10.448195000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:09:10.448210000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:09:10.448228000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:09:10.448244000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:09:10.448264000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:09:10.448280000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:09:10.448299000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Config Send Complete millis=737357
+2026-11-25T03:09:10.448320000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Begin position replay: 0 entries millis=737357
+2026-11-25T03:09:10.448346000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Replay drain: positions done (count=0) millis=737357
+2026-11-25T03:09:10.448369000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Begin telemetry replay: 0 entries millis=737357
+2026-11-25T03:09:10.448390000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Replay drain: telemetry done (count=0) millis=737357
+2026-11-25T03:09:10.448410000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Begin environment replay: 0 entries millis=737357
+2026-11-25T03:09:10.448429000+01:00 DEBUG | 02:09:10 737.357 [ServerAPI] Replay drain: environment done (count=0) millis=737357
+2026-11-25T03:09:10.448446000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Begin status replay: 0 entries millis=737357
+2026-11-25T03:09:10.448463000+01:00 INFO  | 02:09:10 737.357 [ServerAPI] Replay drain complete (status count=0) millis=737357
+2026-11-25T03:09:10.548045000+01:00 INFO  | 02:09:10 737.457 Tell client new packets 50
+2026-11-25T03:09:22.262499000+01:00 DEBUG | 02:09:22 749.172 [TransparentRadio] Packet RX: 117ms
+2026-11-25T03:09:22.262845000+01:00 DEBUG | 02:09:22 749.172 [TransparentRadio] Lora RX (id=0x0cdfdfcd fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=31 encrypted len=25 rxSNR=9.75 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:09:22.362736000+01:00 DEBUG | 02:09:22 749.272 [Router] Use channel 0 (hash 0x1f)
+2026-11-25T03:09:22.362853000+01:00 DEBUG | 02:09:22 749.272 [Router] Expand short PSK #1
+2026-11-25T03:09:22.362888000+01:00 DEBUG | 02:09:22 749.272 [Router] Use AES128 key
+2026-11-25T03:09:22.362932000+01:00 DEBUG | 02:09:22 749.272 [Router] decoded message (id=0x0cdfdfcd fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=9.75 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:09:22.362969000+01:00 DEBUG | 02:09:22 749.272 [Router] handleReceived(REMOTE) (id=0x0cdfdfcd fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=9.75 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:09:22.363009000+01:00 INFO  | 02:09:22 749.272 [Router] Received text msg from=G2_NODE, id=0x0cdfdfcd, msg=t9g
+2026-11-25T03:09:22.363039000+01:00 INFO  | 02:09:22 749.272 [Router] Toggling nagCycleCutoff to 749272
+2026-11-25T03:09:22.363069000+01:00 INFO  | 02:09:22 749.272 [Router] externalNotificationModule - Generic alert
+2026-11-25T03:09:22.363103000+01:00 DEBUG | 02:09:22 749.272 [Router] Routing sniffing (id=0x0cdfdfcd fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=9.75 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:09:22.363132000+01:00 DEBUG | 02:09:22 749.272 [Router] No rebroadcast: Role = CLIENT_MUTE or Rebroadcast Mode = NONE
+2026-11-25T03:09:22.363173000+01:00 DEBUG | 02:09:22 749.272 [Router] Delivering rx packet (id=0x0cdfdfcd fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=9.75 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:09:22.363206000+01:00 INFO  | 02:09:22 749.272 [Router] Sort took 0 ms
+2026-11-25T03:09:22.363244000+01:00 DEBUG | 02:09:22 749.272 [Router] Forwarding to phone (id=0x0cdfdfcd fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=9.75 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:09:22.363275000+01:00 INFO  | 02:09:22 749.272 [ExternalNotification] Turning off external notification: 
+2026-11-25T03:09:22.363306000+01:00 INFO  | 02:09:22 749.272 [ExternalNotification] Stop RTTTL playback
+2026-11-25T03:09:22.363338000+01:00 INFO  | 02:09:22 749.272 [ExternalNotification] Turning off setExternalStates
+2026-11-25T03:09:22.463056000+01:00 INFO  | 02:09:22 749.372 Tell client new packets 51
+2026-11-25T03:09:22.463197000+01:00 DEBUG | 02:09:22 749.372 [ServerAPI] phone downloaded packet (id=0x0cdfdfcd fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=9.75 rxRSSI=-51 hopStart=3 relay=0xd8)
+2026-11-25T03:09:23.664985000+01:00 INFO  | 02:09:23 750.574 [DeviceTelemetry] Send: air_util_tx=0.179139, channel_utilization=0.625000, battery_level=101, voltage=0.000000, uptime=750
+2026-11-25T03:09:23.670617000+01:00 DEBUG | 02:09:23 750.574 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:09:23.670664000+01:00 INFO  | 02:09:23 750.574 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:09:23.671390000+01:00 DEBUG | 02:09:23 750.574 [ServerAPI] phone downloaded packet (id=0xad01ce5d fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)
+2026-11-25T03:09:23.765294000+01:00 INFO  | 02:09:23 750.675 Tell client new packets 52
+2026-11-25T03:09:37.288503000+01:00 DEBUG | 02:09:37 764.198 [TransparentRadio] Packet RX: 174ms
+2026-11-25T03:09:37.288790000+01:00 DEBUG | 02:09:37 764.198 [TransparentRadio] Lora RX (id=0xd711f3b5 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=31 encrypted len=50 rxSNR=7.5 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:09:37.388658000+01:00 DEBUG | 02:09:37 764.298 [Router] Use channel 0 (hash 0x1f)
+2026-11-25T03:09:37.388768000+01:00 DEBUG | 02:09:37 764.298 [Router] Expand short PSK #1
+2026-11-25T03:09:37.388790000+01:00 DEBUG | 02:09:37 764.298 [Router] Use AES128 key
+2026-11-25T03:09:37.388815000+01:00 DEBUG | 02:09:37 764.298 [Router] decoded message (id=0xd711f3b5 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:09:37.388841000+01:00 DEBUG | 02:09:37 764.298 [Router] handleReceived(REMOTE) (id=0xd711f3b5 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:09:37.388866000+01:00 INFO  | 02:09:37 764.298 [Router] Received text msg from=G2_NODE, id=0xd711f3b5, msg=w3 live g2 t9 long text 0208
+2026-11-25T03:09:37.388884000+01:00 INFO  | 02:09:37 764.298 [Router] Toggling nagCycleCutoff to 764298
+2026-11-25T03:09:37.388901000+01:00 INFO  | 02:09:37 764.298 [Router] externalNotificationModule - Generic alert
+2026-11-25T03:09:37.388919000+01:00 DEBUG | 02:09:37 764.298 [Router] Routing sniffing (id=0xd711f3b5 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:09:37.388937000+01:00 DEBUG | 02:09:37 764.298 [Router] No rebroadcast: Role = CLIENT_MUTE or Rebroadcast Mode = NONE
+2026-11-25T03:09:37.388952000+01:00 DEBUG | 02:09:37 764.298 [Router] Delivering rx packet (id=0xd711f3b5 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:09:37.388968000+01:00 INFO  | 02:09:37 764.298 [Router] Sort took 0 ms
+2026-11-25T03:09:37.388984000+01:00 DEBUG | 02:09:37 764.298 [Router] Forwarding to phone (id=0xd711f3b5 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:09:37.388999000+01:00 INFO  | 02:09:37 764.298 [ExternalNotification] Turning off external notification: 
+2026-11-25T03:09:37.389015000+01:00 INFO  | 02:09:37 764.298 [ExternalNotification] Stop RTTTL playback
+2026-11-25T03:09:37.389030000+01:00 INFO  | 02:09:37 764.298 [ExternalNotification] Turning off setExternalStates
+2026-11-25T03:09:37.488899000+01:00 INFO  | 02:09:37 764.398 Tell client new packets 53
+2026-11-25T03:09:37.488986000+01:00 DEBUG | 02:09:37 764.398 [ServerAPI] phone downloaded packet (id=0xd711f3b5 fr=G2_NODE to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0 Portnum=1 rxSNR=7.5 rxRSSI=-52 hopStart=3 relay=0xd8)
+2026-11-25T03:10:17.739306000+01:00 INFO  | 02:10:17 804.648 [ApiServer] Force close previous TCP connection
+2026-11-25T03:10:17.740395000+01:00 DEBUG | 02:10:17 804.649 [ApiServer] PhoneAPI::close()
+2026-11-25T03:10:17.740514000+01:00 INFO  | 02:10:17 804.649 [ApiServer] Incoming API connection
+2026-11-25T03:10:17.740594000+01:00 INFO  | 02:10:17 804.649 [ApiServer] Incoming wifi connection
+2026-11-25T03:10:17.839564000+01:00 INFO  | 02:10:17 804.749 [ServerAPI] Client wants config, nonce=1300460484
+2026-11-25T03:10:17.840029000+01:00 DEBUG | 02:10:17 804.749 [ServerAPI] Got 6 files in manifest
+2026-11-25T03:10:17.840281000+01:00 INFO  | 02:10:17 804.749 [ServerAPI] Start API client config millis=804749
+2026-11-25T03:10:17.840398000+01:00 DEBUG | 02:10:17 804.749 [ServerAPI] FromRadio=STATE_SEND_MY_INFO
+2026-11-25T03:10:17.840475000+01:00 INFO  | 02:10:17 804.750 [ServerAPI] getFromRadio=STATE_SEND_UIDATA
+2026-11-25T03:10:17.840572000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send My NodeInfo
+2026-11-25T03:10:17.840644000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send device metadata
+2026-11-25T03:10:17.840723000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send region preset map
+2026-11-25T03:10:17.840804000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send channels 8
+2026-11-25T03:10:17.840887000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: device
+2026-11-25T03:10:17.840964000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: position
+2026-11-25T03:10:17.841045000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: power
+2026-11-25T03:10:17.841115000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: network
+2026-11-25T03:10:17.841195000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: display
+2026-11-25T03:10:17.841277000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: lora
+2026-11-25T03:10:17.841351000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: bluetooth
+2026-11-25T03:10:17.841432000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: security
+2026-11-25T03:10:17.841513000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send config: sessionkey
+2026-11-25T03:10:17.841588000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: mqtt
+2026-11-25T03:10:17.841656000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: serial
+2026-11-25T03:10:17.841732000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: ext notification
+2026-11-25T03:10:17.841791000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: store forward
+2026-11-25T03:10:17.841877000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: range test
+2026-11-25T03:10:17.841952000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: telemetry
+2026-11-25T03:10:17.842019000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: canned message
+2026-11-25T03:10:17.842105000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: audio
+2026-11-25T03:10:17.842191000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: remote hardware
+2026-11-25T03:10:17.842285000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: neighbor info
+2026-11-25T03:10:17.842353000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: ambient lighting
+2026-11-25T03:10:17.842421000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: detection sensor
+2026-11-25T03:10:17.842502000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: paxcounter
+2026-11-25T03:10:17.842578000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: status message
+2026-11-25T03:10:17.842652000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: traffic management
+2026-11-25T03:10:17.842732000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: tak
+2026-11-25T03:10:17.842807000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Send module config: mesh beacon
+2026-11-25T03:10:17.842892000+01:00 INFO  | 02:10:17 804.750 [ServerAPI] Start sending nodeinfos millis=804750
+2026-11-25T03:10:17.842971000+01:00 INFO  | 02:10:17 804.750 [ServerAPI] Start sending nodeinfos millis=804750
+2026-11-25T03:10:17.843039000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] Done sending 2 of 2 nodeinfos millis=804750
+2026-11-25T03:10:17.843120000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:10:17.843228000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:10:17.843291000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:10:17.843353000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:10:17.843416000+01:00 DEBUG | 02:10:17 804.750 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:10:17.843478000+01:00 DEBUG | 02:10:17 804.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:10:17.843551000+01:00 DEBUG | 02:10:17 804.751 [ServerAPI] FromRadio=STATE_SEND_FILEMANIFEST
+2026-11-25T03:10:17.843626000+01:00 INFO  | 02:10:17 804.751 [ServerAPI] Config Send Complete millis=804751
+2026-11-25T03:10:17.843694000+01:00 INFO  | 02:10:17 804.751 [ServerAPI] Begin position replay: 0 entries millis=804751
+2026-11-25T03:10:17.843763000+01:00 DEBUG | 02:10:17 804.751 [ServerAPI] Replay drain: positions done (count=0) millis=804751
+2026-11-25T03:10:17.843832000+01:00 INFO  | 02:10:17 804.751 [ServerAPI] Begin telemetry replay: 0 entries millis=804751
+2026-11-25T03:10:17.843901000+01:00 DEBUG | 02:10:17 804.751 [ServerAPI] Replay drain: telemetry done (count=0) millis=804751
+2026-11-25T03:10:17.843978000+01:00 INFO  | 02:10:17 804.751 [ServerAPI] Begin environment replay: 0 entries millis=804751
+2026-11-25T03:10:17.844057000+01:00 DEBUG | 02:10:17 804.751 [ServerAPI] Replay drain: environment done (count=0) millis=804751
+2026-11-25T03:10:17.844119000+01:00 INFO  | 02:10:17 804.751 [ServerAPI] Begin status replay: 0 entries millis=804751
+2026-11-25T03:10:17.844199000+01:00 INFO  | 02:10:17 804.751 [ServerAPI] Replay drain complete (status count=0) millis=804751
+2026-11-25T03:10:17.941558000+01:00 INFO  | 02:10:17 804.851 Tell client new packets 54
+2026-11-25T03:10:17.941807000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] PACKET FROM PHONE (id=0x99dc4b44 fr=0x00000000 to=0xd1b6f711, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T03:10:17.941917000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] Enqueued local (id=0x99dc4b44 fr=0x00000000 to=0xd1b6f711, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T03:10:17.941995000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] handleReceived(USER) (id=0x99dc4b44 fr=0x00000000 to=0xd1b6f711, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T03:10:17.942070000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] Module 'TrafficManagement' can't respond on portnum=6
+2026-11-25T03:10:17.942181000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] Received Admin from=0x00000000, id=0x99dc4b44, portnum=6, payloadlen=27
+2026-11-25T03:10:17.942273000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] Handle admin payload 34
+2026-11-25T03:10:17.942342000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] Client set config
+2026-11-25T03:10:17.942411000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] LoRa config, region is not LORA_24, applying directly
+2026-11-25T03:10:17.942484000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] Set config: LoRa
+2026-11-25T03:10:17.942561000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] Save changes to disk
+2026-11-25T03:10:17.942640000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] Expand short PSK #1
+2026-11-25T03:10:17.942716000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] Wanted region 3, using EU_868
+2026-11-25T03:10:17.942797000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] Radio freq=869.525, config.lora.frequency_offset=0.000
+2026-11-25T03:10:17.942890000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] Set radio: region=EU_868, name=LongFast, config=0, ch=0, power=10
+2026-11-25T03:10:17.942972000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] newRegion->freqStart -> newRegion->freqEnd: 869.400024 -> 869.650024 (0.250000 MHz)
+2026-11-25T03:10:17.943046000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] numFreqSlots: 1 x 250.000kHz
+2026-11-25T03:10:17.943134000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] channel_num: 1
+2026-11-25T03:10:17.943228000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] frequency: 869.525024
+2026-11-25T03:10:17.943297000+01:00 INFO  | 02:10:17 804.851 [ServerAPI] Slot time: 44 msec, preamble time: 131 msec
+2026-11-25T03:10:17.943361000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] Save to disk 1
+2026-11-25T03:10:17.943435000+01:00 DEBUG | 02:10:17 804.851 [ServerAPI] Opening /prefs/config.proto, fullAtomic=1
+2026-11-25T03:10:17.943509000+01:00 INFO  | 02:10:17 804.852 [ServerAPI] Save /prefs/config.proto
+2026-11-25T03:10:17.943578000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] Attached ACK proof for 0x99dc4b44 to 0xd1b6f711
+2026-11-25T03:10:17.943656000+01:00 INFO  | 02:10:17 804.852 [ServerAPI] Asked module 'Admin' to send a response
+2026-11-25T03:10:17.943731000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] Routing sniffing (id=0x99dc4b44 fr=0x00000000 to=0xd1b6f711, transport = 0, WantAck=1, HopLim=3 Ch=0 Portnum=6 WANTRESP PKI priority=70)
+2026-11-25T03:10:17.943795000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] Another module replied to this message, no need for 2nd ack
+2026-11-25T03:10:17.943864000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] Send response (id=0x06f0f260 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x99dc4b44 priority=120)
+2026-11-25T03:10:17.943946000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] Ignore update from self
+2026-11-25T03:10:17.944014000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] Enqueued local (id=0x06f0f260 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x99dc4b44 priority=120)
+2026-11-25T03:10:17.944090000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] handleReceived(LOCAL) (id=0x06f0f260 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x99dc4b44 priority=120)
+2026-11-25T03:10:17.944173000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] No modules interested in portnum=5, src=LOCAL
+2026-11-25T03:10:17.944267000+01:00 DEBUG | 02:10:17 804.852 [ServerAPI] phone downloaded packet (id=0x06f0f260 fr=0xd1b6f711 to=0xd1b6f711, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=5 PKI requestId=0x99dc4b44 priority=120)
+2026-11-25T03:10:18.043166000+01:00 INFO  | 02:10:17 804.952 Tell client new packets 57
+2026-11-25T03:10:18.043418000+01:00 INFO  | 02:10:17 804.952 [TransparentRadio] Transparent radio: 127.0.0.1:24403 ready
+2026-11-25T03:10:23.753493000+01:00 INFO  | 02:10:23 810.663 [DeviceTelemetry] Send: air_util_tx=0.179139, channel_utilization=0.290000, battery_level=101, voltage=0.000000, uptime=810
+2026-11-25T03:10:23.754551000+01:00 DEBUG | 02:10:23 810.663 [DeviceTelemetry] Node status update: 0 online, 2 total
+2026-11-25T03:10:23.754709000+01:00 INFO  | 02:10:23 810.663 [DeviceTelemetry] Send packet to phone
+2026-11-25T03:10:23.854073000+01:00 INFO  | 02:10:23 810.763 Tell client new packets 58
+2026-11-25T03:10:23.854272000+01:00 DEBUG | 02:10:23 810.763 [ServerAPI] phone downloaded packet (id=0x38667661 fr=0xd1b6f711 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0 Portnum=67 priority=10)

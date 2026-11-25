@@ -1,0 +1,30 @@
+2026-11-25T01:57:24.561Z TX len=104 rssi=- snr=- from=0xd1b6f711
+2026-11-25T01:57:54.917Z TX len=35 rssi=- snr=- from=0xd1b6f711
+2026-11-25T01:57:57.092Z RX len=35 rssi=-53.00 snr=3.50 from=0xd1b6f711
+2026-11-25T01:58:00.021Z TX len=35 rssi=- snr=- from=0xd1b6f711
+2026-11-25T01:58:05.918Z RX len=35 rssi=-52.00 snr=3.00 from=0xd1b6f711
+2026-11-25T02:01:19.478Z RX len=25 rssi=-54.00 snr=3.00 from=G2_NODE
+2026-11-25T02:04:51.765Z TX len=33 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:04:53.168Z TX len=33 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:04:54.567Z TX len=33 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:04:55.518Z TX len=33 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:04:56.465Z TX len=33 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:04:57.954Z TX len=33 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:04:58.992Z TX len=33 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:04:59.947Z TX len=33 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:05:02.557Z RX len=33 rssi=-53.00 snr=3.25 from=0xd1b6f711
+2026-11-25T02:05:05.270Z RX len=33 rssi=-54.00 snr=3.75 from=0xd1b6f711
+2026-11-25T02:05:24.261Z RX len=33 rssi=-52.00 snr=4.25 from=0xd1b6f711
+2026-11-25T02:06:51.376Z TX len=37 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:08:27.633Z RX len=98 rssi=-51.00 snr=9.25 from=G2_NODE
+2026-11-25T02:08:44.846Z TX len=30 rssi=- snr=- from=0xd1b6f711
+2026-11-25T02:08:47.086Z RX len=30 rssi=-53.00 snr=8.25 from=0xd1b6f711
+2026-11-25T02:09:22.228Z RX len=25 rssi=-51.00 snr=9.75 from=G2_NODE
+2026-11-25T02:09:37.273Z RX len=50 rssi=-52.00 snr=7.50 from=G2_NODE
+2026-11-25T01:58:41.321Z RXDROP (CRC -7, len/rssi/snr not logged by the daemon)
+2026-11-25T01:59:39.787Z RXDROP (CRC -7, len/rssi/snr not logged by the daemon)
+2026-11-25T02:03:10.599Z RXDROP (CRC -7, len/rssi/snr not logged by the daemon)
+2026-11-25T02:03:17.306Z RXDROP (CRC -7, len/rssi/snr not logged by the daemon)
+2026-11-25T02:03:24.738Z RXDROP (CRC -7, len/rssi/snr not logged by the daemon)
+2026-11-25T02:06:55.220Z RXDROP (CRC -7, len/rssi/snr not logged by the daemon)
+T5: daemon TX frames 13; from != mtd node 0xd1b6f711: 0; from == 0x4c484d54 (bridge): 0

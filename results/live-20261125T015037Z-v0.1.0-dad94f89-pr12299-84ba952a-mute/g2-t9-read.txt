@@ -1,0 +1,5 @@
+Connected to radio
+lora.modem_preset: 4
+lora.tx_power: 10
+lora.region: 3
+Completed getting preferences

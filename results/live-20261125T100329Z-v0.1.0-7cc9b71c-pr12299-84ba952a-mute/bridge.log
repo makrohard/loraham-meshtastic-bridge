@@ -1,0 +1,103 @@
+2026-11-25 11:04:17,480 INFO __main__: 0.1.0 listening on 127.0.0.1:24403
+2026-11-25 11:04:17,481 INFO loraham_mt.daemon: daemon radio READY, chip family SX1262
+2026-11-25 11:04:18,804 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0x00000000
+2026-11-25 11:07:56,134 WARNING loraham_mt.node: a new client: closing the previous link
+2026-11-25 11:07:56,134 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0x00000000
+2026-11-25 11:08:11,037 INFO loraham_mt.node: applied and read back: SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10
+2026-11-25 11:08:11,037 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x00000000
+2026-11-25 11:08:26,104 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0x62efe87a
+2026-11-25 11:08:27,654 INFO loraham_mt.node: TX 0x62efe87a from 0xa70ee390 to 0xffffffff 104 B: TX_RESULT OK
+2026-11-25 11:08:27,654 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x62efe87a
+2026-11-25 11:08:32,346 INFO loraham_mt.node: RX 0x62efe87a from 0xa70ee390 to 0xffffffff 104 B rssi -46.0 snr 6.0
+2026-11-25 11:08:40,727 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0x22d13452
+2026-11-25 11:08:41,784 INFO loraham_mt.node: TX 0x22d13452 from 0xa70ee390 to 0xffffffff 36 B: TX_RESULT OK
+2026-11-25 11:08:41,784 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x22d13452
+2026-11-25 11:08:44,967 INFO loraham_mt.node: RX 0x22d13452 from 0xa70ee390 to 0xffffffff 36 B rssi -46.0 snr 6.0
+2026-11-25 11:08:46,033 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0x50e36053
+2026-11-25 11:08:47,090 INFO loraham_mt.node: TX 0x50e36053 from 0xa70ee390 to 0xffffffff 36 B: TX_RESULT OK
+2026-11-25 11:08:47,090 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x50e36053
+2026-11-25 11:08:51,079 INFO loraham_mt.node: RX 0x50e36053 from 0xa70ee390 to 0xffffffff 36 B rssi -47.0 snr 6.25
+2026-11-25 11:09:46,387 INFO loraham_mt.node: RX 0x843299e7 from G2_NODE to 0xffffffff 43 B rssi -46.0 snr 6.75
+2026-11-25 11:10:04,447 INFO loraham_mt.node: RX 0x402dd4bb from G2_NODE to 0xffffffff 70 B rssi -47.0 snr 6.25
+2026-11-25 11:10:24,779 INFO loraham_mt.node: RX 0x7e0ff3c2 from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:10:44,347 INFO loraham_mt.node: RX 0x19072154 from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:11:04,851 INFO loraham_mt.node: RX 0x92ae5dca from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:11:25,454 INFO loraham_mt.node: RX 0xe851839f from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:11:46,048 INFO loraham_mt.node: RX 0xa9687cc7 from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.5
+2026-11-25 11:12:06,120 INFO loraham_mt.node: RX 0xe943403e from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:12:28,867 INFO loraham_mt.node: RX 0x2ef490a6 from G2_NODE to 0xffffffff 70 B rssi -46.0 snr 6.25
+2026-11-25 11:12:49,299 INFO loraham_mt.node: RX 0x6552693a from G2_NODE to 0xffffffff 70 B rssi -47.0 snr 6.25
+2026-11-25 11:13:09,945 INFO loraham_mt.node: RX 0xd011d0d3 from G2_NODE to 0xffffffff 71 B rssi -46.0 snr 6.0
+2026-11-25 11:17:05,382 INFO loraham_mt.node: RX 0x0c8008a9 from G2_NODE to 0xa70ee390 88 B rssi -46.0 snr 6.0
+2026-11-25 11:17:53,547 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0xb5549c8d
+2026-11-25 11:17:54,735 INFO loraham_mt.node: TX 0xb5549c8d from 0xa70ee390 to G2_NODE 50 B: TX_RESULT OK
+2026-11-25 11:17:54,735 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0xb5549c8d
+2026-11-25 11:17:55,746 INFO loraham_mt.node: RX 0x067d6e17 from G2_NODE to 0xa70ee390 29 B rssi -46.0 snr 6.0
+2026-11-25 11:17:56,151 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0x0a347c85
+2026-11-25 11:17:57,248 INFO loraham_mt.node: TX 0x0a347c85 from 0xa70ee390 to G2_NODE 39 B: TX_RESULT OK
+2026-11-25 11:17:57,248 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x0a347c85
+2026-11-25 11:20:10,926 INFO loraham_mt.node: RX 0x29174ca3 from G2_NODE to 0xa70ee390 49 B rssi -46.0 snr 6.25
+2026-11-25 11:20:11,419 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0xcc4e1488
+2026-11-25 11:20:12,717 INFO loraham_mt.node: TX 0xcc4e1488 from 0xa70ee390 to G2_NODE 39 B: TX_RESULT OK
+2026-11-25 11:20:12,718 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0xcc4e1488
+2026-11-25 11:20:13,497 INFO loraham_mt.node: RX 0xd3d28e1b from G2_NODE to 0xa70ee390 29 B rssi -47.0 snr 6.25
+2026-11-25 11:22:13,676 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0x9343b99f
+2026-11-25 11:22:14,378 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0x9056ada0
+2026-11-25 11:22:14,693 INFO loraham_mt.node: TX 0x9343b99f from 0xa70ee390 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 11:22:14,693 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0x9343b99f
+2026-11-25 11:22:15,079 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0xfea375a1
+2026-11-25 11:22:15,780 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0x224a41a2
+2026-11-25 11:22:15,810 INFO loraham_mt.node: TX 0x9056ada0 from 0xa70ee390 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 11:22:15,810 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0x9056ada0
+2026-11-25 11:22:16,481 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0xbce0ada3
+2026-11-25 11:22:16,827 INFO loraham_mt.node: TX 0xfea375a1 from 0xa70ee390 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 11:22:16,827 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0xfea375a1
+2026-11-25 11:22:16,982 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0x821915a4
+2026-11-25 11:22:17,583 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0x09c569a5
+2026-11-25 11:22:17,944 INFO loraham_mt.node: TX 0x224a41a2 from 0xa70ee390 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 11:22:17,944 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0x224a41a2
+2026-11-25 11:22:18,384 INFO loraham_mt.node: QueueStatus res=0 free=0/4 id=0x8d1cd1a6
+2026-11-25 11:22:19,061 INFO loraham_mt.node: TX 0xbce0ada3 from 0xa70ee390 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 11:22:19,061 INFO loraham_mt.node: QueueStatus res=0 free=1/4 id=0xbce0ada3
+2026-11-25 11:22:20,178 INFO loraham_mt.node: TX 0x821915a4 from 0xa70ee390 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 11:22:20,178 INFO loraham_mt.node: QueueStatus res=0 free=2/4 id=0x821915a4
+2026-11-25 11:22:21,295 INFO loraham_mt.node: TX 0x09c569a5 from 0xa70ee390 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 11:22:21,296 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0x09c569a5
+2026-11-25 11:22:22,312 INFO loraham_mt.node: TX 0x8d1cd1a6 from 0xa70ee390 to 0xffffffff 33 B: TX_RESULT OK
+2026-11-25 11:22:22,312 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x8d1cd1a6
+2026-11-25 11:22:23,927 INFO loraham_mt.node: RX 0x9343b99f from 0xa70ee390 to 0xffffffff 33 B rssi -46.0 snr 6.0
+2026-11-25 11:23:21,818 WARNING loraham_mt.daemon: daemon CONF socket closed
+2026-11-25 11:23:26,824 WARNING loraham_mt.daemon: daemon CONF reader ended: ConnectionResetError: [Errno 104] Connection reset by peer
+2026-11-25 11:23:26,824 WARNING loraham_mt.daemon: daemon CONF socket closed
+2026-11-25 11:23:26,975 WARNING loraham_mt.node: client refused: no daemon
+2026-11-25 11:23:31,829 WARNING loraham_mt.node: daemon not reachable (no reply to 'SET TXRESULT=1'); retrying in 5 s
+2026-11-25 11:23:32,184 WARNING loraham_mt.node: client refused: no daemon
+2026-11-25 11:23:36,835 WARNING loraham_mt.daemon: daemon CONF reader ended: ConnectionResetError: [Errno 104] Connection reset by peer
+2026-11-25 11:23:36,835 WARNING loraham_mt.daemon: daemon CONF socket closed
+2026-11-25 11:23:37,393 WARNING loraham_mt.node: client refused: no daemon
+2026-11-25 11:23:41,839 WARNING loraham_mt.node: daemon not reachable (no reply to 'SET TXRESULT=1'); retrying in 5 s
+2026-11-25 11:23:42,601 WARNING loraham_mt.node: client refused: no daemon
+2026-11-25 11:23:46,846 INFO loraham_mt.daemon: daemon radio READY, chip family SX1262
+2026-11-25 11:23:46,915 INFO loraham_mt.node: applied and read back: SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10
+2026-11-25 11:23:47,810 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x00000000
+2026-11-25 11:24:08,044 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0xc77a1d20
+2026-11-25 11:24:09,141 INFO loraham_mt.node: TX 0xc77a1d20 from 0xa70ee390 to 0xffffffff 43 B: TX_RESULT OK
+2026-11-25 11:24:09,142 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0xc77a1d20
+2026-11-25 11:24:10,785 INFO loraham_mt.node: RX 0xc77a1d20 from 0xa70ee390 to 0xffffffff 43 B rssi -46.0 snr 6.25
+2026-11-25 11:24:12,962 INFO loraham_mt.node: RX 0xfea375a1 from 0xa70ee390 to 0xffffffff 33 B rssi -46.0 snr 6.0
+2026-11-25 11:24:14,808 INFO loraham_mt.node: RX 0x224a41a2 from 0xa70ee390 to 0xffffffff 33 B rssi -47.0 snr 6.5
+2026-11-25 11:24:15,809 INFO loraham_mt.node: RX 0xbce0ada3 from 0xa70ee390 to 0xffffffff 33 B rssi -46.0 snr 6.0
+2026-11-25 11:24:17,714 INFO loraham_mt.node: RX 0x821915a4 from 0xa70ee390 to 0xffffffff 33 B rssi -46.0 snr 6.25
+2026-11-25 11:24:19,056 INFO loraham_mt.node: RX 0x09c569a5 from 0xa70ee390 to 0xffffffff 33 B rssi -46.0 snr 6.0
+2026-11-25 11:24:22,410 INFO loraham_mt.node: RX 0x8d1cd1a6 from 0xa70ee390 to 0xffffffff 33 B rssi -46.0 snr 6.25
+2026-11-25 11:24:58,803 INFO loraham_mt.node: applied and read back: SET MODE=LORA FREQ=869.525 SF=9 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10
+2026-11-25 11:24:58,804 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x00000000
+2026-11-25 11:26:39,381 INFO loraham_mt.node: RX 0xdf97daad from G2_NODE to 0xffffffff 98 B rssi -47.0 snr 10.5
+2026-11-25 11:26:41,397 INFO loraham_mt.node: QueueStatus res=0 free=3/4 id=0x80672f31
+2026-11-25 11:26:41,981 INFO loraham_mt.node: TX 0x80672f31 from 0xa70ee390 to 0xffffffff 40 B: TX_RESULT OK
+2026-11-25 11:26:41,981 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x80672f31
+2026-11-25 11:26:42,992 INFO loraham_mt.node: RX 0x80672f31 from 0xa70ee390 to 0xffffffff 40 B rssi -46.0 snr 10.5
+2026-11-25 11:27:30,221 INFO loraham_mt.node: RX 0x64b5b55a from G2_NODE to 0xffffffff 40 B rssi -46.0 snr 10.75
+2026-11-25 11:28:20,015 INFO loraham_mt.node: applied and read back: SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10
+2026-11-25 11:28:20,016 INFO loraham_mt.node: QueueStatus res=0 free=4/4 id=0x00000000
+2026-11-25 11:29:17,240 INFO loraham_mt.node: RX 0x4544ff58 from G2_NODE to 0xffffffff 98 B rssi -46.0 snr 6.25

@@ -14,7 +14,8 @@ requires-python = ">=3.11"
 dependencies = ["protobuf>=6.31.1,<7"]
 
 [project.optional-dependencies]
-# grpcio-tools only regenerates loraham_mt/pb (tools/gen-protos.sh); an install does not need it
+# grpcio-tools only regenerates loraham_mt/pb (tools/gen-protos.sh); an install does not need it. pytest and ruff
+# float as in the sibling LoRaHAM repos: the ruff rule set below is frozen, and .gitignore keeps build/ out of it
 dev = ["pytest", "ruff", "grpcio-tools==1.74.0"]
 
 [project.scripts]

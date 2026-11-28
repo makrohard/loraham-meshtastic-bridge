@@ -22,7 +22,7 @@ TX_STATUS = {0: "OK", 1: "BUSY", 2: "CHANNEL_BUSY", 3: "RADIO_NOT_READY", 4: "RA
 NO_SIGNAL = -32768
 BROADCASTS = ("TX=", "CAD=", "RSSI=", "RADIO=")
 REPLY_TIMEOUT_S = 5.0
-RESULT_TIMEOUT_S = 30.0  # CAD wait + the longest EU_868 frame, with room
+RESULT_TIMEOUT_S = 30.0  # CAD wait + the longest frame (LONG_SLOW, the slowest preset of both regions), with room
 BUSY_RETRIES, BUSY_PAUSE_S = 3, 0.5
 
 

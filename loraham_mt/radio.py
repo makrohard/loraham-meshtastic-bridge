@@ -2,11 +2,11 @@
 # Copyright (C) 2026 makrohard
 """The fixed table of LoRa settings the bridge supports, turned into one daemon SET line.
 
-Supported: region EU_868, the EU_868 modem presets, their default frequency slots, the preset's
-coding rate. Anything else is refused, and the node then keeps its previous settings whole, as a
+Supported: regions EU_868 and EU_433, each region's modem presets, their default frequency slots,
+the preset's coding rate. Anything else is refused, and the node then keeps its previous settings whole, as a
 device that rejects a LoRa config does. Power is never refused and never raised: the node acts
-like a device that clamps tx_power down to its own limit (`max_power`, at most 17 dBm), and
-meshtasticd's read-back accepts a clamped value.
+like a device that clamps tx_power down to its own limit (`max_power`, at most 17 dBm, and the
+region's power limit), and meshtasticd's read-back accepts a clamped value.
 """
 
 from dataclasses import dataclass
@@ -20,9 +20,9 @@ Region = LoRa.RegionCode
 POWER_CEILING = 17  # dBm; the RF permission never allows more
 SYNC_WORD, PREAMBLE = 0x2B, 16
 
-# meshtastic/firmware 84ba952a: src/mesh/MeshRadio.h:216-310 modemPresetToParams (narrow LoRa) and
-# src/mesh/RadioInterface.cpp:48-50 PRESETS_EU_868
-EU_868_PRESETS = {  # preset: (spreading factor, bandwidth Hz, coding rate 4/x)
+# meshtastic/firmware develop eb99f958 (the lines below are on it): src/mesh/MeshRadio.h:216-300
+# modemPresetToParams, narrow LoRa (neither region is wide LoRa)
+PRESET_PARAMS = {  # preset: (spreading factor, bandwidth Hz, coding rate 4/x)
     Preset.LONG_FAST: (11, 250_000, 5),
     Preset.LONG_SLOW: (12, 125_000, 8),
     Preset.MEDIUM_SLOW: (10, 250_000, 5),
@@ -30,8 +30,27 @@ EU_868_PRESETS = {  # preset: (spreading factor, bandwidth Hz, coding rate 4/x)
     Preset.SHORT_SLOW: (8, 250_000, 5),
     Preset.SHORT_FAST: (7, 250_000, 5),
     Preset.LONG_MODERATE: (11, 125_000, 8),
+    Preset.SHORT_TURBO: (7, 500_000, 5),
+    Preset.LONG_TURBO: (11, 500_000, 8),
+    Preset.MEDIUM_TURBO: (9, 500_000, 5),
 }
-EU_868_START_HZ, EU_868_END_HZ = 869_400_000, 869_650_000  # RadioInterface.cpp:154 RDEF(EU_868), no spacing/padding
+
+
+@dataclass(frozen=True)
+class Band:
+    start_hz: int
+    end_hz: int
+    power_limit: int     # dBm, the region's limit
+    presets: frozenset   # the region's modem presets
+
+
+# src/mesh/RadioInterface.cpp:44-50 PRESETS_STD and PRESETS_EU_868, :92-93 PROFILE_STD and PROFILE_EU868 (no channel
+# spacing, no padding), :131 RDEF(EU_433), :154 RDEF(EU_868)
+REGIONS = {
+    Region.EU_868: Band(869_400_000, 869_650_000, 27, frozenset(PRESET_PARAMS) - {
+        Preset.SHORT_TURBO, Preset.LONG_TURBO, Preset.MEDIUM_TURBO}),
+    Region.EU_433: Band(433_000_000, 434_000_000, 10, frozenset(PRESET_PARAMS)),
+}
 
 # the daemon's POWER floor per chip family (LoRaHAM daemon 1.6.0 d982a41 docs/conf-protocol.md:99)
 POWER_FLOOR = {"SX127x": 2, "SX1262": 0}
@@ -63,25 +82,27 @@ def mhz(hz: int) -> str:
 
 
 def plan(want: LoRa, max_power: int, chip_family: str | None) -> Plan:
-    if want.region != Region.EU_868:
+    band = REGIONS.get(want.region)
+    if band is None:
         raise Refused("region")
-    if not want.use_preset or want.modem_preset not in EU_868_PRESETS:
+    if not want.use_preset or want.modem_preset not in band.presets:
         raise Refused("modem preset")
-    sf, bw, cr = EU_868_PRESETS[want.modem_preset]
-    if 5 <= want.coding_rate <= 8 and want.coding_rate > cr:  # a higher custom rate wins (RadioInterface.cpp:1397-1407)
+    sf, bw, cr = PRESET_PARAMS[want.modem_preset]
+    if 5 <= want.coding_rate <= 8 and want.coding_rate > cr:  # a higher custom rate wins (RadioInterface.cpp:1494-1506)
         raise Refused("coding rate")
-    slots = round((EU_868_END_HZ - EU_868_START_HZ) / bw)
+    slots = round((band.end_hz - band.start_hz) / bw)
     if want.override_frequency or not 1 <= want.channel_num <= slots:
         raise Refused("frequency slot")
     if not want.tx_enabled:
         raise Refused("tx_enabled")
-    freq = EU_868_START_HZ + bw // 2 + (want.channel_num - 1) * bw  # RadioInterface.cpp:1441-1483
+    freq = band.start_hz + bw // 2 + (want.channel_num - 1) * bw  # RadioInterface.cpp:1536-1553
 
     power = want.tx_power
     note = ""
-    if power == 0 or power > max_power:  # 0 means the region limit; this node's limit is max_power
-        note = f"tx_power {power} clamped to {max_power} dBm"
-        power = max_power
+    limit = min(max_power, band.power_limit)
+    if power == 0 or power > limit:  # 0 means the region limit (RadioInterface.cpp:1519-1522); max_power caps it too
+        note = f"tx_power {power} clamped to {limit} dBm"
+        power = limit
     floor = POWER_FLOOR.get(chip_family or "", UNKNOWN_FLOOR)
     tx_allowed = power >= floor
     # MODE=LORA first: a radio another client left in FSK comes back to LoRa; LDRO=AUTO: an earlier

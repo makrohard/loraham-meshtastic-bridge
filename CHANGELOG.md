@@ -1,3 +1,6 @@
+# 0.1.2
+- Region `EU_433` (433.0-434.0 MHz, the ten standard presets, 10 dBm region limit) beside `EU_868`.
+
 # 0.1.1
 - The protobuf code (`loraham_mt/pb`) is committed: an install needs no grpcio-tools and no generate step.
 

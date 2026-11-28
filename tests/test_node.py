@@ -143,6 +143,16 @@ def test_a_daemon_refusal_keeps_the_old_config(tmp_path):
     run(go())
 
 
+def test_an_eu_433_push_is_set_and_read_back(tmp_path):
+    async def go():
+        async with Rig(tmp_path) as rig:
+            _c, got = await rig.ready_client(region=long_fast().RegionCode.EU_433, channel_num=4)
+            assert rig.daemon.sets() == [LONG_FAST_SET.replace("FREQ=869.525", "FREQ=433.875")]
+            assert got.region == long_fast().RegionCode.EU_433 and got.transparent_mode and got.tx_power == 10
+            assert rig.bridge.confirmed
+    run(go())
+
+
 def test_a_setting_outside_the_table_never_reaches_the_daemon(tmp_path):
     async def go():
         async with Rig(tmp_path) as rig:

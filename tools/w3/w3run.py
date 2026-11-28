@@ -33,6 +33,10 @@ import oracles  # noqa: E402  (from HERE)
 PSK = "1PG7OiApB1nwvP+rz05pAQ=="  # the default channel key (AQ== expanded), LongFast hash 0x08
 FD = f"{S}/fd"
 W3_ROLE = E.get("W3_ROLE", "CLIENT_MUTE")
+REGION = E.get("W3_REGION", "EU_868")
+# LONG_FAST's frequency: the slot firmware takes from the hash of the channel name "LongFast" (RadioInterface.cpp
+# resolveFrequencySlot): EU_868 has one slot, EU_433 four (djb2 % 4 + 1 = slot 4)
+FREQ = {"EU_868": "869.525", "EU_433": "433.875"}[REGION]
 checks: list[dict] = []
 procs: list[subprocess.Popen] = []
 T0 = time.time()
@@ -222,16 +226,16 @@ def main():
     check("S5q", "nothing at the daemon before region (no SET, no frame)", not [x for x in fake_events("conf", t5)
           if x["rx"].startswith("SET MODE")] and not fake_events("tx", t5), len(fake_events("tx", t5)))
     rc, ev = client("setregion", "setregion")
-    info("S5r0", "setregion EU_868 LONG_FAST", (rc, ev))
+    info("S5r0", f"setregion {REGION} LONG_FAST", (rc, ev))
     ready = mtd_wait(r"Transparent radio: .* ready", 40)
     sets = [x for x in fake_events("conf", t5) if x["rx"].startswith("SET MODE")]
     gets = [x for x in fake_events("conf", t5) if x["rx"] == "GET RADIO"]
     check("S5a", "meshtasticd reports the transparent radio ready", bool(ready), ready[:1])
     if not ready:  # no restart by the harness
         return
-    check("S5b", "daemon got the table SET (EU_868 LONG_FAST slot 1 = 869.525 MHz SF11 BW250 CR5 SYNC 0x2B PRE 16, "
+    check("S5b", f"daemon got the table SET ({REGION} LONG_FAST = {FREQ} MHz SF11 BW250 CR5 SYNC 0x2B PRE 16, "
           "POWER 10) and a GET RADIO read-back after it", bool(sets) and bool(gets) and gets[0]["t"] >= sets[0]["t"] and
-          sets[0]["rx"] == "SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10",
+          sets[0]["rx"] == f"SET MODE=LORA FREQ={FREQ} SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10",
           [x["rx"] + " -> " + x["tx"] for x in (sets[:1] + gets[:1])])
     order = lines("bridge.log", r"QueueStatus|applied and read back", b5)
     check("S5c", "QueueStatus free>0 only after 'applied and read back' (log order)",
@@ -258,7 +262,7 @@ def main():
     check("S6b", "16-byte header: to broadcast, from = meshtasticd's node, channel hash 0x08", ok_hdr,
           [{k: e[k] for k in ("id", "fr", "to", "hop_limit", "hop_start", "channel", "relay", "len")} for e in tx][:4])
     check("S6c", "each frame went out on the read-back settings (fake state at TX = the SET)", all(
-        e["state"]["FREQ"] == "869.525" and e["state"]["POWER"] == "10" and e["radio"] == "READY" for e in tx), len(tx))
+        e["state"]["FREQ"] == FREQ and e["state"]["POWER"] == "10" and e["radio"] == "READY" for e in tx), len(tx))
     check("S6d", "TX_RESULT OK -> bridge 'TX ... TX_RESULT OK' + QueueStatus res=0 per frame", len(lines(
         "bridge.log", r"TX_RESULT OK", b6)) >= len(want) and sum(1 for r_, _ in qs(b6) if r_ == 0) >= len(want),
           lines("bridge.log", r"TX_RESULT", b6)[:4])

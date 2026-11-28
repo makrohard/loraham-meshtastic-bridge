@@ -47,6 +47,8 @@ CLOSE_WAIT_S = 2.0  # the previous client link winds down within this
 
 
 def initial_lora(max_power: int) -> radio.LoRa:
+    # only reported in the config dump, never applied (transparent_mode false): meshtasticd then always pushes its
+    # own config, region included (firmware TransparentRadio.cpp:473-478), so a 433 radio needs no option here
     return radio.LoRa(region=radio.Region.EU_868, use_preset=True, modem_preset=radio.Preset.LONG_FAST,
                       channel_num=1, tx_enabled=True, tx_power=max_power, transparent_mode=False)
 

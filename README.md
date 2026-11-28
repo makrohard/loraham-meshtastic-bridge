@@ -60,10 +60,10 @@ as the device's API server does. Order for a new node: role and `tx_power`, read
 | an encrypted `MeshPacket` | one `TX_PACKET` (16-byte radio header + ciphertext); its `TX_RESULT` comes back as `QueueStatus` |
 | — | a received frame goes to meshtasticd as an encrypted `MeshPacket` with the daemon's RSSI/SNR |
 
-Supported settings: region `EU_868`, its seven modem presets, their default frequency slots, the
-preset's coding rate. Power is clamped down, never raised: `tx_power` 0 (the region limit) or above
-`--max-power` becomes `--max-power` (at most 17 dBm); below the radio's floor the config is taken
-but nothing is sent.
+Supported settings: regions `EU_868` (its seven modem presets) and `EU_433` (the ten standard presets),
+their default frequency slots, the preset's coding rate. Power is clamped down, never raised: `tx_power` 0 or
+above the limit becomes the limit, the lower of `--max-power` (at most 17 dBm) and the region's (`EU_433` 10 dBm,
+`EU_868` 27 dBm); below the radio's floor the config is taken but nothing is sent.
 
 **TX gate.** `QueueStatus.free` stays 0 and no `TX_PACKET` is written until the daemon answered the
 `SET` with `OK`, `GET RADIO` reads every key back equal and `RADIO=READY`, with no `RADIO` change

@@ -14,6 +14,7 @@
 #      W3_BRIDGE_PY    python for the bridge, with `protobuf` (default: python3)
 #      W3_MT_PY        python with the `meshtastic` package, the API client (default: python3)
 #      W3_BR_PORT / W3_API_PORT  loopback ports (default 24403 / 24404); W3_ROLE (default CLIENT_MUTE)
+#      W3_REGION       EU_868 (default) or EU_433, the region meshtasticd is set to
 #      W3_LABEL        proof folder label (default: the image tag); W3_SCRATCH  scratch dir (default: a new one,
 #                      removed at the end)
 set -u
@@ -68,6 +69,7 @@ EOF
   echo "- tools (sha256/16): w3run.py $(sha256sum "$H/w3run.py" | cut -c1-16), fake_daemon.py" \
        "$(sha256sum "$H/fake_daemon.py" | cut -c1-16), mtclient.py $(sha256sum "$H/mtclient.py" | cut -c1-16)," \
        "run-w3.sh $(sha256sum "$H/run-w3.sh" | cut -c1-16); python $($PY -V 2>&1)"
+  echo "- region: ${W3_REGION:-EU_868}"
   echo "- ports: bridge 127.0.0.1:$W3_BR_PORT (the container reaches it via pasta -T), meshtasticd API 127.0.0.1:$W3_API_PORT"
   echo "- bridge cmd: python -m loraham_mt --listen 127.0.0.1:$W3_BR_PORT --conf-socket <scratch>/fd/conf.sock" \
        "--data-socket <scratch>/fd/data.sock --max-power 10"

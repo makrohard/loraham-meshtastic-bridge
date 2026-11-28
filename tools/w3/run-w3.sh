@@ -61,7 +61,8 @@ EOF
   echo "- host: $(uname -sr); podman $($P version -f '{{.Client.Version}}' 2>/dev/null)"
   echo "- bridge: v$VER, loraham_mt tree $TREE (git rev-parse HEAD:loraham_mt)" \
        "dirty-files=$(git -C "$B" status --porcelain | grep -v '^??' | wc -l)" \
-       "protobufs $(git -C "$B/protobufs" rev-parse HEAD 2>/dev/null); python $($W3_BRIDGE_PY -V 2>&1)"
+       "protobufs $([ -e "$B/protobufs/.git" ] && git -C "$B/protobufs" rev-parse HEAD || echo 'not initialised');" \
+       "python $($W3_BRIDGE_PY -V 2>&1)"
   echo "- meshtasticd image: $W3_IMAGE id $($P image inspect -f '{{.Id}}' "$W3_IMAGE" | cut -c1-12)" \
        "${W3_IMAGE_TAR:+(from $(basename "$W3_IMAGE_TAR") sha256 ${W3_IMAGE_TAR_SHA256:-unchecked})}"
   echo "- meshtasticd --version: $($P run --rm "$W3_IMAGE" /usr/bin/meshtasticd --version 2>/dev/null | tail -1)"

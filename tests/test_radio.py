@@ -26,35 +26,49 @@ def test_the_125_khz_presets_have_two_slots(slot, freq):
     assert f"FREQ={freq} SF=12 BW=125 CR=8" in radio.plan(cfg(modem_preset=P.LONG_SLOW, channel_num=slot), 10, None).set_line
 
 
-@pytest.mark.parametrize(("region", "preset"), [(r, p) for r, band in radio.REGIONS.items() for p in band.presets])
-def test_every_preset_of_each_region_is_supported(region, preset):
-    radio.plan(cfg(region=region, modem_preset=preset), 10, "SX1262")
+def line(freq, sf, bw, cr, power=10):
+    return f"SET MODE=LORA FREQ={freq} SF={sf} BW={bw} CR={cr} SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER={power}"
 
 
-def test_the_regions_and_their_presets():
-    # firmware RadioInterface.cpp:44-50: EU_868 has its own 7, EU_433 the standard 10 (the three turbo presets too)
-    assert set(radio.REGIONS) == {R.EU_868, R.EU_433}
-    assert radio.REGIONS[R.EU_868].presets == {P.LONG_FAST, P.LONG_SLOW, P.MEDIUM_SLOW, P.MEDIUM_FAST, P.SHORT_SLOW,
-                                               P.SHORT_FAST, P.LONG_MODERATE}
-    assert radio.REGIONS[R.EU_433].presets == radio.REGIONS[R.EU_868].presets | {
-        P.SHORT_TURBO, P.LONG_TURBO, P.MEDIUM_TURBO}
+# What each region must accept, slot 1, written out from firmware develop eb99f958 (RadioInterface.cpp:44-50 preset
+# lists, :131/:154 band edges, MeshRadio.h:216-300 SF/BW/CR); slot 1's centre = band start + bw/2
+SUPPORTED = {
+    (R.EU_868, P.LONG_FAST): line("869.525", 11, 250, 5), (R.EU_868, P.LONG_SLOW): line("869.4625", 12, 125, 8),
+    (R.EU_868, P.MEDIUM_SLOW): line("869.525", 10, 250, 5), (R.EU_868, P.MEDIUM_FAST): line("869.525", 9, 250, 5),
+    (R.EU_868, P.SHORT_SLOW): line("869.525", 8, 250, 5), (R.EU_868, P.SHORT_FAST): line("869.525", 7, 250, 5),
+    (R.EU_868, P.LONG_MODERATE): line("869.4625", 11, 125, 8),
+    (R.EU_433, P.LONG_FAST): line("433.125", 11, 250, 5), (R.EU_433, P.LONG_SLOW): line("433.0625", 12, 125, 8),
+    (R.EU_433, P.MEDIUM_SLOW): line("433.125", 10, 250, 5), (R.EU_433, P.MEDIUM_FAST): line("433.125", 9, 250, 5),
+    (R.EU_433, P.SHORT_SLOW): line("433.125", 8, 250, 5), (R.EU_433, P.SHORT_FAST): line("433.125", 7, 250, 5),
+    (R.EU_433, P.LONG_MODERATE): line("433.0625", 11, 125, 8), (R.EU_433, P.SHORT_TURBO): line("433.25", 7, 500, 5),
+    (R.EU_433, P.LONG_TURBO): line("433.25", 11, 500, 8), (R.EU_433, P.MEDIUM_TURBO): line("433.25", 9, 500, 5),
+}
 
 
-def test_eu_433_long_fast_is_one_set_line():
+@pytest.mark.parametrize(("region", "preset"), list(SUPPORTED))
+def test_every_preset_of_each_region_is_one_set_line(region, preset):
+    assert radio.plan(cfg(region=region, modem_preset=preset), 10, "SX1262").set_line == SUPPORTED[region, preset]
+
+
+@pytest.mark.parametrize(("region", "preset"), [(r, p) for r in (R.EU_868, R.EU_433) for p in P.values()
+                                                if (r, p) not in SUPPORTED])
+def test_every_other_preset_of_a_region_is_refused(region, preset):
+    with pytest.raises(radio.Refused, match="modem preset"):
+        radio.plan(cfg(region=region, modem_preset=preset), 10, "SX1262")
+
+
+def test_eu_433_long_fast_reads_back_as_planned():
     p = radio.plan(cfg(region=R.EU_433), 10, "SX127x")
-    assert p.set_line == "SET MODE=LORA FREQ=433.125 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10"
     assert p.expect["FREQ"] == 433_125_000 and p.applied.region == R.EU_433
 
 
 # the 1 MHz EU_433 band (433.0-434.0): 4 slots at 250 kHz, 8 at 125 kHz, 2 at 500 kHz, each at its slot's centre
-@pytest.mark.parametrize(("preset", "slot", "line"), [
-    (P.LONG_FAST, 1, "FREQ=433.125 SF=11 BW=250 CR=5"), (P.LONG_FAST, 4, "FREQ=433.875 SF=11 BW=250 CR=5"),
-    (P.LONG_SLOW, 1, "FREQ=433.0625 SF=12 BW=125 CR=8"), (P.LONG_SLOW, 8, "FREQ=433.9375 SF=12 BW=125 CR=8"),
-    (P.SHORT_TURBO, 1, "FREQ=433.25 SF=7 BW=500 CR=5"), (P.LONG_TURBO, 2, "FREQ=433.75 SF=11 BW=500 CR=8"),
-    (P.MEDIUM_TURBO, 2, "FREQ=433.75 SF=9 BW=500 CR=5"),
+@pytest.mark.parametrize(("preset", "slot", "want"), [
+    (P.LONG_FAST, 4, line("433.875", 11, 250, 5)), (P.LONG_SLOW, 8, line("433.9375", 12, 125, 8)),
+    (P.LONG_TURBO, 2, line("433.75", 11, 500, 8)), (P.MEDIUM_TURBO, 2, line("433.75", 9, 500, 5)),
 ])
-def test_eu_433_slots(preset, slot, line):
-    assert line in radio.plan(cfg(region=R.EU_433, modem_preset=preset, channel_num=slot), 10, None).set_line
+def test_eu_433_last_slots(preset, slot, want):
+    assert radio.plan(cfg(region=R.EU_433, modem_preset=preset, channel_num=slot), 10, None).set_line == want
 
 
 @pytest.mark.parametrize(("preset", "slot"), [(P.LONG_FAST, 5), (P.LONG_SLOW, 9), (P.SHORT_TURBO, 3)])
@@ -66,14 +80,13 @@ def test_eu_433_slot_past_the_band_is_refused(preset, slot):
 @pytest.mark.parametrize(("asked", "applied"), [(0, 10), (17, 10), (11, 10), (10, 10), (7, 7)])
 def test_eu_433_power_is_clamped_to_its_region_limit(asked, applied):
     p = radio.plan(cfg(region=R.EU_433, tx_power=asked), 17, "SX127x")   # max_power 17, the region allows 10
-    assert p.applied.tx_power == applied and p.set_line.endswith(f" POWER={applied}")
-    assert ("clamped to 10 dBm" in p.note) == (asked != applied)
+    assert p.applied.tx_power == applied and p.set_line == line("433.125", 11, 250, 5, applied)
+    assert bool(p.note) == (asked != applied)                          # a clamp is logged, nothing else is
 
 
 @pytest.mark.parametrize(("change", "setting"), [
     ({"region": R.US}, "region"),
     ({"region": R.UNSET}, "region"),
-    ({"region": R.EU_433, "modem_preset": P.VERY_LONG_SLOW}, "modem preset"),
     ({"modem_preset": P.SHORT_TURBO}, "modem preset"),
     ({"use_preset": False, "spread_factor": 9, "bandwidth": 250}, "modem preset"),
     ({"coding_rate": 6}, "coding rate"),

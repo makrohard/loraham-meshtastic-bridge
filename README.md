@@ -100,7 +100,7 @@ lists every environment setting.
 ## Tests
 
 ```sh
-.venv/bin/pip install -e '.[dev]' && .venv/bin/python -m pytest -q
+git submodule update --init && .venv/bin/pip install -e '.[dev]' && .venv/bin/python -m pytest -q
 ```
 
 Protobufs: meshtastic/protobufs pinned as a submodule (`b7fde64b`, which carries

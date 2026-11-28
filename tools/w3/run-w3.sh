@@ -11,7 +11,7 @@
 #      W3_IMAGE_TAR    an OCI tar to load when W3_IMAGE is absent; W3_IMAGE_TAR_SHA256 its sha256 (checked first)
 #      W3_PODMAN       podman command (default: podman)
 #      W3_PY           python for the run and the fake daemon, with `cryptography` (default: python3)
-#      W3_BRIDGE_PY    python for the bridge, with `protobuf` (default: python3); run tools/gen-protos.sh first
+#      W3_BRIDGE_PY    python for the bridge, with `protobuf` (default: python3)
 #      W3_MT_PY        python with the `meshtastic` package, the API client (default: python3)
 #      W3_BR_PORT / W3_API_PORT  loopback ports (default 24403 / 24404); W3_ROLE (default CLIENT_MUTE)
 #      W3_LABEL        proof folder label (default: the image tag); W3_SCRATCH  scratch dir (default: a new one,

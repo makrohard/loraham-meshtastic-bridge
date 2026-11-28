@@ -4,16 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "loraham-meshtastic-bridge"
-version = "0.1.0"
+version = "0.1.1"
 description = "A transparent-mode Meshtastic node on the LoRaHAM daemon's radio, for meshtasticd's Lora Module transparent"
 readme = "README.md"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
-# protobuf: the runtime of the code tools/gen-protos.sh generates (grpcio-tools 1.74.0 = protoc 6.31.1)
+# protobuf: the runtime of the committed loraham_mt/pb code (generated with grpcio-tools 1.74.0 = protoc 6.31.1)
 dependencies = ["protobuf>=6.31.1,<7"]
 
 [project.optional-dependencies]
+# grpcio-tools only regenerates loraham_mt/pb (tools/gen-protos.sh); an install does not need it
 dev = ["pytest", "ruff", "grpcio-tools==1.74.0"]
 
 [project.scripts]

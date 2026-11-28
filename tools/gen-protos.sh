@@ -3,6 +3,7 @@
 # Copyright (C) 2026 makrohard
 # Generates loraham_mt/pb/*_pb2.py from the pinned meshtastic/protobufs submodule.
 # The .proto files are used as they are; only the generated imports are made package-relative.
+# The generated modules are committed; CI checks that they equal this script's output.
 # Usage: tools/gen-protos.sh [python]   (the python needs grpcio-tools)
 set -eu
 cd "$(dirname "$0")/.."

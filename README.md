@@ -9,10 +9,12 @@ in meshtasticd. Nothing of the bridge's own goes on air.
 ## Install
 
 ```sh
-git clone --recurse-submodules <this repo> && cd loraham-meshtastic-bridge
-python -m venv .venv && .venv/bin/pip install -e '.[dev]'   # dev: grpcio-tools for gen-protos, pytest, ruff
-tools/gen-protos.sh .venv/bin/python                       # once: loraham_mt/pb from the pinned protobufs submodule
+git clone <this repo> && cd loraham-meshtastic-bridge
+python -m venv .venv && .venv/bin/pip install .
 ```
+
+Needs a meshtasticd with the transparent module: meshtastic/firmware `develop` at or after `0e5bebdd` (#12299).
+The protobuf code in `loraham_mt/pb` is committed; see [Tests](#tests) for regenerating it.
 
 ## Usage
 
@@ -37,6 +39,9 @@ Lora:
   Module: transparent
   TransparentDevice: "127.0.0.1:4403"
 ```
+
+The default `--listen` port 4403 is also meshtasticd's default API port (`APIPort`), and both run on one host: give
+one of them another port, as LoRaHAM Pi Control does (it passes `--listen` for each radio).
 
 **Launch requirement:** start meshtasticd by its absolute path (`/usr/bin/meshtasticd`). A device-config write
 (role, for example) makes it reboot itself by re-executing its `argv[0]`, and a relative name fails there.
@@ -95,11 +100,16 @@ lists every environment setting.
 ## Tests
 
 ```sh
-tools/gen-protos.sh .venv/bin/python && .venv/bin/python -m pytest -q
+.venv/bin/pip install -e '.[dev]' && .venv/bin/python -m pytest -q
 ```
 
 Protobufs: meshtastic/protobufs pinned as a submodule (`b7fde64b`, which carries
-`transparent_mode`, protobufs#975); the `.proto` files are used unchanged.
+`transparent_mode`, protobufs#975); the `.proto` files are used unchanged. `loraham_mt/pb` is generated from it and
+committed; after a submodule bump regenerate it, CI checks that the committed code equals the output:
+
+```sh
+git submodule update --init && tools/gen-protos.sh .venv/bin/python
+```
 
 ## License
 

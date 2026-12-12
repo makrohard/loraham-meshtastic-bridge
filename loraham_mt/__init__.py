@@ -3,4 +3,4 @@
 """A transparent-mode Meshtastic node on the LoRaHAM daemon's radio, for meshtasticd's
 `Lora: Module: transparent`."""
 
-__version__ = "0.1.2"
+__version__ = "0.1.3"

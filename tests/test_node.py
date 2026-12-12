@@ -16,6 +16,7 @@ from fakes import WAIT_S, Client, Rig, encrypted, long_fast, until
 
 from loraham_mt import header, node
 from loraham_mt.pb import admin_pb2, config_pb2, mesh_pb2
+from loraham_mt.stream import frame
 
 LONG_FAST_SET = "SET MODE=LORA FREQ=869.525 SF=11 BW=250 CR=5 SYNC=0x2B PREAMBLE=16 CRC=1 LDRO=AUTO POWER=10"
 
@@ -650,6 +651,27 @@ def test_a_client_that_asks_but_never_reads_loses_its_link(tmp_path, monkeypatch
                         await asyncio.sleep(0)               # let the bridge answer each request
             await until(link.ended.is_set)
     run(go())
+
+
+def test_a_replaced_link_stops_handling_its_leftover_messages():
+    """A replaced link was closed, but went on handling the messages left in its last read, so a stale link
+    could still push an admin config after the new one took over."""
+    two = b"".join(frame(mesh_pb2.ToRadio(heartbeat=mesh_pb2.Heartbeat()).SerializeToString()) for _ in range(2))
+    reads = [two, b""]
+    reader = type("R", (), {"read": staticmethod(lambda n: asyncio.sleep(0, reads.pop(0)))})()
+    writer = type("W", (), {"close": staticmethod(lambda: None)})()
+    bridge = type("B", (), {})()
+    link = node.Session(bridge, reader, writer)
+    bridge.session = link
+    handled = []
+
+    async def handle(msg):
+        handled.append(msg)
+        bridge.session = object()                      # the newer link takes over after the first message
+
+    link._handle = handle
+    run(link.run())
+    assert len(handled) == 1 and link.ended.is_set()
 
 
 class SlowDaemon:

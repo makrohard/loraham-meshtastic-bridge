@@ -207,6 +207,8 @@ class Session:
                     except Exception:  # a bad frame is skipped, as the device does
                         log.warning("undecodable ToRadio (%d bytes)", len(payload))
                         continue
+                    if self.bridge.session is not self:  # a newer link took over: the rest of this chunk is stale
+                        return
                     await self._handle(msg)
         except ConnectionError:
             pass

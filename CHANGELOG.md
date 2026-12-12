@@ -1,5 +1,5 @@
 # 0.1.3
-- A client that does not read is closed at 1 MiB of unsent data; a replaced link drops its leftover
+- A client with more than 1 MiB of unsent data is disconnected; a replaced link drops its leftover
   messages.
 
 # 0.1.2

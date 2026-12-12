@@ -40,7 +40,7 @@ log = logging.getLogger(__name__)
 # frame as undecodable (DeviceMetadata.firmware_version max_size:18 with its NUL, protobufs mesh.options:98)
 VERSION = f"loraham-mt {__version__}"
 QUEUE_MAX = 4
-SEND_BUFFER_MAX = 1 << 20  # unsent bytes to a client; past it the client does not read and its link is cut
+SEND_BUFFER_MAX = 1 << 20  # unsent bytes to a client; past it its link is cut
 ERRNO_OK, ERRNO_UNKNOWN, ERRNO_DISABLED = 0, 32, 34   # firmware src/mesh/MeshTypes.h
 TX_RESULT_CODE = {"OK": ERRNO_OK, "RADIO_NOT_READY": ERRNO_DISABLED}  # everything else: ERRNO_UNKNOWN
 RECONNECT_S = 5.0
@@ -224,7 +224,7 @@ class Session:
         self.writer.write(frame(mesh_pb2.FromRadio(id=self._from_id, **variant).SerializeToString()))
         if self.writer.transport.get_write_buffer_size() > SEND_BUFFER_MAX:
             # abort, not close: close() waits to flush first, so a client that does not read would never get EOF
-            log.warning("the client reads nothing (over %d bytes unsent): cutting its link", SEND_BUFFER_MAX)
+            log.warning("client has over %d bytes unsent: cutting its link", SEND_BUFFER_MAX)
             self.writer.transport.abort()
 
     def _next_packet_id(self) -> int:

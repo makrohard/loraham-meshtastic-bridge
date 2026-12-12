@@ -620,13 +620,17 @@ class _Transport:
 def test_a_client_that_does_not_read_is_aborted():
     """Each send was buffered without a bound: a client that asks for the config again and again and never reads
     grew the bridge's memory. Past SEND_BUFFER_MAX the link is aborted (close() would wait to flush first)."""
-    transport = _Transport(1 << 20)                       # at the 1 MiB bound: the next send goes over it
+    msg = {"queueStatus": mesh_pb2.QueueStatus(free=1)}
+    size = len(frame(mesh_pb2.FromRadio(id=1, **msg).SerializeToString()))
+    transport = _Transport((1 << 20) - size)              # the first send lands exactly at the 1 MiB bound
     writer = type("W", (), {"transport": transport, "write": staticmethod(transport.write),
                             "close": staticmethod(lambda: None)})()     # close() flushes first: no EOF, no end
     link = node.Session(None, None, writer)
-    link._send(queueStatus=mesh_pb2.QueueStatus(free=1))
-    assert transport.aborts == 1
-    link._send(queueStatus=mesh_pb2.QueueStatus(free=1))
+    link._send(**msg)
+    assert (transport.aborts, transport.unsent) == (0, 1 << 20), "exactly 1 MiB unsent keeps the link"
+    link._send(**msg)
+    assert transport.aborts == 1, "the send over 1 MiB cuts the link"
+    link._send(**msg)
     assert (transport.aborts, transport.unsent) == (1, -1), "a send after the abort buffers nothing"
 
 
@@ -639,7 +643,8 @@ def test_a_client_that_asks_but_never_reads_loses_its_link(tmp_path, monkeypatch
             rig.server.sockets[0].setsockopt(socket.SOL_SOCKET, socket.SO_SNDBUF, 4096)
             sock = socket.socket()
             sock.setsockopt(socket.SOL_SOCKET, socket.SO_RCVBUF, 4096)
-            sock.connect(("127.0.0.1", rig.port))
+            sock.setblocking(False)                         # a bounded connect: a blocking one would stall the loop
+            await asyncio.wait_for(asyncio.get_running_loop().sock_connect(sock, ("127.0.0.1", rig.port)), WAIT_S)
             c = Client(*await asyncio.open_connection(sock=sock))
             await until(lambda: rig.bridge.session)
             link = rig.bridge.session

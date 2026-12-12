@@ -4,13 +4,15 @@
 the bridge, and a fake daemon on unix sockets."""
 
 import asyncio
+import contextlib
 import gc
 import pathlib
 import re
+import socket
 import weakref
 
 import pytest
-from fakes import Client, Rig, encrypted, long_fast, until
+from fakes import WAIT_S, Client, Rig, encrypted, long_fast, until
 
 from loraham_mt import header, node
 from loraham_mt.pb import admin_pb2, config_pb2, mesh_pb2
@@ -593,6 +595,60 @@ def test_two_clients_during_the_wait_for_a_stale_link_leave_one_session_the_newe
             await asyncio.sleep(0.8)
             rig.daemon.rx(header.encode(encrypted(pid=0x9B, sender=0x55667788)), -9000, 500)
             assert [await packet_or_end(b), await packet_or_end(c)] == ["end", 0x9B]
+    run(go())
+
+
+class _Transport:
+    """A client transport with a set amount of unsent data; after abort() it drops writes, as asyncio's does."""
+
+    def __init__(self, unsent):
+        self.unsent, self.aborts = unsent, 0
+
+    def get_write_buffer_size(self):
+        return self.unsent
+
+    def abort(self):
+        self.aborts += 1
+        self.unsent = -1          # closing: nothing is buffered any more
+
+    def write(self, data):
+        if self.unsent >= 0:
+            self.unsent += len(data)
+
+
+def test_a_client_that_does_not_read_is_aborted():
+    """Each send was buffered without a bound: a client that asks for the config again and again and never reads
+    grew the bridge's memory. Past SEND_BUFFER_MAX the link is aborted (close() would wait to flush first)."""
+    transport = _Transport(1 << 20)                       # at the 1 MiB bound: the next send goes over it
+    writer = type("W", (), {"transport": transport, "write": staticmethod(transport.write),
+                            "close": staticmethod(lambda: None)})()     # close() flushes first: no EOF, no end
+    link = node.Session(None, None, writer)
+    link._send(queueStatus=mesh_pb2.QueueStatus(free=1))
+    assert transport.aborts == 1
+    link._send(queueStatus=mesh_pb2.QueueStatus(free=1))
+    assert (transport.aborts, transport.unsent) == (1, -1), "a send after the abort buffers nothing"
+
+
+def test_a_client_that_asks_but_never_reads_loses_its_link(tmp_path, monkeypatch):
+    """The same through a real socket: config requests in a loop, nothing read; the bridge ends that link."""
+    monkeypatch.setattr(node, "SEND_BUFFER_MAX", 4096, raising=False)
+    async def go():
+        async with Rig(tmp_path) as rig:
+            # small kernel buffers on both ends, so the bridge's own buffer fills after a few dumps
+            rig.server.sockets[0].setsockopt(socket.SOL_SOCKET, socket.SO_SNDBUF, 4096)
+            sock = socket.socket()
+            sock.setsockopt(socket.SOL_SOCKET, socket.SO_RCVBUF, 4096)
+            sock.connect(("127.0.0.1", rig.port))
+            c = Client(*await asyncio.open_connection(sock=sock))
+            await until(lambda: rig.bridge.session)
+            link = rig.bridge.session
+            with contextlib.suppress(ConnectionError):      # the cut link may reset the client's writes
+                async with asyncio.timeout(WAIT_S):
+                    while not link.ended.is_set():
+                        c.send(want_config_id=1)
+                        await c.w.drain()
+                        await asyncio.sleep(0)               # let the bridge answer each request
+            await until(link.ended.is_set)
     run(go())
 
 

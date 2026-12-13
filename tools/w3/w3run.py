@@ -204,7 +204,7 @@ def main():
           not lines("meshtasticd.log", r"undecodable FromRadio"), lines("meshtasticd.log", r"undecodable FromRadio")[:2])
     rc, ev = client("info0", "info")
     info("S4c", "meshtasticd node + LoRa config before setradio", ev)
-    # S5 live order (DEC-W3-D1 ROLE): role CLIENT_MUTE + tx_power, read back, THEN region
+    # S5 live order: role CLIENT_MUTE + tx_power, read back, THEN region
     t5 = time.time()
     b5 = nlines("bridge.log")
     rc, ev = client("setpre", "setpre", "10", W3_ROLE)
@@ -380,7 +380,7 @@ def main():
     time.sleep(4)
     check("S11d", "read-back equal again: gate open, TX works", any(plain_text(e.get("plain", "")) == "w3 rec 00"
                                                                      for e in fake_events("tx", t11e)), rdy[:1])
-    # S13 live preset change (plan T9): MEDIUM_FAST then back to LONG_FAST
+    # S13 live preset change: MEDIUM_FAST then back to LONG_FAST
     for preset, sf in (("MEDIUM_FAST", 9), ("LONG_FAST", 11)):
         t13, m13 = time.time(), nlines("meshtasticd.log")
         client(f"preset-{preset}", "setpreset", preset)

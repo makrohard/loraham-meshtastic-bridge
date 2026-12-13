@@ -2,7 +2,7 @@
 # Copyright (C) 2026 makrohard
 """W3 client of meshtasticd's API (127.0.0.1:PORT), one JSON line per event.
   info                     : my node number, LoRa config
-  setradio POWER           : tx_power first, then the region (the B1 first-boot order); LONG_FAST preset
+  setradio POWER           : tx_power first, then the region (the first-boot order); LONG_FAST preset
   setpre POWER ROLE        : device.role + tx_power only (region stays UNSET: nothing on air); read back with info
   setregion                : the region, LONG_FAST
   setpreset NAME           : modem preset (e.g. MEDIUM_FAST, LONG_FAST), region kept

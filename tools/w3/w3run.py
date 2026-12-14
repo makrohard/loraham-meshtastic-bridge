@@ -204,7 +204,7 @@ def main():
           not lines("meshtasticd.log", r"undecodable FromRadio"), lines("meshtasticd.log", r"undecodable FromRadio")[:2])
     rc, ev = client("info0", "info")
     info("S4c", "meshtasticd node + LoRa config before setradio", ev)
-    # S5 live order: role CLIENT_MUTE + tx_power, read back, THEN region
+    # S5 live order: W3_ROLE + tx_power, read back, THEN region
     t5 = time.time()
     b5 = nlines("bridge.log")
     rc, ev = client("setpre", "setpre", "10", W3_ROLE)

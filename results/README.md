@@ -36,7 +36,7 @@ All runs use role CLIENT_MUTE and the live order (role and `tx_power` first and 
 Both live runs (`checks.md` in each folder): meshtasticd and the bridge on a PC, the LoRaHAM daemon on an SX1262 at
 868 MHz, a Meshtastic device (firmware 2.7.26) as the peer, EU_868 LONG_FAST, tx_power 10.
 
-**The live run at this tree** (`live-20261125T100329Z`, daemon 1.7.1, radio r5: a Meshstick with a TCXO) passes
+**The newer live run** (`live-20261125T100329Z`, daemon 1.7.1, radio r5: a Meshstick with a TCXO) passes
 T1 to T6, T7a and T9. Ten 70-71 B frames from the Meshtastic device at SF11 all reached the bridge with no CRC error
 (median SNR 6.25, RSSI -46). T4 needed the device's NodeInfo at meshtasticd first (the first DM ended
 `PKI_SEND_FAIL_PUBLIC_KEY`, meshtasticd had no key for the device yet); after it, the DM and its ACK went both ways.

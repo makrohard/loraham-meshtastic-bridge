@@ -10,7 +10,7 @@ in meshtasticd. Nothing of the bridge's own goes on air.
 
 ```sh
 git clone <this repo> && cd loraham-meshtastic-bridge
-python -m venv .venv && .venv/bin/pip install .
+python3 -m venv .venv && .venv/bin/pip install .
 ```
 
 Needs a meshtasticd with the transparent module: meshtastic/firmware `develop` at or after `0e5bebdd` (#12299).
